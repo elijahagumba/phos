@@ -1,0 +1,15 @@
+# E-0027 arms. Control first; combined second only if control completes.
+
+[[arm]]
+name = "control"
+fit = ["data/hai-23.05/hai-train1.csv", "data/hai-23.05/hai-train2.csv",
+       "data/hai-23.05/hai-train3.csv", "data/hai-23.05/hai-train4.csv"]
+score = [["data/hai-23.05/hai-test1.csv", "data/hai-23.05/label-test1.csv"],
+         ["data/hai-23.05/hai-test2.csv", "data/hai-23.05/label-test2.csv"]]
+
+[[arm]]
+name = "combined"
+fit = ["data/haiend-23.05/end-train1.csv", "data/haiend-23.05/end-train2.csv",
+       "data/haiend-23.05/end-train3.csv", "data/haiend-23.05/end-train4.csv"]
+score = [["data/haiend-23.05/end-test1.csv", "data/haiend-23.05/label-test1.csv"],
+         ["data/haiend-23.05/end-test2.csv", "data/haiend-23.05/label-test2.csv"]]

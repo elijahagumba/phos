@@ -1,0 +1,86 @@
+{
+  "arms": [
+    {
+      "arm": "control",
+      "train_rows": 896400,
+      "signals": 66,
+      "detectors": {
+        "g1-baseline:atlas-mahalanobis": {
+          "caught": 3,
+          "attacks": 52,
+          "alerts": 6886
+        },
+        "g1-baseline:simple-minmax": {
+          "caught": 4,
+          "attacks": 52,
+          "alerts": 5507
+        },
+        "g1-baseline:simple-steadytime": {
+          "caught": 2,
+          "attacks": 52,
+          "alerts": 209
+        },
+        "g1-baseline:simple-histogram": {
+          "caught": 2,
+          "attacks": 52,
+          "alerts": 209
+        }
+      }
+    },
+    {
+      "arm": "internal",
+      "train_rows": 896400,
+      "signals": 67,
+      "detectors": {
+        "g1-baseline:atlas-mahalanobis": {
+          "caught": 2,
+          "attacks": 52,
+          "alerts": 3632
+        },
+        "g1-baseline:simple-minmax": {
+          "caught": 6,
+          "attacks": 52,
+          "alerts": 9469
+        },
+        "g1-baseline:simple-steadytime": {
+          "caught": 6,
+          "attacks": 52,
+          "alerts": 2337
+        },
+        "g1-baseline:simple-histogram": {
+          "caught": 6,
+          "attacks": 52,
+          "alerts": 2337
+        }
+      }
+    },
+    {
+      "arm": "union",
+      "train_rows": 896400,
+      "signals": 133,
+      "detectors": {
+        "g1-baseline:atlas-mahalanobis": {
+          "caught": 2,
+          "attacks": 52,
+          "alerts": 8485
+        },
+        "g1-baseline:simple-minmax": {
+          "caught": 6,
+          "attacks": 52,
+          "alerts": 14976
+        },
+        "g1-baseline:simple-steadytime": {
+          "caught": 6,
+          "attacks": 52,
+          "alerts": 2546
+        },
+        "g1-baseline:simple-histogram": {
+          "caught": 6,
+          "attacks": 52,
+          "alerts": 2546
+        }
+      }
+    }
+  ],
+  "development_only": true
+}

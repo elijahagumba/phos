@@ -1,0 +1,8 @@
+
+| arm | detector | signals | caught | recall | alerts | quiet |
+|---|---|---:|---:|---:|---:|---:|
+| control | atlas-v1-consistency | 86 | **36/52** | 0.692 | 73 | 33 |
+| control | pca-spe-reconstruction | 86 | **20/52** | 0.385 | 244 | 29 |
+| control | mahalanobis-window | 86 | **18/52** | 0.346 | 201 | 38 |
+| control | isolation-forest-window | 86 | **4/52** | 0.077 | 192 | 34 |
+| control | knn-window-distance | 86 | **14/52** | 0.269 | 143 | 24 |

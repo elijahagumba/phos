@@ -16,5 +16,5 @@ def test_a_present_file_is_not_skipped(tmp_path: Path) -> None:
 
 def test_an_absent_file_skips_with_the_export_reason(tmp_path: Path) -> None:
     path = tmp_path / "experiments" / "candidate.py"
-    with pytest.raises(pytest.skip.Exception, match="not an include pattern"):
+    with pytest.raises(pytest.skip.Exception, match="not in this checkout"):
         skip_if_absent(path)

@@ -1,0 +1,79 @@
+{
+  "development_only": true,
+  "live_signals": 67,
+  "arms": {
+    "A_all": {
+      "caught": 48,
+      "attacks": 52,
+      "alerts": 73,
+      "quiet": 17,
+      "files": [
+        {
+          "file": "end-test1.csv",
+          "alerts": 16,
+          "inside_attack": 14,
+          "quiet": 2,
+          "windows": 14,
+          "caught": 12
+        },
+        {
+          "file": "end-test2.csv",
+          "alerts": 57,
+          "inside_attack": 42,
+          "quiet": 15,
+          "windows": 38,
+          "caught": 36
+        }
+      ]
+    },
+    "B_same_family": {
+      "caught": 47,
+      "attacks": 52,
+      "alerts": 74,
+      "quiet": 17,
+      "files": [
+        {
+          "file": "end-test1.csv",
+          "alerts": 16,
+          "inside_attack": 14,
+          "quiet": 2,
+          "windows": 14,
+          "caught": 12
+        },
+        {
+          "file": "end-test2.csv",
+          "alerts": 58,
+          "inside_attack": 43,
+          "quiet": 15,
+          "windows": 38,
+          "caught": 35
+        }
+      ]
+    },
+    "C_cross_family": {
+      "caught": 36,
+      "attacks": 52,
+      "alerts": 63,
+      "quiet": 17,
+      "files": [
+        {
+          "file": "end-test1.csv",
+          "alerts": 14,
+          "inside_attack": 12,
+          "quiet": 2,
+          "windows": 14,
+          "caught": 11
+        },
+        {
+          "file": "end-test2.csv",
+          "alerts": 49,
+          "inside_attack": 34,
+          "quiet": 15,
+          "windows": 38,
+          "caught": 25
+        }
+      ]
+    }
+  },
+  "control_checked": true
+}

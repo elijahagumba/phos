@@ -1,0 +1,28 @@
+{
+  "arm": "internal",
+  "signals": 225,
+  "live_signals": 67,
+  "caught": 48,
+  "attacks": 52,
+  "alerts": 73,
+  "quiet_alerts": 17,
+  "files": [
+    {
+      "file": "end-test1.csv",
+      "alerts": 16,
+      "alerts_inside_attack": 14,
+      "alerts_on_quiet_operation": 2,
+      "attack_rows": 2981,
+      "scored_rows": 54000
+    },
+    {
+      "file": "end-test2.csv",
+      "alerts": 57,
+      "alerts_inside_attack": 42,
+      "alerts_on_quiet_operation": 15,
+      "attack_rows": 8403,
+      "scored_rows": 230400
+    }
+  ],
+  "development_only": true
+}

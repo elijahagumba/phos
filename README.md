@@ -247,6 +247,30 @@ could not explain and which cost us two held-back corpora. It is about fifteen m
 **[CLAUDE.md](CLAUDE.md)** is how the research is actually run. It is published because the method
 is part of the argument, and because a one-page method is easier to criticise than a buried one.
 
+### The experiments themselves
+
+**[experiments/](experiments/)** holds one folder per experiment: the declaration written *before*
+the run, the code, and the result. They are published because they are the honest version of how
+this work goes, and most of them did not work.
+
+A recent run of four, in order:
+
+- **modern-baselines** asked whether the frozen detector beats classical multivariate methods. It
+  does, 36 of 52 against PCA at 20, windowed Mahalanobis 18, k-NN 14, Isolation Forest 4, at equal
+  alert budget. One of its four predictions was wrong and is recorded as wrong.
+- **haiend-internal** claimed a gain came from bridging process measurements and controller
+  internals. A follow-up split the fit into arms, found the gain was entirely within one family,
+  and **withdrew the claim**.
+- **blind-spot** tried to make a per-signal blindness map a standard output. It over-promised and
+  was not kept.
+- **cooling-loop** tested whether a control law taken from the plant's own manual catches attacks
+  the detector misses. It caught **0 of 52, including 0 of 7** in the loop it was built for. The
+  declaration said that result would stop the programme, so the programme stopped.
+
+One folder is deliberately not exported: `2026-12-08-wip-leftovers`, which is unfinished stubs with
+failing tests and no declaration. Its own README says not to treat anything in it as a finding, and
+publishing scaffolding as research would be the opposite of the point.
+
 ### Papers
 
 **[A Reproduction Attempt on Three Simple Industrial Intrusion Detectors](docs/paper/reproduction-report-simple-iids.pdf)**

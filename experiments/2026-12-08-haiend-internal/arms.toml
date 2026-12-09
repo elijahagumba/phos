@@ -1,0 +1,40 @@
+# E-0025's arms, declared so a rerun is a command rather than a session.
+#
+# These are the five arms from experiments/2026-12-08-haiend-internal/RESULTS.md, written in the
+# form scripts/run_arms.py executes. The point of the transcription is not the numbers that are
+# already known; it is that the next session can change one line and get a new comparison, and can
+# confirm the control reproduces 36/52 on its own machine before believing anything else.
+#
+#   uv run python scripts/run_arms.py experiments/2026-12-08-haiend-internal/arms.toml
+#
+# The first run costs about a minute per arm; reruns are free until a corpus or the runner changes.
+
+[[arm]]
+name = "control"
+fit = ["data/hai-23.05/hai-train1.csv", "data/hai-23.05/hai-train2.csv",
+       "data/hai-23.05/hai-train3.csv", "data/hai-23.05/hai-train4.csv"]
+score = [["data/hai-23.05/hai-test1.csv", "data/hai-23.05/label-test1.csv"],
+         ["data/hai-23.05/hai-test2.csv", "data/hai-23.05/label-test2.csv"]]
+
+[[arm]]
+name = "measurement"
+fit = ["data/haiend-23.05/end-train1.csv", "data/haiend-23.05/end-train2.csv",
+       "data/haiend-23.05/end-train3.csv", "data/haiend-23.05/end-train4.csv"]
+score = [["data/haiend-23.05/end-test1.csv", "data/haiend-23.05/label-test1.csv"],
+         ["data/haiend-23.05/end-test2.csv", "data/haiend-23.05/label-test2.csv"]]
+keep = "^DM-"
+
+[[arm]]
+name = "logic"
+fit = ["data/haiend-23.05/end-train1.csv", "data/haiend-23.05/end-train2.csv",
+       "data/haiend-23.05/end-train3.csv", "data/haiend-23.05/end-train4.csv"]
+score = [["data/haiend-23.05/end-test1.csv", "data/haiend-23.05/label-test1.csv"],
+         ["data/haiend-23.05/end-test2.csv", "data/haiend-23.05/label-test2.csv"]]
+drop = "^DM-"
+
+[[arm]]
+name = "combined"
+fit = ["data/haiend-23.05/end-train1.csv", "data/haiend-23.05/end-train2.csv",
+       "data/haiend-23.05/end-train3.csv", "data/haiend-23.05/end-train4.csv"]
+score = [["data/haiend-23.05/end-test1.csv", "data/haiend-23.05/label-test1.csv"],
+         ["data/haiend-23.05/end-test2.csv", "data/haiend-23.05/label-test2.csv"]]

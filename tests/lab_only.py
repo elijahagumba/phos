@@ -7,9 +7,9 @@ from pathlib import Path
 import pytest
 
 ABSENT_REASON = (
-    "experiments/ is not an include pattern in public/manifest.toml, so this pin is not in "
-    "the public tree. Exporting the small text file is the alternative. In a checkout where "
-    "the file is present, a moved byte still fails the pin."
+    "the file this pin reads is not in this checkout. `experiments/*` is exported, but single "
+    "folders under it can be held back by `public/manifest.toml`, and a lab-only path is absent "
+    "in the public tree. In a checkout where the file is present, a moved byte still fails."
 )
 
 

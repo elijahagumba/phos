@@ -1,0 +1,28 @@
+{
+  "arm": "union",
+  "signals": 311,
+  "live_signals": 133,
+  "caught": 45,
+  "attacks": 52,
+  "alerts": 80,
+  "quiet_alerts": 32,
+  "files": [
+    {
+      "file": "hai-test1.csv+end-test1.csv",
+      "alerts": 16,
+      "alerts_inside_attack": 12,
+      "alerts_on_quiet_operation": 4,
+      "attack_rows": 2981,
+      "scored_rows": 54000
+    },
+    {
+      "file": "hai-test2.csv+end-test2.csv",
+      "alerts": 64,
+      "alerts_inside_attack": 36,
+      "alerts_on_quiet_operation": 28,
+      "attack_rows": 8403,
+      "scored_rows": 230400
+    }
+  ],
+  "development_only": true
+}

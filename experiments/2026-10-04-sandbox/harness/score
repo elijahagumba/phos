@@ -1,0 +1,4 @@
+#!/bin/sh
+# Score a candidate directory on the development corpus (HAI 20.07). See score.py.
+target=$(realpath "$1"); shift
+cd /home/user/phos && exec uv run --quiet python /home/user/phos-sandbox/harness/score.py "$target" "$@"
