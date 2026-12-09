@@ -69,8 +69,11 @@ the previous set of 23 skills came to instruct scripts the December reset had de
    `uv run python scripts/reproduce_v1.py`.
 3. **Honest reporting.** No fabricated results. No inflated claims. A synthetic result is never
    presented as a real-world one. Failures are recorded as readily as successes.
-4. **Never push to the public repository** (`elijahagumba/phos`). Push only to PHOS Labs
-   (`elijahagumba/phoslabs`, which is `origin`).
+4. **Never publish on your own initiative.** Publication is Elijah's decision and he says when.
+   Day to day, push only to PHOS Labs (`elijahagumba/phoslabs`, which is `origin`). The public
+   repository (`elijahagumba/phos`) is refreshed with `scripts/export_public.py`, only when he
+   asks, and only after reading the diff: the exporter replaces rather than merges, and a
+   wholesale include pattern has leaked a sealed family once already.
 5. **Never touch credentials, keychains or password managers.**
 6. **Engine capability changes need evidence.** Changing what a detector does is a research session
    with a declared experiment behind it, not a refactor.
