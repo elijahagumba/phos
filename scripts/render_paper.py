@@ -207,8 +207,9 @@ def render(markdown: str, author: str, date: str) -> str:
         f'<p class="byline"><strong>{html.escape(author)}</strong> &nbsp;·&nbsp; PHOS'
         f" &nbsp;·&nbsp; {html.escape(date)}</p>"
         f'<hr class="rule">{fragments}'
-        '<p class="foot">PHOS is a research company building behavioural cybersecurity engines'
-        " for industrial control systems and enterprise estates. This report describes"
+        '<p class="foot">PHOS is an independent research project building behavioural'
+        " cybersecurity engines for industrial control systems and enterprise estates."
+        " There is no company, no product and no customer yet. This report describes"
         " development tier work on a published corpus. It is not a product claim."
         " Corrections are welcome.</p></div></body></html>"
     )

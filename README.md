@@ -14,6 +14,37 @@ It keeps no model of your site. It has no opinion your own record cannot support
 
 ---
 
+## Latest
+
+**December 2026.** Four experiments and the first paper. Three of the four experiments failed, and
+the failures are the part worth reading.
+
+- **A control law from the plant's own manual caught 0 of 52 attacks**, including 0 of 7 in the
+  cooling loop it was built for. The declaration written before the run said that result stops the
+  programme, so the programme stopped.
+  [experiment](experiments/2026-12-09-cooling-loop/RESULTS.md)
+- **The frozen detector beats four classical multivariate baselines** at equal alert budget: 36 of
+  52 against PCA 20, windowed Mahalanobis 18, k-NN 14, Isolation Forest 4. Development data, both
+  corpora seen. One of the run's four predictions was wrong and is recorded as wrong.
+  [experiment](experiments/2026-12-08-modern-baselines/RESULTS.md)
+- **A claim we made was withdrawn by our own follow-up.** We said a gain came from bridging process
+  measurements and controller internals. Splitting the fit into arms showed it came entirely from
+  within one family.
+  [experiment](experiments/2026-12-08-haiend-internal/RESULTS.md)
+- **A per-signal blindness map over-promised** and was not kept as a standard output.
+  [experiment](experiments/2026-12-08-blind-spot/RESULTS.md)
+
+**Paper: [A Reproduction Attempt on Three Simple Industrial Intrusion
+Detectors](docs/paper/reproduction-report-simple-iids.pdf).** We rebuilt three published baseline
+detectors from their paper, then ran the authors' own released code on the same corpus. The two
+implementations agree alert for alert. Neither reproduces the published table, and we document the
+four obstacles rather than claiming the published figures are wrong.
+
+[Everything PHOS knows, in fifteen minutes →](FINDINGS.md) · [The open questions →](RESEARCH.md) ·
+[How the research is run →](CLAUDE.md)
+
+---
+
 ## What it does
 
 Your plant runs by rules. Flow follows the pump. That valve answers to that comparison. Nobody writes to a controller without a work order.
@@ -250,22 +281,9 @@ is part of the argument, and because a one-page method is easier to criticise th
 ### The experiments themselves
 
 **[experiments/](experiments/)** holds one folder per experiment: the declaration written *before*
-the run, the code, and the result. They are published because they are the honest version of how
-this work goes, and most of them did not work.
-
-A recent run of four, in order:
-
-- **modern-baselines** asked whether the frozen detector beats classical multivariate methods. It
-  does, 36 of 52 against PCA at 20, windowed Mahalanobis 18, k-NN 14, Isolation Forest 4, at equal
-  alert budget. One of its four predictions was wrong and is recorded as wrong.
-- **haiend-internal** claimed a gain came from bridging process measurements and controller
-  internals. A follow-up split the fit into arms, found the gain was entirely within one family,
-  and **withdrew the claim**.
-- **blind-spot** tried to make a per-signal blindness map a standard output. It over-promised and
-  was not kept.
-- **cooling-loop** tested whether a control law taken from the plant's own manual catches attacks
-  the detector misses. It caught **0 of 52, including 0 of 7** in the loop it was built for. The
-  declaration said that result would stop the programme, so the programme stopped.
+the run, the code, and the result. The four most recent are summarised at the top of this page.
+They are published because they are the honest version of how this work goes, and most of them did
+not work.
 
 One folder is deliberately not exported: `2026-12-08-wip-leftovers`, which is unfinished stubs with
 failing tests and no declaration. Its own README says not to treat anything in it as a finding, and
