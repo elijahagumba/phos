@@ -147,7 +147,8 @@ def render_markdown(exam: Exam, score: ExamScore) -> str:
         "This exam is simulated: every plant is a model, written from public descriptions of how "
         "such processes behave, not a capture of a real one. A result here is evidence about how "
         "this detector behaves on PHOS's own models, not a field detection rate "
-        "(`docs/rules/data-tiers.md`). Fault-versus-attack discrimination and uncertainty honesty "
+        "(the data rule in `CLAUDE.md`). Fault-versus-attack discrimination and uncertainty "
+        "honesty "
         "are reported only for a detector that narrates competing hypotheses; a `null` for either "
         "means the detector does not, not that it scored zero.",
     ]

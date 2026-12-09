@@ -31,7 +31,7 @@ alerts per day** under normal traffic. Enterprise (Sentiel) target: about **30â€
 scale. Numbers measured so far are often far louder. After a joint-distance gate, the distillation
 column is still about **49 alerts/day-equivalent**, at half the perturbation recall of the ungated
 joint model. That budget claim is **refused** on distillation until a declared phase exists
-([ADR 0031](../docs/adr/0031-distillation-budget-refused-without-declared-phase.md)).
+(ADR 0031).
 [Quieter queues](13-quieter-queues-and-honest-ranking.md) records the gated row. The gap is
 reported, not rounded away.
 
@@ -63,7 +63,7 @@ Library recall is still **not** public-corpus recall.
 ## Where to read more
 
 - Code: `src/phos/eval/`
-- Decision: [ADR 0003](../docs/adr/0003-window-level-recall-and-false-positives-per-normal-hour.md)
+- Decision: ADR 0003
 - Experiment log: `eval_runs/log.jsonl` (each line carries seed and git commit)
 - Latest distillation and SOC scoring notes: [quieter queues](13-quieter-queues-and-honest-ranking.md)
 - Packed synthetic campaign: [the dataset library](14-the-dataset-library-is-not-a-public-corpus.md)

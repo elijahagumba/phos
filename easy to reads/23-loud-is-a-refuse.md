@@ -23,5 +23,5 @@ point.
 
 Not a dwell retune. Not 2–3/day. Not a rewrite of historical `log.jsonl` lines.
 
-The decision is [ADR 0051](../docs/adr/0051-saturated-fp-load-is-a-refused-claim.md).
+The decision is ADR 0051.
 Note 22 is the snapshot assumptions (C1).

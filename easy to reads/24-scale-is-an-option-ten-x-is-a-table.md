@@ -26,5 +26,5 @@ measured row here — that is faults, later.
 Not 10× on every dataset. Not 2–3 pages a day. Not a retune of command
 templates.
 
-The decisions are [ADR 0052](../docs/adr/0052-scale-invariant-shrinkage-is-a-named-option.md)
-and [ADR 0053](../docs/adr/0053-joint-vs-univariate-is-a-table.md).
+The decisions are ADR 0052
+and ADR 0053.

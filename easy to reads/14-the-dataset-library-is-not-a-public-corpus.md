@@ -30,7 +30,7 @@ The library is that move:
 Catalogues (`dataset-library/OT/catalogue.json`, `IT/catalogue.json`) are **committed**. Payloads
 are **regenerated** and git-ignored, same rule as every other corpus: never commit the data.
 Every catalogue line and every `eval_runs/log.jsonl` row carries the standing caveats. See
-[ADR 0029](../docs/adr/0029-synthetic-dataset-library-is-not-a-public-corpus.md).
+ADR 0029.
 
 ## Two persistence levers, defaults off
 
@@ -47,7 +47,7 @@ still missing was **time**.
   unchanged. A first thumb-drive connect is **never** decayed. Default remains off so the CERT
   10% row stays comparable.
 
-Neither lever is a named-attack signature. Both are [ADR 0030](../docs/adr/0030-moment-dwell-and-chronic-volume-decay.md).
+Neither lever is a named-attack signature. Both are ADR 0030.
 
 ## What the library run actually said
 
@@ -81,7 +81,7 @@ issuer kinds apart): known-station unique lead **0/16**; unknown-master unique l
 ([listening to commands](07-atlas-listening-to-commands.md),
 [who belongs in the story](15-silence-stretch-and-who-belongs-in-the-story.md)). A ceiling tie is
 a refusal, not an alphabetical unique winner
-([ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md)). Payloads for
+(ADR 0036). Payloads for
 the *library* packs were generated without packet capture.
 
 **Sentiel fixture** (8 labelled users, 15 test days, 48 people). Alerts/day = alerts / 15 calendar
@@ -113,6 +113,6 @@ CERT wall. 22.8 alerts/day is this fixture, not CERT r3.1.
 - Generators and scoring: `src/phos/library/`; `scripts/generate_dataset_library.py`,
   `scripts/evaluate_dataset_library.py`
 - Compact table of the 57 rows: `eval_runs/dataset-library-summary.json` (the log still wins)
-- Decisions: [ADR 0029](../docs/adr/0029-synthetic-dataset-library-is-not-a-public-corpus.md),
-  [ADR 0030](../docs/adr/0030-moment-dwell-and-chronic-volume-decay.md)
+- Decisions: ADR 0029,
+  ADR 0030
 - Engineering log: `PROGRESS.md` cycle section “synthetic dataset library and persistence levers”

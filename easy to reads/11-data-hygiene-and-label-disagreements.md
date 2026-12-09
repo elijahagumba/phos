@@ -83,12 +83,12 @@ does **not** turn library recall into HAI or CERT recall.
 
 - Not a decision to use every "accepted" campaign candidate. Licence is now **confirmed** on
   `data4cyber`, `s7-data-modification`, and `3w-petrobras`; none is acquired; none is a 2–3/day
-  budget claim ([ADR 0033](../docs/adr/0033-three-campaign-licences-confirmed-and-what-they-still-cannot-be.md)).
+  budget claim (ADR 0033).
 - Not permission to fetch 95 GB of audio and images because they sat next to 47 MB of telemetry.
 
 ## Where to read more
 
 - Campaign: `docs/data-campaign/README.md`
-- Decisions: [ADR 0006](../docs/adr/0006-dataset-registry-and-never-committing-data.md),
-  [ADR 0024](../docs/adr/0024-corpus-intake-a-confirmed-licence-a-version-pin-and-two-label-sources-that-disagree.md),
-  [ADR 0029](../docs/adr/0029-synthetic-dataset-library-is-not-a-public-corpus.md)
+- Decisions: ADR 0006,
+  ADR 0024,
+  ADR 0029

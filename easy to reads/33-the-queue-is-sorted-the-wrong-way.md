@@ -76,5 +76,5 @@ whether several units moved *together*, or whether there is a work order coverin
 is the interesting one, and it is the piece a real plant already has and a public dataset never
 does.
 
-Detail: [ADR 0068](../docs/adr/0068-the-atlas-operator-queue-cannot-be-ranked.md). Numbers:
+Detail: ADR 0068. Numbers:
 `eval_runs/atlas/hai-operator-queue.md`. Nothing here changes 646.58, 53.26, or CERT's 0.104.

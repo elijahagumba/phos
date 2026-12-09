@@ -32,7 +32,7 @@ generate the plants an exam runs on. Neither of those packages may import this o
 - `phos.referee.cli` — ``phos-referee make-exam|run|report|retire-seeds|round|replay-findings``.
 
 **Nothing here is a detection claim.** Every number this package produces is about `phos.synth`'s
-models of a plant, never about a real one (`docs/rules/data-tiers.md`).
+models of a plant, never about a real one (the data rule in `CLAUDE.md`).
 """
 
 from phos.referee.detectors import AtlasDetector, ThirdPartyDetectorTemplate, baseline_detector

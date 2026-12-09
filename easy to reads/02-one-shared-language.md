@@ -48,5 +48,5 @@ gap, recorded in the original PART 1 log, not a hidden omission.
 ## Where to read more
 
 - Code: `src/phos/ontology/`
-- Decision: [ADR 0001](../docs/adr/0001-ontology-value-objects-and-store-enforced-integrity.md)
+- Decision: ADR 0001
 - Walked example in tests: an unexpected Modbus write, competing hypotheses, one timeline

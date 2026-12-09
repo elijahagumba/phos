@@ -4,7 +4,7 @@ PHOS now has a joint plant model, a command graph, competing explanations, and a
 refusals. What it did not have was a **single table** that a sceptical researcher could trust was
 locked *before* anyone went looking for a prettier ROC.
 
-Clock B starts there. [ADR 0062](../docs/adr/0062-clock-b-freeze-before-optimise.md) freezes
+Clock B starts there. ADR 0062 freezes
 PHOS Benchmark v1. The first table copies numbers you already know:
 
 - HAI Mahalanobis is still **646.58** false positives per normal hour at recall 1.00. Grouping

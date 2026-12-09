@@ -109,6 +109,7 @@ from phos.atlas.consistency_evidence import (
     COMMAND_TO_RESPONSE_MISMATCH,
     consistency_feature_of,
 )
+from phos.atlas.regime_law_evidence import regime_law_feature_of
 from phos.atlas.grouping import is_subsystem_event
 from phos.atlas.packet import (
     SILENT_COMMAND_RELATIONSHIP,
@@ -299,14 +300,23 @@ class SubsystemBreadthPattern(EvidencePattern):
             # A setpoint the work order does not cover is not a breadth count.
             return False
         if (
-            isinstance(other, ConsistencyPattern | CommandResponsePattern | CommandEffectPattern)
+            isinstance(
+                other,
+                ConsistencyPattern
+                | CommandResponsePattern
+                | CommandEffectPattern
+                | RegimeLawPattern,
+            )
             and self.subsystem_events_only
         ):
-            # Neither fact is a grouped subsystem event. ConsistencyPattern says so for a
+            # None of these facts is a grouped subsystem event. ConsistencyPattern says so for a
             # cross-signal mismatch; CommandResponsePattern says so for a command the actuator
-            # ignored (ADR 0160). CommandEffectPattern says so for what a write did to the plant
-            # (ADR 0250). The reverse call already returns false. This direction has to as well,
-            # or a breadth band is treated as the same fact.
+            # ignored (ADR 0160); CommandEffectPattern says so for what a write did to the plant
+            # (ADR 0250); RegimeLawPattern says so for a reading that contradicts its own
+            # operating regime's relation (ADR 0491). The reverse call already returns false.
+            # This direction has to as well, or a breadth band is treated as the same fact — and
+            # `process_disturbance` would then be supported and contradicted by one piece of
+            # evidence, which the template constructor refuses.
             return False
         low, high = _band(other)
         return _reaches(self.min_signals, high) and _reaches(low, self.max_signals)
@@ -563,7 +573,11 @@ class ConsistencyPattern(EvidencePattern):
         if isinstance(other, SubsystemBreadthPattern) and other.subsystem_events_only:
             return False
         if isinstance(
-            other, CommandBehaviourPattern | UncoveredSetpointPattern | CommandEffectPattern
+            other,
+            CommandBehaviourPattern
+            | UncoveredSetpointPattern
+            | CommandEffectPattern
+            | RegimeLawPattern,
         ):
             return False
         return super().overlaps(other)
@@ -571,6 +585,64 @@ class ConsistencyPattern(EvidencePattern):
 
 _CONSISTENCY_MISMATCH: Final = ConsistencyPattern(kinds=(EvidenceKind.DEVIATION,))
 """A reading disagrees with what the rest of the plant implies — the instrument, not the process."""
+
+
+class RegimeLawPattern(EvidencePattern):
+    """An `EvidencePattern` that reads a regime-law breach (ADR 0491).
+
+    A regime-law fact says something a cross-signal fact cannot: *this reading is impossible under
+    the relation its own operating regime obeys*, not merely improbable under a distribution fitted
+    across all regimes. `phos.atlas.regime_law_evidence` promotes one fact per contradiction episode
+    for one signal, so it names one entity and is never a grouped subsystem event. The disjointness
+    is enforced in **both** directions, which matters: `SubsystemBreadthPattern` only answers for
+    the patterns it knows, so a new broad pattern that did not answer for itself would pass the
+    library's overlap check while still being able to match the same fact as `_BROAD` — and then one
+    piece of evidence would support `process_disturbance` and contradict it at once.
+
+    The distinction from `_CONSISTENCY_MISMATCH` is not cosmetic and the two do not collapse. A
+    freeze the whole plant shares — every reading held together — leaves cross-signal agreement
+    intact, because each signal still fits every other; it is only the *rate within a regime* that
+    the freeze contradicts. Where both fire they are independent facts about one reading, and the
+    belief update adds them: a reading that disagrees both with its neighbours and with its own
+    history is more certainly wrong than one that disagrees with either alone.
+
+    The pattern is declared ``subsystem_events_only=False`` explicitly rather than inherited,
+    because the fact it matches is by construction never one of a unit's grouped departures.
+    """
+
+    def matches(self, evidence: Evidence, entities: Mapping[EntityId, Entity]) -> bool:
+        """Return whether this fact declares a regime-law facet and is not a grouped event."""
+        if not super().matches(evidence, entities):
+            return False
+        if is_subsystem_event(evidence):
+            return False
+        return regime_law_feature_of(evidence) is not None
+
+    def overlaps(self, other: EvidencePattern) -> bool:
+        """Disjoint from every broad or grouped pattern, and from the other typed facets.
+
+        Deliberately **not** disjoint from `ConsistencyPattern`: the two facets are different values
+        of ``Evidence.facet`` and one fact carries one facet, so no single piece of evidence
+        satisfies both. What can happen is two facts about one reading, one of each kind, and the
+        templates are built so that both support `sensor_or_device_fault` and both contradict
+        `process_disturbance`. That is accumulation, not double counting — the two facts rest on
+        different premises, and neither could be derived from the other.
+        """
+        if isinstance(other, SubsystemBreadthPattern):
+            return False
+        if isinstance(
+            other,
+            CommandBehaviourPattern
+            | UncoveredSetpointPattern
+            | CommandEffectPattern
+            | ConsistencyPattern,
+        ):
+            return False
+        return super().overlaps(other)
+
+
+_REGIME_LAW_BREACH: Final = RegimeLawPattern(kinds=(EvidenceKind.DEVIATION,))
+"""A reading contradicts the relation its own operating regime obeys — impossible, not unusual."""
 
 
 class WorkOrderPattern(EvidencePattern):
@@ -761,7 +833,16 @@ def atlas_templates() -> tuple[HypothesisTemplate, ...]:
             prior=prior_at_rank(2),
             # `_CONSISTENCY_MISMATCH` (ADR 0108): one reading that stopped agreeing with everything
             # coupled to it is the instrument or the equipment it measures.
-            supported_by=(_LOCALISED, _CONSISTENCY_MISMATCH, _COMMAND_RESPONSE),
+            # `_REGIME_LAW_BREACH` (ADR 0491) is that premise at its strongest: the reading
+            # contradicts the relation its own operating regime obeys, so it is not unusual, it is
+            # impossible — and an instrument that reports an impossible value has failed or been
+            # falsified, not measured a plant that changed.
+            supported_by=(
+                _LOCALISED,
+                _CONSISTENCY_MISMATCH,
+                _REGIME_LAW_BREACH,
+                _COMMAND_RESPONSE,
+            ),
             contradicted_by=(_BROAD, _UNCOVERED_SETPOINT),
         ),
         HypothesisTemplate(
@@ -798,7 +879,18 @@ def atlas_templates() -> tuple[HypothesisTemplate, ...]:
             # A change in the command structure is therefore evidence *against* this explanation.
             # So is `_CONSISTENCY_MISMATCH` (ADR 0108): a real upset moves coupled signals together,
             # so the relationships between them keep holding.
-            contradicted_by=(_LOCALISED, _STRUCTURE_CHANGED, _CONSISTENCY_MISMATCH),
+            # `_REGIME_LAW_BREACH` (ADR 0491) contradicts this explanation for the same reason at a
+            # stronger premise. A real upset changes the *regime* the plant is in — a valve opens,
+            # a mode changes — and the law for the new regime holds immediately; what an upset
+            # cannot do is leave the regime unchanged and the reading impossible within it. A
+            # disturbance that moved nothing the regime columns see, yet moved the target in a way
+            # its own regime forbids, is not a disturbance.
+            contradicted_by=(
+                _LOCALISED,
+                _STRUCTURE_CHANGED,
+                _CONSISTENCY_MISMATCH,
+                _REGIME_LAW_BREACH,
+            ),
         ),
         HypothesisTemplate(
             template_id=UNAUTHORISED_CONTROL_TEMPLATE_ID,

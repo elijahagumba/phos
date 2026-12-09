@@ -12,7 +12,7 @@ which is not a packet capture, and which we did not score as one.
 Analogy: a plant historian with no attack column, sitting next to a separate spreadsheet of
 which network packets were edited. Pretending the historian is labelled would be inventing
 captions. PHOS refuses that. Labelled Track A on this corpus is **refused**
-([ADR 0047](../docs/adr/0047-s7-process-parquet-is-unlabelled-track-a-refused.md)).
+(ADR 0047).
 
 This is not a quieter detector. It is not ≥70%. It is not a 2–3/day queue. The grid
 measurement in [note 18](18-a-grid-we-measured-without-claiming-a-control-room.md) still

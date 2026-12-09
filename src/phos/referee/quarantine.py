@@ -1,8 +1,8 @@
 """The referee refuses to fit a corpus the data-tier rule forbids.
 
-ADR 0461. The safe answer matches ``phos.genesis.tiercheck``: when a corpus is
-never-read, or barred by licence, the call stops before any path is opened.
-It does not warn and continue.
+A corpus reserved for final scoring, or barred by licence, stops the call before any
+path is opened. It does not warn and continue.
+
 """
 
 from __future__ import annotations

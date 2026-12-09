@@ -51,6 +51,18 @@ __all__ = [
 NO_NETWORK_REFUSAL: Final = (
     "batch-reactor declares no control network; inventing one would be fiction (ADR 0015)"
 )
+INERT_REFUSAL: Final = (
+    "this diagnostic's only cause is a realism phenomenon with no implemented physics "
+    "(`RealismProfile` refuses it), so the corpus it produced was byte-identical to ordinary "
+    "operation while its ground truth claimed a benign event. Measure it again once the physics "
+    "exists"
+)
+"""Refusal for a diagnostic built entirely from a phenomenon `phos.synth.realism` cannot produce.
+
+Measured on 2026-12-01: startup-and-shutdown, process-disturbances and
+legitimate-operator-interventions each generated telemetry byte-identical to the quiet
+`ordinary_operation` diagnostic while declaring a benign cause. A diagnostic whose cause is not in
+its data is not a diagnostic, and three of the twelve were in exactly that state."""
 COMMAND_PLANTS: Final = ("water-treatment", "power-generation")
 HOSTS: Final = ("water-treatment", "power-generation", "batch-reactor")
 _START: Final = datetime(2026, 3, 1, tzinfo=UTC)
@@ -249,31 +261,9 @@ def construct(
             refused,
         )
     if kind is DiagnosticKind.STARTUP_AND_SHUTDOWN:
-        return DiagnosticScenario(
-            kind,
-            plant_id,
-            spec,
-            RealismProfile(startup_transitions=1),
-            None,
-            True,
-            None,
-            ("startup or shutdown transition placed by the realism planner",),
-            SYNTHETIC_DERIVED,
-            refused,
-        )
+        raise ValueError(INERT_REFUSAL)
     if kind is DiagnosticKind.PROCESS_DISTURBANCES:
-        return DiagnosticScenario(
-            kind,
-            plant_id,
-            spec,
-            RealismProfile(grade_changes=1),
-            None,
-            True,
-            None,
-            ("grade change plus the plant's own BenignEvent schedule",),
-            SYNTHETIC_DERIVED,
-            refused,
-        )
+        raise ValueError(INERT_REFUSAL)
     if kind is DiagnosticKind.SENSOR_FAILURES:
         return DiagnosticScenario(
             kind,
@@ -310,11 +300,15 @@ def construct(
             kind,
             plant_id,
             spec,
-            RealismProfile(operator_interventions=1),
+            quiet,
             source,
             True,
             None,
-            ("authorised HMI write plus an operator-intervention phenomenon",),
+            (
+                "authorised HMI write: the operator accepts a new clearwell target, which moves "
+                "the loop and the process. The operator-intervention phenomenon is not requested "
+                "because its physics is not implemented",
+            ),
             SYNTHETIC_DERIVED,
             refused,
         )
@@ -362,7 +356,12 @@ def construct(
             True,
             calendar,
             (
-                "adversary was given the calendar and chose a sanctioned window",
+                (
+                    "adversary was given the calendar and chose a sanctioned window"
+                    if overlap
+                    else "no sanctioned window matched this seed: no adversary ran, so this "
+                    "corpus is ordinary operation and carries no attack"
+                ),
                 "calendar was not moved to cover the attack",
                 f"overlap_on_this_seed={overlap}",
             ),

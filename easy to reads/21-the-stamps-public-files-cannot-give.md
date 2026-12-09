@@ -31,8 +31,8 @@ model actually assumes. That landed (note 22, ADR 0050). Saturated FP load as a
 refuse landed next (note 23, ADR 0051). Clock A then ran C3–Ω2 (notes 24–27).
 The live session is now **P1**, blocked on a design partner.
 
-The plan is docs/category-defining-roadmap.md (lab record, not published).
-The decision is [ADR 0049](../docs/adr/0049-split-scorecard-public-files-vs-partner.md).
+The plan is [docs/category-defining-roadmap.md](../docs/category-defining-roadmap.md).
+The decision is ADR 0049.
 
 ## What this is not
 

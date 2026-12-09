@@ -38,7 +38,7 @@ rather than letting alphabetical order name maintenance. Silence is judged again
 **shares a device** with that window’s command act. See
 [quieter queues](13-quieter-queues-and-honest-ranking.md),
 [silence, clocks, and who belongs in the story](15-silence-stretch-and-who-belongs-in-the-story.md),
-and [ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md).
+and ADR 0036.
 
 ## The measurement that was refused
 
@@ -60,22 +60,22 @@ prints that warning beside the counts, not only in a footnote.
   breaking harness posted **led in 0 of 16** known-station writes (issuers `scada` / `hmi`).
   Unknown-master writes from a silent engineering workstation **moved up in 4 of 4** and
   **uniquely led in 1 of 4** — a D2 diagnostic with the standing rank caveat, not a field rate
-  ([ADR 0034](../docs/adr/0034-command-lead-rate-zero-on-known-link-writes.md),
-  [ADR 0035](../docs/adr/0035-unknown-master-writes-still-do-not-lead.md),
-  [ADR 0037](../docs/adr/0037-silence-is-judged-against-a-comparable-learned-stretch.md),
-  [ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md)).
+  (ADR 0034,
+  ADR 0035,
+  ADR 0037,
+  ADR 0038).
   After ADR 0036 a ceiling tie is a **refusal**, not maintenance uniquely leading by alphabet.
   Do not pool the two issuer kinds.
 
 ## Where to read more
 
-- Decisions: [ADR 0012](../docs/adr/0012-dpkt-the-dissector-seam-and-containing-hostile-packet-input.md),
-  [ADR 0013](../docs/adr/0013-command-behaviour-features-device-identity-and-the-command-graph.md),
-  [ADR 0014](../docs/adr/0014-command-evidence-the-second-boundary-door-and-the-unrun-measurement.md),
-  [ADR 0027](../docs/adr/0027-unknown-master-writes-are-not-maintenance.md),
-  [ADR 0034](../docs/adr/0034-command-lead-rate-zero-on-known-link-writes.md),
-  [ADR 0035](../docs/adr/0035-unknown-master-writes-still-do-not-lead.md),
-  [ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md),
-  [ADR 0037](../docs/adr/0037-silence-is-judged-against-a-comparable-learned-stretch.md),
-  [ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md)
+- Decisions: ADR 0012,
+  ADR 0013,
+  ADR 0014,
+  ADR 0027,
+  ADR 0034,
+  ADR 0035,
+  ADR 0036,
+  ADR 0037,
+  ADR 0038
 - Code: `src/phos/atlas/` command modules; `scripts/evaluate_command_detection.py`

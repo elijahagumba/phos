@@ -60,6 +60,7 @@ from pydantic import BaseModel, ConfigDict, model_validator
 from phos.atlas.command_evidence import CommandEvidence
 from phos.atlas.consistency_evidence import ConsistencyEvidence
 from phos.atlas.grouping import group_evidence
+from phos.atlas.regime_law_evidence import RegimeLawEvidence
 from phos.atlas.templates import atlas_library
 from phos.atlas.topology import SubsystemMap
 from phos.atlas.work_orders import WorkOrderEvidence
@@ -276,6 +277,7 @@ class AtlasEngine:
         commands: CommandEvidence | None = None,
         work_orders: WorkOrderEvidence | None = None,
         consistency: ConsistencyEvidence | None = None,
+        regime_law: RegimeLawEvidence | None = None,
     ) -> list[Narrative]:
         """Run the whole vertical over one corpus and return the stories it produced.
 
@@ -290,6 +292,10 @@ class AtlasEngine:
             consistency: Optional consistency departures from `phos.atlas.consistency_evidence`
                 (ADR 0108): readings that disagree with what the rest of the plant implies.
                 Omitted or empty, the run is byte-identical to the run without this inlet.
+            regime_law: Optional regime-law breaches from `phos.atlas.regime_law_evidence`
+                (ADR 0491): readings that contradict the relation their own declared operating
+                regime implies. Omitted or empty, the run is byte-identical to the run without
+                this inlet.
 
         Returns:
             One `Narrative` per story, earliest first. Each carries its competing explanations
@@ -326,7 +332,8 @@ class AtlasEngine:
         from_commands = self._record(commands)
         from_work_orders = self._record_work_orders(work_orders)
         from_consistency = self._record_consistency(consistency)
-        extra = (*from_commands, *from_work_orders, *from_consistency)
+        from_regime_law = self._record_regime_law(regime_law)
+        extra = (*from_commands, *from_work_orders, *from_consistency, *from_regime_law)
 
         reasoning = ReasoningEngine(self._library, self._store, self._config.reasoning)
         reasoning.ingest(_interleaved(events, extra))
@@ -339,8 +346,8 @@ class AtlasEngine:
 
         logger.info(
             "%s explained %s: %d observation(s) -> %d piece(s) of evidence -> %d subsystem "
-            "event(s) + %d from commands + %d from work orders + %d from consistency -> %d "
-            "narrative(s)",
+            "event(s) + %d from commands + %d from work orders + %d from consistency "
+            "+ %d from regime laws -> %d narrative(s)",
             self.name,
             dataset.name,
             len(dataset.observations),
@@ -349,6 +356,7 @@ class AtlasEngine:
             len(from_commands),
             len(from_work_orders),
             len(from_consistency),
+            len(from_regime_law),
             len(narratives),
         )
         return narratives
@@ -407,6 +415,28 @@ class AtlasEngine:
             if self._store.get_deviation(fact.deviation.id) is None:
                 self._store.add_deviation(fact.deviation)
         evidence = consistency.evidence()
+        for item in evidence:
+            if self._store.get_evidence(item.id) is None:
+                self._store.add_evidence(item)
+        return evidence
+
+    def _record_regime_law(
+        self, regime_law: RegimeLawEvidence | None
+    ) -> tuple[Evidence, ...]:
+        """Store regime-law breaches and their chain. Empty or omitted is a no-op (ADR 0491).
+
+        The same idempotence the command inlet needs applies here for the same reason: a bundle is
+        built once by the caller and carries the identity it was built with, so scoring overlapping
+        slices of one long run against one store must not collide.
+        """
+        if regime_law is None:
+            return ()
+        for fact in regime_law.facts:
+            if self._store.get_observation(fact.observation.id) is None:
+                self._store.add_observation(fact.observation)
+            if self._store.get_deviation(fact.deviation.id) is None:
+                self._store.add_deviation(fact.deviation)
+        evidence = regime_law.evidence()
         for item in evidence:
             if self._store.get_evidence(item.id) is None:
                 self._store.add_evidence(item)

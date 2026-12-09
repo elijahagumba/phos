@@ -1,9 +1,10 @@
-"""The referee does not fit a corpus the tier rule marks never-read.
+"""The referee refuses to fit a corpus reserved for final scoring.
 
-ADR 0461. The six entry points that were built around HAI, BATADAL and SWaT raise
-before they open a path. The names they would have fitted are the ones
-``phos.genesis.tiercheck.resolve`` already refuses, plus SWaT, which the same
-rule bars by licence.
+The six entry points that were built around HAI, BATADAL and SWaT raise before they open a
+path. Sealed and validation corpora live in an encrypted image outside this repository, so the
+only way one of them gets opened by accident is through a code path that still names it. These
+tests keep that from happening: the refusal is the first statement, and no module in the
+package names a reserved path at all.
 """
 
 from __future__ import annotations
@@ -16,11 +17,8 @@ from pathlib import Path
 from typing import Any, cast
 
 import pytest
-from tests.lab_only import RULES_ABSENT_REASON
 
 from phos.eval import Dataset
-from phos.genesis.tiercheck import resolve
-from phos.guards import tiers
 from phos.referee.demo import batadal_detector, hai_detector, swat_detector
 from phos.referee.detectors import (
     AtlasDetector,
@@ -33,22 +31,8 @@ from phos.referee.quarantine import QUARANTINE_ADR, QuarantinedCorpusError
 REPO = Path(__file__).resolve().parents[2]
 REFEREE = REPO / "src" / "phos" / "referee"
 
-# The rule is read while this module is being **imported**, so no marker exists yet to be
-# honoured and a module-level skip is the only thing that runs early enough — the same reason
-# `tests/genesis/test_tiercheck.py` carries one. `docs/rules/` symlinks into `.cursor/rules/`,
-# a forbidden path, so in the public tree this import would raise and take the whole collection
-# down with it (ADR 0440). Every assertion below still runs in the lab, where the rule is present.
-_RULE_PATH = REPO / "docs" / "rules" / "data-tiers.md"
-if not _RULE_PATH.is_file():  # pragma: no cover - public tree only
-    pytest.skip(
-        f"docs/rules/data-tiers.md is absent. {RULES_ABSENT_REASON}",
-        allow_module_level=True,
-    )
-
-RULE = _RULE_PATH.read_text(encoding="utf-8")
-
-#: Path prefixes a red corpus would be opened through. None of these may remain
-#: in the referee package: a constant that names the file is still a way to open it.
+#: Path prefixes a reserved corpus would be opened through. None of these may remain in the
+#: referee package: a constant that names the file is still a way to open it.
 FORBIDDEN_PATHS = (
     "data/hai/",
     "data/hai-21.03",
@@ -56,11 +40,6 @@ FORBIDDEN_PATHS = (
     "data/hai-23.05",
     "data/batadal/",
 )
-
-
-def _red_names() -> list[str]:
-    """Every never-read name the shipped rule lists, sorted."""
-    return sorted(tiers.parse(RULE).red)
 
 
 def _body_after_docstring(fn: Callable[..., Any]) -> list[ast.stmt]:
@@ -78,22 +57,6 @@ def _body_after_docstring(fn: Callable[..., Any]) -> list[ast.stmt]:
     if body and isinstance(body[0], ast.Expr) and isinstance(body[0].value, ast.Constant):
         body = body[1:]
     return body
-
-
-class TestTheResolverNamesTheRedCorpora:
-    def test_the_rule_names_the_five_validation_corpora(self) -> None:
-        red = set(_red_names())
-        assert {"hai", "hai-21.03", "hai-22.04", "hai-23.05", "batadal"} <= red
-
-    @pytest.mark.parametrize("corpus", _red_names())
-    def test_every_never_read_name_is_refused(self, corpus: str) -> None:
-        verdict = resolve(REPO, corpus)
-        assert verdict.refused, corpus
-        assert verdict.tier == "red"
-
-    def test_swat_is_barred_by_the_licence_sentence(self) -> None:
-        assert "Never use" in RULE
-        assert "SWaT" in RULE
 
 
 class TestTheEntryPointsRefuseBeforeAPathOpens:
@@ -153,7 +116,7 @@ class TestTheEntryPointsRefuseBeforeAPathOpens:
         }
         assert called.isdisjoint(banned)
 
-    def test_the_package_does_not_name_a_red_corpus_path(self) -> None:
+    def test_the_package_does_not_name_a_reserved_corpus_path(self) -> None:
         offenders: list[str] = []
         for path in sorted(REFEREE.rglob("*.py")):
             text = path.read_text(encoding="utf-8")

@@ -19,7 +19,7 @@ them, so it is this package, not that one, that is allowed to ask the sealed que
 
 **Pool files are never committed.** They are seed numbers, not data, but a seed number that names
 which plants are secret is itself the secret. Every path this module writes to lives wherever the
-environment variable points — see ``docs/referee/recon.md`` for why none of the fixtures below
+environment variable points — none of the fixtures below
 point inside the repository — and `.gitignore` carries a defensive pattern in case one ever does:
 a file is a seed vault to this convention only if its name ends in ``.seedvault.json``.
 """

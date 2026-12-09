@@ -2,7 +2,7 @@
 """Count the law-page invariants on a development corpus (ADR 0333).
 
 ADR 0325 named the inlet. ADR 0333 declares this run: the eight structural bars from
-section 4 of ``docs/zero-to-one-master-plan.md``, each one a count whose bar is 0. This
+the declared-law page's eight invariants, each one a count whose bar is 0. This
 command reports counts. **It reports no detection rate, no recall, no false-alarm rate,
 no latency and no magnitude**, and nothing it prints may be restated as one.
 

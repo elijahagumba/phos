@@ -95,21 +95,21 @@ flowchart LR
 
 Three detectors were built, measured, and then refused. They are still in this repository, with the records that killed them.
 
-**One caught more attacks and was refused anyway.** 53 of 70, against the shipping engine's 32, losing nothing. It arrived a few seconds later. The bar forbade a later alarm. [ADR 0286](docs/adr/0286-an-appended-column-cannot-win-a-slot-without-taking-the-alert.md)
+**One caught more attacks and was refused anyway.** 53 of 70, against the shipping engine's 32, losing nothing. It arrived a few seconds later. The bar forbade a later alarm. ADR 0286
 
 <img src=".github/assets/readme/chart-lane3-delay.svg" width="100%" alt="Lane 3's dial, ADR 0286. The frozen engine catches 32 of 70 attacks with a median alarm delay of 1 second. Every setting of lane 3's one free parameter catches more attacks and alerts later: 39 at 2 seconds, 42 at 3 seconds, 42 at 4 seconds, and 53 at 5 seconds. A simulated plant, so a diagnosis and not a real-plant result.">
 
-**One modelled the plant properly and made us blinder.** Quieter on false alarms, and it caught a quarter fewer attacks. Some of what the shipping engine detects turns out to be a side effect of its own bad fit. We would rather you read that here than find it yourself. [ADR 0288](docs/adr/0288-the-linear-predictors-misfit-is-load-bearing.md)
+**One modelled the plant properly and made us blinder.** Quieter on false alarms, and it caught a quarter fewer attacks. Some of what the shipping engine detects turns out to be a side effect of its own bad fit. We would rather you read that here than find it yourself. ADR 0288
 
 <img src=".github/assets/readme/chart-lane4-quiet.svg" width="100%" alt="Lane 4, ADR 0288. The frozen engine catches 32 of 70 attacks at 28.00 false alarms a day on quiet data it had not seen. Bending its predictor to fit the plant better gives 24 of 70 at 20.00 false alarms a day with one knot, 25 of 70 at 24.00 with three knots, and 23 of 70 at 22.00 with five knots. Quieter and blinder at every setting. Neither axis starts at zero. A simulated plant, so a diagnosis and not a real-plant result.">
 
-**One ranked the queue, and the ranking pointed away.** Sorted by how loud each alert was, every real one landed in the bottom half of a 424-line queue. So Atlas does not rank. [ADR 0068](docs/adr/0068-the-atlas-operator-queue-cannot-be-ranked.md)
+**One ranked the queue, and the ranking pointed away.** Sorted by how loud each alert was, every real one landed in the bottom half of a 424-line queue. So Atlas does not rank. ADR 0068
 
 That third one has no chart, and the reason is worth stating. The record holds where the six true alerts sat in the queue — 187th, 204th, 255th, 320th, 348th and 359th of 424 — and the magnitude at seven budget cuts. It does not hold a loudness paired with an attack flag for every one of the 424 alerts, and the corpus that would rebuild them is one this project does not reopen. So the figure is not drawn, rather than drawn from something else.
 
 A project that publishes what it refused is making a different kind of promise from one that publishes only what worked.
 
-[Every refusal →](docs/refusal-register.md)
+Every refusal →
 
 ---
 
@@ -153,15 +153,15 @@ Version 1 meets 8 of its 12 criteria. The four it misses: the queue cannot be ra
 
 Before the law page, PHOS built residual detectors: they learn what normal looks like for a plant and report what no longer fits. They are still in the repository so every published figure can be rerun. **They are not the page, and the page carries none of their numbers.**
 
-On three editions of HAI, a real industrial testbed, the older engine caught **131 of 160** attacks inside the eight-alert budget, against **52** for the best baseline checked. That opponent was grouped min-max normalisation — an elementary baseline, named plainly here because a reader deserves to know what a comparison is worth. A multivariate VAR(1) baseline was also tried, and was louder. These editions had already been seen by the detector, so that figure is a status, not a held-out result. [ADR 0116](docs/adr/0116-a2-status-four-of-five-beyond-chance.md)
+On three editions of HAI, a real industrial testbed, the older engine caught **131 of 160** attacks inside the eight-alert budget, against **52** for the best baseline checked. That opponent was grouped min-max normalisation — an elementary baseline, named plainly here because a reader deserves to know what a comparison is worth. A multivariate VAR(1) baseline was also tried, and was louder. These editions had already been seen by the detector, so that figure is a status, not a held-out result. ADR 0116
 
 <img src=".github/assets/readme/chart-older-engine.svg" width="100%" alt="The older engine against the best grouped baseline checked, ADR 0116, inside eight alerts a shift. On HAI 21.03 it caught 42 of 50 against the baseline's 36 of 50. On HAI 22.04, 53 of 58 against 10 of 58. On HAI 23.05, 36 of 52 against 6 of 52. Each edition is scaled to its own attack count. The detector had already seen these editions, so this is a status and not a held-out result.">
 
 Ungated and unbudgeted, the same joint model covers every labelled attack window on HAI and posts **646.58 false alerts per normal hour** — **53.26** after grouping by physical unit, with precision near 0.005. That is the number the eight-alert budget exists to answer, and it is on this page because leaving it off would make the budget look like a feature rather than a necessity. It is frozen with its commit and seed, and it does not move without a new record, a new run and a new verdict.
 
-**On a real wind farm**, two years held back and scored once, with no attacks in it: 6 of 29 alerts were not explained by the turbines' own logs. [ADR 0178](docs/adr/0178-kelmarsh-held-back-years-were-scored-once.md)
+**On a real wind farm**, two years held back and scored once, with no attacks in it: 6 of 29 alerts were not explained by the turbines' own logs. ADR 0178
 
-**On simulated plants**, a diagnosis and not a result about a real plant: the lying sensor was named in **146 of 150** runs, none named wrong, and **0 of 80** simulated attacks were closed as maintenance, including 40 dressed up as maintenance. [ADR 0276](docs/adr/0276-lane-1-met-its-bar-on-held-out-runs.md)
+**On simulated plants**, a diagnosis and not a result about a real plant: the lying sensor was named in **146 of 150** runs, none named wrong, and **0 of 80** simulated attacks were closed as maintenance, including 40 dressed up as maintenance. ADR 0276
 
 <img src=".github/assets/readme/measured.svg" width="100%" alt="Measured. On three editions of HAI, a real industrial testbed, Atlas caught 131 of 160 attacks at 8 alerts a shift; the best baseline checked caught 52. On simulated runs it never saw, the lying sensor was named in 146 of 150, none named wrong. 0 of 80 simulated attacks were closed as maintenance, including 40 disguised as maintenance. On a real wind farm with no attacks in it, in two years held back and scored once, 6 of 29 alerts were not explained by the turbines' own logs. Simulated plants are a diagnosis, not a real-plant result.">
 
@@ -231,6 +231,43 @@ uv run pytest -q
 ```
 
 No datasets required: the suite runs on a fresh clone with nothing downloaded, and every skip names its reason. Public corpora are fetched separately and never committed.
+
+## Read the record
+
+Three files carry everything PHOS knows, and they are meant to be read in this order.
+
+**[FINDINGS.md](FINDINGS.md)** is the measured record. Every claim, the evidence behind it, and its
+status: held-out confirmed, development only, or refuted. Failures sit on the same footing as
+successes, because they cost the same to learn. It also carries the limits, each one paired with
+what would lift it, and the corpus state, including a data-integrity incident in November that we
+could not explain and which cost us two held-back corpora. It is about fifteen minutes to read.
+
+**[RESEARCH.md](RESEARCH.md)** is the open questions, ranked by the capability each would unlock.
+
+**[CLAUDE.md](CLAUDE.md)** is how the research is actually run. It is published because the method
+is part of the argument, and because a one-page method is easier to criticise than a buried one.
+
+### Papers
+
+**[A Reproduction Attempt on Three Simple Industrial Intrusion Detectors](docs/paper/reproduction-report-simple-iids.pdf)**
+(December 2026). We rebuilt three published baseline detectors from their paper, then ran the
+authors' own released code on the same corpus. The two implementations agree alert for alert.
+Neither reproduces the published table, and we document the four obstacles that stopped us rather
+than claiming the published figures are wrong, because we could not establish which release of the
+corpus that table describes. Source markdown is beside the PDF.
+
+### Where the decision records went
+
+Until 8 December 2026 this repository carried 345 numbered decision records. They were removed from
+the working tree that day, along with a large apparatus of rules, roles and process tooling that had
+started to cost more than it returned. Nothing was erased: every record remains in this
+repository's git history, at the last export before that date. `FINDINGS.md` carries what they
+established, in a form somebody can actually read.
+
+The short version of why: the process had become the measurable output. A detector that caught all
+nine slow attacks in a test, where the incumbent caught eight, was filed as "refused", because two
+of its declared pass conditions had been written so that only one of them could ever be met. That
+is in `FINDINGS.md` too.
 
 ## Talk to us
 

@@ -1,0 +1,107 @@
+{
+  "name": "haiend-23.05-2a814cebc9a66b06c9e5cd545e2d72e65d383737",
+  "domain": "ATLAS",
+  "release": "2a814cebc9a66b06c9e5cd545e2d72e65d383737",
+  "release_dir": null,
+  "answers_dir": null,
+  "attribution": "Shin, H.-K., Lee, W., Choi, S., Yun, J.-H., Min, B.-G. (2023). HAI security datasets. https://github.com/icsdataset/hai.",
+  "caveats": [],
+  "provenance": {
+    "dataset": "haiend-23.05",
+    "title": "HAIEnd 23.05 \u2014 boiler DCS internal-logic tags, collected with HAI 23.05",
+    "homepage": "https://github.com/icsdataset/hai/tree/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05",
+    "license": {
+      "spdx": "CC-BY-SA-4.0",
+      "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "url": "http://creativecommons.org/licenses/by-sa/4.0/",
+      "status": "explicit",
+      "evidence": "Read on 2026-10-04 at commit 2a814cebc9a66b06c9e5cd545e2d72e65d383737 of https://github.com/icsdataset/hai. The README heading '## License' states: This work is licensed under a Creative Commons Attribution-ShareAlike License (CC BY-SA 4.0), http://creativecommons.org/licenses/by-sa/4.0/. There is no LICENSE file in that tree. The same README's schema.org Dataset metadata table names CC BY 4.0 and links https://creativecommons.org/licenses/by/4.0/, dropping ShareAlike. The heading is the statement the integrated hai entry already treats as authoritative, so it is the statement recorded here. One statement covers every version; no version has its own licence file. The schema.org table is not a second confirming surface: it disagrees.",
+      "permits_research_use": true
+    },
+    "payload_license": null,
+    "citation": "Shin, H.-K., Lee, W., Choi, S., Yun, J.-H., Min, B.-G. (2023). HAI security datasets. https://github.com/icsdataset/hai.",
+    "files": [
+      {
+        "filename": "end-train1.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-train1.csv",
+        "role": "train",
+        "size_bytes": 256552242,
+        "sha256": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476",
+        "sha256_verified": true
+      },
+      {
+        "filename": "end-train2.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-train2.csv",
+        "role": "train",
+        "size_bytes": 266924893,
+        "sha256": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855",
+        "sha256_verified": true
+      },
+      {
+        "filename": "end-train3.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-train3.csv",
+        "role": "train",
+        "size_bytes": 115378733,
+        "sha256": "92dbb6a92a4f05cbd5cf9d6d9747a9e9938d544ef7fe1edb1954cabce52a4c08",
+        "sha256_verified": true
+      },
+      {
+        "filename": "end-train4.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-train4.csv",
+        "role": "train",
+        "size_bytes": 180186249,
+        "sha256": "b995dabac6321a34e5b69bdd01abec08f7f844dbdc489bdb5f9935a8da0b2038",
+        "sha256_verified": true
+      },
+      {
+        "filename": "end-test1.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-test1.csv",
+        "role": "test",
+        "size_bytes": 49351620,
+        "sha256": "e1929829ce3437281eddb97f549121ebc4676384a390136c2b052ce649eb8d58",
+        "sha256_verified": true
+      },
+      {
+        "filename": "end-test2.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-test2.csv",
+        "role": "test",
+        "size_bytes": 209737755,
+        "sha256": "587dc7a73eb92dd119dc7e3f902d2fa308b8af47352d1aa388ea5ef9da63390c",
+        "sha256_verified": true
+      },
+      {
+        "filename": "label-test1.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/label-test1.csv",
+        "role": "labels",
+        "size_bytes": 1242017,
+        "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc",
+        "sha256_verified": true
+      },
+      {
+        "filename": "label-test2.csv",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/label-test2.csv",
+        "role": "labels",
+        "size_bytes": 4500018,
+        "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92",
+        "sha256_verified": true
+      },
+      {
+        "filename": "summary_label1.txt",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/summary_label1.txt",
+        "role": "summary",
+        "size_bytes": 1591,
+        "sha256": "9d8fb32ee1e816c88f93c8d661f90a7736802582d3572a1e1ebd953783353da6",
+        "sha256_verified": true
+      },
+      {
+        "filename": "summary_label2.txt",
+        "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/summary_label2.txt",
+        "role": "summary",
+        "size_bytes": 2911,
+        "sha256": "b564024a105981415a81dd1b338a48ad7ad5be511849884232540f1a6550e5c1",
+        "sha256_verified": true
+      }
+    ],
+    "note": "Generated by scripts/fetch_datasets.py. The release this describes is git-ignored and is never committed."
+  }
+}

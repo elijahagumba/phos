@@ -27,6 +27,6 @@ from correlations as the public row. Not `torch`. HAI three-way later measured
 `atlas-var1` at **14071.07** FP/hour (ADR 0064); that is louder than snapshot
 Mahalanobis and is refused as the public detector.
 
-The decisions are [ADR 0054](../docs/adr/0054-var-residual-is-a-named-experiment.md)
-and [ADR 0055](../docs/adr/0055-starved-modes-fall-back-forgery-unhandled.md).
-HAI measurement: [ADR 0064](../docs/adr/0064-var1-on-hai-is-louder-than-snapshot-mahalanobis.md).
+The decisions are ADR 0054
+and ADR 0055.
+HAI measurement: ADR 0064.

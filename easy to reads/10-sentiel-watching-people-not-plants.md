@@ -82,10 +82,10 @@ The five explanations:
 
 Hypothesis confidences remain **uncalibrated** and must not be surfaced as probabilities. Stories
 leave `overall_confidence` unset
-([ADR 0045](../docs/adr/0045-sentiel-ranking-shares-0036-narrative-confidence-unset.md)). When two
+(ADR 0045). When two
 contentful explanations sit at the same ceiling, Sentiel **raises insufficient evidence** rather
 than naming `benign_role_change` because it sorts first — the same rule Atlas uses
-([ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md)). 6C changed
+(ADR 0036). 6C changed
 **explanation**, not the detection ranking from 6B.
 
 ## Busy days should not lead the queue
@@ -98,7 +98,7 @@ cannot support, and without moving the 10% reference row.
 That policy has now been **measured on CERT r3.1**. At 48 alerts it **lost** to the 6B scorer
 (precision **0.104 → 0.083**, still one of two insiders). 6B remains the headline.
 `:precision` is an experiment name, not the SOC contract. See
-[ADR 0032](../docs/adr/0032-precision-policy-lost-on-cert-at-48.md).
+ADR 0032.
 
 A second opt-in, **chronic volume decay**, treats a backup *week* as one pattern rather than
 eight tickets. Day one is unchanged; a thumb-drive onset is never decayed. On a 48-person
@@ -120,11 +120,11 @@ adding chronic decay **did not move** that operating point. Those numbers are no
 
 ## Where to read more
 
-- Decisions: [ADR 0020](../docs/adr/0020-enterprise-data-intake-entity-scoped-truth-and-what-cert-actually-ships.md),
-  [ADR 0021](../docs/adr/0021-sentiel-feature-enrichment-a-causal-trailing-history-and-the-budget-that-bounded-it.md),
-  [ADR 0022](../docs/adr/0022-peer-group-baselining-and-the-scoring-shape-that-survives-a-wide-feature-set.md),
-  [ADR 0023](../docs/adr/0023-per-entity-reasoning-the-completed-competing-set-and-what-cert-r4-2-can-unblock.md),
-  [ADR 0028](../docs/adr/0028-precision-policy-volume-peer-match-and-the-family-gate.md),
-  [ADR 0030](../docs/adr/0030-moment-dwell-and-chronic-volume-decay.md),
-  [ADR 0032](../docs/adr/0032-precision-policy-lost-on-cert-at-48.md),
-  [ADR 0045](../docs/adr/0045-sentiel-ranking-shares-0036-narrative-confidence-unset.md)
+- Decisions: ADR 0020,
+  ADR 0021,
+  ADR 0022,
+  ADR 0023,
+  ADR 0028,
+  ADR 0030,
+  ADR 0032,
+  ADR 0045

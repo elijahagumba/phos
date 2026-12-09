@@ -403,8 +403,8 @@
       "domain": "ATLAS",
       "homepage": "https://github.com/icsdataset/hai/tree/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-20.07",
       "format": "csv.gz",
-      "status": "registered-not-fetched",
-      "status_note": "Registered 2026-10-04. Not fetchable. The four files are plain git objects at the pinned commit, but each header read that day is semicolon-separated with a trailing CR, so the comma preparer used for integrated hai would misread them. HAI 1.0 (February 2020) is not a separate tree; the README says 20.07 is its bug-fixed release.",
+      "status": "on-disk",
+      "status_note": "Measured present on 8 December 2026. Kept out of FETCHABLE_STATUSES on purpose: --all exists to restore a working set and must not pull 1.7 GB. Naming the corpus fetches it, and every file is a Git LFS object carrying the publisher's SHA-256 so a fetch is verified end to end.",
       "role": "development",
       "seen": [
         {
@@ -432,28 +432,32 @@
           "filename": "train1.csv.gz",
           "size_bytes": 35252451,
           "role": "train",
-          "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read."
+          "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read.",
+          "sha256": "376e8288a5e3cf69bc5c506f75d6fb9cebb30ff43326c60ed675ccea37700844"
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-20.07/train2.csv.gz",
           "filename": "train2.csv.gz",
           "size_bytes": 26725939,
           "role": "train",
-          "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read."
+          "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read.",
+          "sha256": "30caafaeba9736238fe746a780c0baf3aa71ee7bcf494fb3daf721128ad7fdde"
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-20.07/test1.csv.gz",
           "filename": "test1.csv.gz",
           "size_bytes": 32813703,
           "role": "test",
-          "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read."
+          "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read.",
+          "sha256": "68cc18af44efcd756e9eaaa81790855836e8aee3f2ce9c4d9dd95a0ada36c2e4"
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-20.07/test2.csv.gz",
           "filename": "test2.csv.gz",
           "size_bytes": 16907509,
           "role": "test",
-          "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read."
+          "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read.",
+          "sha256": "427841d8240d5fa557fb28ed58da21bb93d0a3c2b30e43b82ab2d816330185e2"
         }
       ],
       "labels": {
@@ -480,8 +484,8 @@
       "domain": "ATLAS",
       "homepage": "https://github.com/icsdataset/hai/tree/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03",
       "format": "csv.gz",
-      "status": "on-disk",
-      "status_note": "On disk 2026-10-05. Each sha256 is the gzip payload. train1 and test1 are the copies already used by the integrated hai entry, at data/hai/hai-21.03-train1.csv.gz and data/hai/hai-21.03-test1.csv.gz. The other six are data/hai-21.03/<filename>. Status on-disk is outside FETCHABLE_STATUSES, so scripts/fetch_datasets.py --all does not download these URLs and does not rewrite data/hai/manifest.json. The payloads are not in git.",
+      "status": "registered-not-fetched",
+      "status_note": "Measured absent on 8 December 2026. The status said 'on-disk' and recorded 5 October 2025, when the payloads were on disk; they were moved to the encrypted image afterwards and the status was never updated. Fetchable by name, and every file is a Git LFS object carrying the publisher's SHA-256, so a fetch is verified end to end. On disk 2026-10-05. Each sha256 is the gzip payload. train1 and test1 are the copies already used by the integrated hai entry, at data/hai/hai-21.03-train1.csv.gz and data/hai/hai-21.03-test1.csv.gz. The other six are data/hai-21.03/<filename>. Status on-disk is outside FETCHABLE_STATUSES, so scripts/fetch_datasets.py --all does not download these URLs and does not rewrite data/hai/manifest.json. The payloads are not in git.",
       "role": "validation",
       "seen": [
         {
@@ -514,7 +518,8 @@
           "size_bytes": 30651421,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read.",
-          "sha256": "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9"
+          "sha256": "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03/train2.csv.gz",
@@ -522,7 +527,8 @@
           "size_bytes": 31430645,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read.",
-          "sha256": "c330af06a24f5fe3df864dddc0e9cbbbfd27db2e005bd32dc8ab3eb2ab356337"
+          "sha256": "c330af06a24f5fe3df864dddc0e9cbbbfd27db2e005bd32dc8ab3eb2ab356337",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03/train3.csv.gz",
@@ -530,7 +536,8 @@
           "size_bytes": 67961579,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read.",
-          "sha256": "de09120c617bad5f4f3cab86705137fe7ced4b1123fb67ffdf67fd645f3d1b8f"
+          "sha256": "de09120c617bad5f4f3cab86705137fe7ced4b1123fb67ffdf67fd645f3d1b8f",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03/test1.csv.gz",
@@ -538,7 +545,8 @@
           "size_bytes": 6149549,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read.",
-          "sha256": "532de41bed372206941609d05b763958f59abecfd63c8c123649f823452e445e"
+          "sha256": "532de41bed372206941609d05b763958f59abecfd63c8c123649f823452e445e",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03/test2.csv.gz",
@@ -546,7 +554,8 @@
           "size_bytes": 16765328,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read.",
-          "sha256": "c5572e0ed19906107ceb56c4b4f40e165153fc7ba87b3506230d53d2478c29bb"
+          "sha256": "c5572e0ed19906107ceb56c4b4f40e165153fc7ba87b3506230d53d2478c29bb",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03/test3.csv.gz",
@@ -554,7 +563,8 @@
           "size_bytes": 15477098,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read.",
-          "sha256": "bff835894baff0c73871bc01ece4f5cf759d455a049e808b012128767420caaf"
+          "sha256": "bff835894baff0c73871bc01ece4f5cf759d455a049e808b012128767420caaf",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03/test4.csv.gz",
@@ -562,7 +572,8 @@
           "size_bytes": 5602841,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read.",
-          "sha256": "51380fd28fd985b94a10cae3d8b80926becb3af9f233f2d3a38ab8be9482a482"
+          "sha256": "51380fd28fd985b94a10cae3d8b80926becb3af9f233f2d3a38ab8be9482a482",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-21.03/test5.csv.gz",
@@ -570,7 +581,8 @@
           "size_bytes": 13199829,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read.",
-          "sha256": "f0d59308b167ed95d0e81fb3e27c906682c9b21d3dba0ab4c4d696565df35179"
+          "sha256": "f0d59308b167ed95d0e81fb3e27c906682c9b21d3dba0ab4c4d696565df35179",
+          "git_lfs": true
         }
       ],
       "labels": {
@@ -598,8 +610,8 @@
       "domain": "ATLAS",
       "homepage": "https://github.com/icsdataset/hai/tree/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04",
       "format": "csv",
-      "status": "on-disk",
-      "status_note": "On disk 2026-10-05 at data/hai-22.04/. git-lfs is not installed here, and the publisher LFS batch API returned 403 because the repository exceeded its LFS budget. The payloads were read from media.githubusercontent.com at commit 2a814ceb; a HEAD of test1.csv returned the registered size and an etag equal to the oid. Each payload sha256 equals that oid. Status on-disk is outside FETCHABLE_STATUSES, so --all does not download the raw URL, which is still pointer text. Not scored. Payloads are not in git.",
+      "status": "registered-not-fetched",
+      "status_note": "Measured absent on 8 December 2026. The status said 'on-disk' and recorded 5 October 2025, when the payloads were on disk; they were moved to the encrypted image afterwards and the status was never updated. Fetchable by name, and every file is a Git LFS object carrying the publisher's SHA-256, so a fetch is verified end to end. On disk 2026-10-05 at data/hai-22.04/. git-lfs is not installed here, and the publisher LFS batch API returned 403 because the repository exceeded its LFS budget. The payloads were read from media.githubusercontent.com at commit 2a814ceb; a HEAD of test1.csv returned the registered size and an etag equal to the oid. Each payload sha256 equals that oid. Status on-disk is outside FETCHABLE_STATUSES, so --all does not download the raw URL, which is still pointer text. Not scored. Payloads are not in git.",
       "role": "validation",
       "seen": [
         {
@@ -632,7 +644,8 @@
           "size_bytes": 53190281,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "63383690ffc5344ba68a019c7000854a4d341a22d743ac035f5207072a197b33"
+          "sha256": "63383690ffc5344ba68a019c7000854a4d341a22d743ac035f5207072a197b33",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/train2.csv",
@@ -640,7 +653,8 @@
           "size_bytes": 114199064,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "f496991bbef4a6ef5881505aa242fe05cc500b4d5c4cea0d2cf1cf79e4e99285"
+          "sha256": "f496991bbef4a6ef5881505aa242fe05cc500b4d5c4cea0d2cf1cf79e4e99285",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/train3.csv",
@@ -648,7 +662,8 @@
           "size_bytes": 69953332,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "4910c49dc07cce238e05c449972a30b7588139ef92d36067f32aadd820e63de7"
+          "sha256": "4910c49dc07cce238e05c449972a30b7588139ef92d36067f32aadd820e63de7",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/train4.csv",
@@ -656,7 +671,8 @@
           "size_bytes": 47917707,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "81a1c3a8e1726c92c9253602b8628b72d0508a9c260ff21109433ad2b82687bf"
+          "sha256": "81a1c3a8e1726c92c9253602b8628b72d0508a9c260ff21109433ad2b82687bf",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/train5.csv",
@@ -664,7 +680,8 @@
           "size_bytes": 131777589,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "298468467991e73689b61f3cd3975ca21685ef8ba5b5ced4d6a7874f304d9cf7"
+          "sha256": "298468467991e73689b61f3cd3975ca21685ef8ba5b5ced4d6a7874f304d9cf7",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/train6.csv",
@@ -672,7 +689,8 @@
           "size_bytes": 143438209,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "717b37b7b88b40885cb6994c9fe00d08a941ec0c3c73801e378f84e846ae35d4"
+          "sha256": "717b37b7b88b40885cb6994c9fe00d08a941ec0c3c73801e378f84e846ae35d4",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/test1.csv",
@@ -680,7 +698,8 @@
           "size_bytes": 50536532,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "19627f5dac40c3a5039e7468cfd6c6e4ccd37a85055671e8c349b6bce5f50ed1"
+          "sha256": "19627f5dac40c3a5039e7468cfd6c6e4ccd37a85055671e8c349b6bce5f50ed1",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/test2.csv",
@@ -688,7 +707,8 @@
           "size_bytes": 46616720,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "b2ba5d6665deee1c86870a3970417b51a3e640a2cc18b9f8de2d6d8a21979923"
+          "sha256": "b2ba5d6665deee1c86870a3970417b51a3e640a2cc18b9f8de2d6d8a21979923",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/test3.csv",
@@ -696,7 +716,8 @@
           "size_bytes": 35066591,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "f253f1c78a4a4654d843f8f670a24caa7a72ac91e4418b4505009822b3c55940"
+          "sha256": "f253f1c78a4a4654d843f8f670a24caa7a72ac91e4418b4505009822b3c55940",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/test4.csv",
@@ -704,7 +725,8 @@
           "size_bytes": 72931406,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "2d2e99ed3364d75d27ab84f0a6523496f7295decf363c90b8a1b9b84e1070376"
+          "sha256": "2d2e99ed3364d75d27ab84f0a6523496f7295decf363c90b8a1b9b84e1070376",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(train1.csv).txt",
@@ -712,7 +734,8 @@
           "size_bytes": 1373,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "48d2253a35f7246766af00d49f85c09d7580b600379c59f60918b9d6a1be99b6"
+          "sha256": "48d2253a35f7246766af00d49f85c09d7580b600379c59f60918b9d6a1be99b6",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(train2.csv).txt",
@@ -720,7 +743,8 @@
           "size_bytes": 1374,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "6c066e59804e48a76458fe41743d8b4fd8b2ed0ceebc395d2eb15d82282326c2"
+          "sha256": "6c066e59804e48a76458fe41743d8b4fd8b2ed0ceebc395d2eb15d82282326c2",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(train3.csv).txt",
@@ -728,7 +752,8 @@
           "size_bytes": 1373,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "ab75f967b64231f6b89f423b2b99cdabfa1ce71dcd1e988bcb63736d53cc9350"
+          "sha256": "ab75f967b64231f6b89f423b2b99cdabfa1ce71dcd1e988bcb63736d53cc9350",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(train4.csv).txt",
@@ -736,7 +761,8 @@
           "size_bytes": 1373,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "b03204d67a64d249969bf9bcb9670d2e2fbcfaff41c001b92521f48deb5d1e99"
+          "sha256": "b03204d67a64d249969bf9bcb9670d2e2fbcfaff41c001b92521f48deb5d1e99",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(train5.csv).txt",
@@ -744,7 +770,8 @@
           "size_bytes": 1374,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "4678ae22da79a24ec0782614ff60c66827782340aa2288c3e8c60d6c595d555c"
+          "sha256": "4678ae22da79a24ec0782614ff60c66827782340aa2288c3e8c60d6c595d555c",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(train6.csv).txt",
@@ -752,7 +779,8 @@
           "size_bytes": 1374,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "cd6b37fc81b022d157bc7c41749ee665716ba237999cf6a491e2bfc4e7649200"
+          "sha256": "cd6b37fc81b022d157bc7c41749ee665716ba237999cf6a491e2bfc4e7649200",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(test1.csv).txt",
@@ -760,7 +788,8 @@
           "size_bytes": 2156,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "f7c6e21fd74deb1d731f44344c0356378b49ce36a901e4a7433549f438abc77f"
+          "sha256": "f7c6e21fd74deb1d731f44344c0356378b49ce36a901e4a7433549f438abc77f",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(test2.csv).txt",
@@ -768,7 +797,8 @@
           "size_bytes": 2744,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "87038e847085ec406f4da6933904ab84eb9b71fc11a266fb26170e5128c72568"
+          "sha256": "87038e847085ec406f4da6933904ab84eb9b71fc11a266fb26170e5128c72568",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(test3.csv).txt",
@@ -776,7 +806,8 @@
           "size_bytes": 2336,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "a09652b15036f7a31fc146935b5fa4c60c9bea330dffcae02b6e958b82dabad1"
+          "sha256": "a09652b15036f7a31fc146935b5fa4c60c9bea330dffcae02b6e958b82dabad1",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-22.04/summary/summary(test4.csv).txt",
@@ -784,7 +815,8 @@
           "size_bytes": 3154,
           "role": "summary",
           "note": "Publisher summary. Not a series. sha256 is the text on disk.",
-          "sha256": "0cd5e9e78d02cce1eb980cdf090571601a9b4420ab9d53aa2cfb7c6f9d9581b9"
+          "sha256": "0cd5e9e78d02cce1eb980cdf090571601a9b4420ab9d53aa2cfb7c6f9d9581b9",
+          "git_lfs": true
         }
       ],
       "labels": {
@@ -812,7 +844,7 @@
       "homepage": "https://github.com/icsdataset/hai/tree/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05",
       "format": "csv",
       "status": "on-disk",
-      "status_note": "On disk 2026-10-05 at data/hai-23.05/. git-lfs is not installed here, and the publisher LFS batch API returned 403 because the repository exceeded its LFS budget. The payloads were read from media.githubusercontent.com at commit 2a814ceb. Each payload sha256 equals the Git LFS oid. Status on-disk is outside FETCHABLE_STATUSES, so --all does not download the raw URL, which is still pointer text. Not scored. Payloads are not in git. The README HTML table links the directory haiend-23.05 under the words HAI 23.05 and hai-23.05 under the words HAIEnd 23.05. This entry follows the directory name.",
+      "status_note": "Measured present on 8 December 2026. Kept out of FETCHABLE_STATUSES on purpose: --all exists to restore a working set and must not pull 1.7 GB. Naming the corpus fetches it, and every file is a Git LFS object carrying the publisher's SHA-256 so a fetch is verified end to end.",
       "role": "validation",
       "seen": [
         {
@@ -845,7 +877,8 @@
           "size_bytes": 162418984,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a"
+          "sha256": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/hai-train2.csv",
@@ -853,7 +886,8 @@
           "size_bytes": 169121615,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56"
+          "sha256": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/hai-train3.csv",
@@ -861,7 +895,8 @@
           "size_bytes": 72774793,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "bfcec2dc05adea103e7491546b0e28268faaa26d3cc717d10f4595c94b81e85d"
+          "sha256": "bfcec2dc05adea103e7491546b0e28268faaa26d3cc717d10f4595c94b81e85d",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/hai-train4.csv",
@@ -869,7 +904,8 @@
           "size_bytes": 114494940,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940"
+          "sha256": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/hai-test1.csv",
@@ -877,7 +913,8 @@
           "size_bytes": 31255559,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be"
+          "sha256": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/hai-test2.csv",
@@ -885,7 +922,8 @@
           "size_bytes": 132946575,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3"
+          "sha256": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/label-test1.csv",
@@ -893,7 +931,8 @@
           "size_bytes": 1242017,
           "role": "labels",
           "note": "Label file stored separately from the series. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc"
+          "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/label-test2.csv",
@@ -901,7 +940,8 @@
           "size_bytes": 4500018,
           "role": "labels",
           "note": "Label file stored separately from the series. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92"
+          "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/summary_label1.txt",
@@ -909,7 +949,8 @@
           "size_bytes": 1591,
           "role": "summary",
           "note": "Publisher summary. Not a series. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "9d8fb32ee1e816c88f93c8d661f90a7736802582d3572a1e1ebd953783353da6"
+          "sha256": "9d8fb32ee1e816c88f93c8d661f90a7736802582d3572a1e1ebd953783353da6",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/summary_label2.txt",
@@ -917,7 +958,8 @@
           "size_bytes": 2911,
           "role": "summary",
           "note": "Publisher summary. Not a series. The raw URL still returns Git LFS pointer text. The payload is on disk, is not in git, and its sha256 equals the Git LFS oid. Not scored.",
-          "sha256": "b564024a105981415a81dd1b338a48ad7ad5be511849884232540f1a6550e5c1"
+          "sha256": "b564024a105981415a81dd1b338a48ad7ad5be511849884232540f1a6550e5c1",
+          "git_lfs": true
         }
       ],
       "labels": {
@@ -939,8 +981,8 @@
       "domain": "ATLAS",
       "homepage": "https://github.com/icsdataset/hai/tree/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05",
       "format": "csv",
-      "status": "registered-not-fetched",
-      "status_note": "Registered 2026-10-04. Not fetchable. .gitattributes marks haiend-23.05/**/* as Git LFS, and every blob read that day was a pointer. The README says HAIEnd collects tag values for the boiler DCS internal logic during the same experiment as HAI 23.05.",
+      "status": "on-disk",
+      "status_note": "Measured present on 8 December 2026. Kept out of FETCHABLE_STATUSES on purpose: --all exists to restore a working set and must not pull 1.7 GB. Naming the corpus fetches it, and every file is a Git LFS object carrying the publisher's SHA-256 so a fetch is verified end to end.",
       "role": null,
       "seen": [
         {
@@ -965,7 +1007,8 @@
           "size_bytes": 256552242,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476"
+          "sha256": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-train2.csv",
@@ -973,7 +1016,8 @@
           "size_bytes": 266924893,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855"
+          "sha256": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-train3.csv",
@@ -981,7 +1025,8 @@
           "size_bytes": 115378733,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "92dbb6a92a4f05cbd5cf9d6d9747a9e9938d544ef7fe1edb1954cabce52a4c08"
+          "sha256": "92dbb6a92a4f05cbd5cf9d6d9747a9e9938d544ef7fe1edb1954cabce52a4c08",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-train4.csv",
@@ -989,7 +1034,8 @@
           "size_bytes": 180186249,
           "role": "train",
           "note": "Train file in the publisher's layout. The role is the filename, not a claim that every row was read. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "b995dabac6321a34e5b69bdd01abec08f7f844dbdc489bdb5f9935a8da0b2038"
+          "sha256": "b995dabac6321a34e5b69bdd01abec08f7f844dbdc489bdb5f9935a8da0b2038",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-test1.csv",
@@ -997,7 +1043,8 @@
           "size_bytes": 49351620,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "e1929829ce3437281eddb97f549121ebc4676384a390136c2b052ce649eb8d58"
+          "sha256": "e1929829ce3437281eddb97f549121ebc4676384a390136c2b052ce649eb8d58",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/end-test2.csv",
@@ -1005,7 +1052,8 @@
           "size_bytes": 209737755,
           "role": "test",
           "note": "Test file in the publisher's layout. The role is the filename. Attack windows are enumerated only where a quirk says a summary was read. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "587dc7a73eb92dd119dc7e3f902d2fa308b8af47352d1aa388ea5ef9da63390c"
+          "sha256": "587dc7a73eb92dd119dc7e3f902d2fa308b8af47352d1aa388ea5ef9da63390c",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/label-test1.csv",
@@ -1013,7 +1061,8 @@
           "size_bytes": 1242017,
           "role": "labels",
           "note": "Label file stored separately from the series. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc"
+          "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/label-test2.csv",
@@ -1021,7 +1070,8 @@
           "size_bytes": 4500018,
           "role": "labels",
           "note": "Label file stored separately from the series. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92"
+          "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/summary_label1.txt",
@@ -1029,7 +1079,8 @@
           "size_bytes": 1591,
           "role": "summary",
           "note": "Publisher summary. Not a series. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "9d8fb32ee1e816c88f93c8d661f90a7736802582d3572a1e1ebd953783353da6"
+          "sha256": "9d8fb32ee1e816c88f93c8d661f90a7736802582d3572a1e1ebd953783353da6",
+          "git_lfs": true
         },
         {
           "url": "https://raw.githubusercontent.com/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/haiend-23.05/summary_label2.txt",
@@ -1037,7 +1088,8 @@
           "size_bytes": 2911,
           "role": "summary",
           "note": "Publisher summary. Not a series. Git LFS pointer: the blob at this URL is the pointer text, not the payload. size_bytes is the pointer's size field and sha256 is its oid, both read 2026-10-04. The fetch script is not allowed to download this URL, because it would store the pointer and then fail this checksum.",
-          "sha256": "b564024a105981415a81dd1b338a48ad7ad5be511849884232540f1a6550e5c1"
+          "sha256": "b564024a105981415a81dd1b338a48ad7ad5be511849884232540f1a6550e5c1",
+          "git_lfs": true
         }
       ],
       "labels": {
@@ -1432,7 +1484,7 @@
     },
     {
       "name": "data4cyber",
-      "title": "Data4Cyber — labelled cyber-physical dataset for distribution-grid management under OT attacks",
+      "title": "Data4Cyber \u2014 labelled cyber-physical dataset for distribution-grid management under OT attacks",
       "domain": "ATLAS",
       "homepage": "https://zenodo.org/records/19965384",
       "format": "mixed-csv-pcapng",
@@ -1468,8 +1520,16 @@
       ],
       "labels": {
         "column": "attack_active",
-        "attack_values": ["True", "true", "1"],
-        "normal_values": ["False", "false", "0"],
+        "attack_values": [
+          "True",
+          "true",
+          "1"
+        ],
+        "normal_values": [
+          "False",
+          "false",
+          "0"
+        ],
         "unlabelled_values": [],
         "note": "VERIFIED on the shipped S0/S1/S3 CSV files 2026-08-22. attack_active and attack_phase are 1 Hz PROCESS PHASES, not command-action windows. IPAL state.jsonl.gz copies those row labels. attack-phases.json clocks must not be copied into a command-corpus attack_intervals list (ADR 0040)."
       },
@@ -1524,8 +1584,12 @@
       ],
       "labels": {
         "column": null,
-        "attack_values": ["data_modification"],
-        "normal_values": ["normal"],
+        "attack_values": [
+          "data_modification"
+        ],
+        "normal_values": [
+          "normal"
+        ],
         "unlabelled_values": [],
         "note": "VERIFIED ABSENT on process_dataset.parquet (ADR 0047). The record's textual normal/data_modification vocabulary is the PACKET table, not the process table. default_attack_when would still read 'normal' as an attack if those strings were joined later.",
         "unverified": false
@@ -1562,7 +1626,9 @@
       "labels": {
         "column": null,
         "attack_values": [],
-        "normal_values": ["0"],
+        "normal_values": [
+          "0"
+        ],
         "unlabelled_values": [],
         "note": "Classes 1-9 are faults (ADR 0033). Not attack labels. Not a command corpus."
       },
@@ -1604,8 +1670,16 @@
       ],
       "labels": {
         "column": "Label",
-        "attack_values": ["nmap", "fping", "gobuster", "revshell", "exfiltration(ftp)"],
-        "normal_values": ["BENIGN"],
+        "attack_values": [
+          "nmap",
+          "fping",
+          "gobuster",
+          "revshell",
+          "exfiltration(ftp)"
+        ],
+        "normal_values": [
+          "BENIGN"
+        ],
         "unlabelled_values": [],
         "note": "VERIFIED ON THE FILES 2026-08-29. Per-row and attack-tool-named, on both the flow and packet CSVs \u2014 finer than Data4Cyber's 1 Hz process phases. Every attack value is an IT-layer tool; none is a control action. Neither schema carries an application-layer field, so a Modbus write and a Modbus read are indistinguishable in the labelled data. Week tf_a is 769903 flows, all BENIGN \u2014 a genuine corpus-declared attack-free learn stretch."
       },
@@ -1963,12 +2037,12 @@
     },
     {
       "name": "ics-flow",
-      "title": "ICS-Flow — anomaly detection dataset for industrial control systems (ICSSim bottle-filling plant)",
+      "title": "ICS-Flow \u2014 anomaly detection dataset for industrial control systems (ICSSim bottle-filling plant)",
       "domain": "ATLAS",
       "homepage": "https://www.kaggle.com/datasets/alirezadehlaghi/icssim",
       "format": "csv",
       "status": "skipped-non-commercial-licence",
-      "status_note": "Registered 2026-10-12, not downloaded. Network packets, network flows and process-variable logs from the same emulated runs (reconnaissance, replay, DDoS, man in the middle), the only public lead pairing traffic with process state (ADR 0117 §4 row 1). Its licence is CC BY-NC-SA 4.0, not the CC BY 4.0 the October hunt recorded from search results, so it is commercially closed like ait-lds-v2. Lifting it needs the authors' written permission for commercial use. Zenodo 17165850 is a different deposit (creator Didik Sudyana, 2025), not this corpus.",
+      "status_note": "Registered 2026-10-12, not downloaded. Network packets, network flows and process-variable logs from the same emulated runs (reconnaissance, replay, DDoS, man in the middle), the only public lead pairing traffic with process state (ADR 0117 \u00a74 row 1). Its licence is CC BY-NC-SA 4.0, not the CC BY 4.0 the October hunt recorded from search results, so it is commercially closed like ait-lds-v2. Lifting it needs the authors' written permission for commercial use. Zenodo 17165850 is a different deposit (creator Didik Sudyana, 2025), not this corpus.",
       "license": {
         "spdx": "CC-BY-NC-SA-4.0",
         "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",

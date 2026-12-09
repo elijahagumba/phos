@@ -62,7 +62,7 @@ def leading_hypothesis(
     """Return a narrative's leading hypothesis, by the repository's one fixed tie-break.
 
     Sorted by ``(-confidence, template_id)`` ascending — the same order `phos.reasoning.belief`
-    ranks hypotheses in, and never inverted: `docs/rules/command-ranking.md`'s sibling rule for
+    ranks hypotheses in, and never inverted: the command-ranking rule's sibling rule for
     Atlas's own engine applies here with the same force, so nothing in this module may reorder
     ties so that `unauthorised_control_activity` wins them.
 

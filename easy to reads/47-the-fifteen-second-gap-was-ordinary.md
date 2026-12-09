@@ -64,7 +64,7 @@ touched. A write from a device that has never commanded that target still leaves
 
 ## Where to read more
 
-- Decision: [ADR 0086](../docs/adr/0086-empirical-command-baseline.md)
-- The demo that found the alarm: [ADR 0085](../docs/adr/0085-phos-demo-runs-one-incident-end-to-end-and-names-its-misses.md)
+- Decision: ADR 0086
+- The demo that found the alarm: ADR 0085
 - Code: `src/phos/models/empirical.py`
 - The twenty runs: `eval_runs/sandbox/adr0086-empirical-command-baseline/measurement.md`

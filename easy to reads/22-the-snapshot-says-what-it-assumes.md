@@ -24,4 +24,4 @@ constants dropped in training, mixed-unit shrinkage flooring every band.
 Not a new detector. Not a quieter distillation row. Not permission to rewrite
 `_shrink` on the public comparison. Dynamics are a later session (C5).
 
-The decision is [ADR 0050](../docs/adr/0050-snapshot-joint-assumptions-are-executable.md).
+The decision is ADR 0050.

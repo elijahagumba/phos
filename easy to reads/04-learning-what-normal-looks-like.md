@@ -61,5 +61,5 @@ so we still have something to measure calibration *against*.
 ## Where to read more
 
 - Code: `src/phos/models/`
-- Decision: [ADR 0005](../docs/adr/0005-fit-score-separation-per-key-baselines-and-attack-free-splits.md)
-- Calibration: [ADR 0007](../docs/adr/0007-the-evidence-boundary-and-a-calibrated-confidence.md)
+- Decision: ADR 0005
+- Calibration: ADR 0007

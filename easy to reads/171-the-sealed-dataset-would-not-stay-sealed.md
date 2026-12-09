@@ -9,7 +9,7 @@ what "on trust" cost, and what replaced it.
 
     10|## The hole, exactly
 
-`docs/rules/data-tiers.md` is the file that says which datasets may be read. Some of them are
+the data rule in `CLAUDE.md` is the file that says which datasets may be read. Some of them are
 sealed: they were set aside as a final exam, and the rule lists them under a heading that reads
 **"Never read, score or iterate on"**. `hai-21.03` is one of them.
 
@@ -63,7 +63,7 @@ refused: hai-21.03 cannot be declared.
     50|## A test that reads the rule instead of restating it
 
 The test whose absence this whole episode was does something slightly unusual: it does not contain
-a list of sealed datasets. It opens `docs/rules/data-tiers.md`, parses it, and asserts that every
+a list of sealed datasets. It opens the data rule in `CLAUDE.md`, parses it, and asserts that every
 single name the rule puts under "never read" is refused at declaration — and refused again for every
 value the tier field is allowed to take.
 

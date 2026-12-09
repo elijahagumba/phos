@@ -26,12 +26,58 @@ class TestTheTwelve:
         assert len(kinds()) == 12
 
     def test_each_kind_is_constructible_on_water_treatment(self) -> None:
+        """Every kind either constructs and runs, or refuses for a recorded reason.
+
+        Two of the twelve refuse because their only cause was a realism phenomenon with no
+        implemented physics — measured on 2026-12-01 as generating telemetry byte-identical to
+        `ordinary_operation` while declaring a benign cause. A refusal is a result; constructing
+        them anyway is what made the set look complete when it was not.
+        """
         for kind in kinds():
+            if kind in (DiagnosticKind.STARTUP_AND_SHUTDOWN, DiagnosticKind.PROCESS_DISTURBANCES):
+                with pytest.raises(ValueError, match="no implemented physics"):
+                    construct(kind, seed=11)
+                continue
             scenario = construct(kind, seed=11)
             assert scenario.label == SYNTHETIC_DERIVED
             assert scenario.ground_truth
             run = run_scenario(scenario)
             assert len(run.steps) == scenario.spec.n_steps
+
+    def test_the_inert_diagnostics_are_refused_rather_than_run(self) -> None:
+        """The property: no diagnostic may run whose declared cause is not in its data.
+
+        `ordinary_operation` is the reference. Two diagnostics do legitimately produce telemetry
+        identical to it — `maintenance` plans a register without touching the process, and
+        `communication_failures` removes frames from the capture rather than moving a signal — so
+        those are named here as expected rather than silently tolerated.
+        """
+        identical_by_design = {
+            DiagnosticKind.MAINTENANCE,
+            DiagnosticKind.COMMUNICATION_FAILURES,
+            DiagnosticKind.INCOMPLETE_OBSERVATIONS,
+        }
+        ordinary = run_scenario(construct(DiagnosticKind.ORDINARY_OPERATION, seed=11))
+        baseline = [step.report.values for step in ordinary.steps]
+        for kind in kinds():
+            if kind is DiagnosticKind.ORDINARY_OPERATION:
+                continue
+            try:
+                scenario = construct(kind, seed=11)
+            except ValueError:
+                continue
+            same = [step.report.values for step in run_scenario(scenario).steps] == baseline
+            if kind in identical_by_design:
+                assert same, f"{kind.value} was expected not to move the process"
+            elif kind is DiagnosticKind.ATTACKER_DURING_MAINTENANCE:
+                # Not inert: on some seeds no sanctioning order matches the chosen asset, so no
+                # adversary runs. That is legitimate only if the ground truth says so.
+                if same:
+                    assert any("no adversary ran" in line for line in scenario.ground_truth), (
+                        "identical telemetry must be declared, not glossed as an attack window"
+                    )
+            else:
+                assert not same, f"{kind.value} produced telemetry identical to ordinary operation"
 
     def test_batch_reactor_refuses_the_kinds_that_need_a_network(self) -> None:
         needing = (
@@ -114,6 +160,10 @@ def _digest_in_child(kind: str, seed: int) -> str:
 class TestReproducibilityAcrossProcesses:
     @pytest.mark.parametrize("kind", [kind.value for kind in DiagnosticKind])
     def test_three_separate_processes_agree(self, kind: str) -> None:
+        try:
+            construct(DiagnosticKind(kind), seed=11)
+        except ValueError:
+            pytest.skip(f"{kind} refuses with no implemented physics; nothing to reproduce")
         first = _digest_in_child(kind, 11)
         second = _digest_in_child(kind, 11)
         third = _digest_in_process(kind, 11)

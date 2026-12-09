@@ -46,7 +46,7 @@ added on top of them. That is the whole test: on a saturated budget an accumulat
 slot only by outscoring a column that already had one.
 
 **Nothing here edits the frozen detector.** `atlas-v1-consistency` is on the frozen list in
-`docs/rules/data-tiers.md` and is consumed, never changed. This is a separate detector under a
+the data rule in `CLAUDE.md` and is consumed, never changed. This is a separate detector under a
 separate name, measured beside it (ADR 0273). Result name: ``atlas-drift-consistency``.
 """
 

@@ -22,7 +22,7 @@ within a phase the trace collapses and the floor falls with it — 1.65, 53.3, 4
 across the reactor's five phases — using `_shrink` completely unchanged. That matters: the
 measured alternative, making the shrinkage target scale-invariant, revives the batch plant but
 flags water treatment's attack-free holdout at *nearly twice* the rate of its attacked corpus. See
-[ADR 0018](../../../docs/adr/0018-phase-conditional-modelling-for-a-batch-process.md) for both
+ADR 0018 for both
 measurements and the options that were rejected.
 
 **What this is, honestly.** A mechanical lookup, not mode inference. The phase is read from a
@@ -123,7 +123,7 @@ stops where the transient stops: past that point it buys nothing and costs monot
 
 A duration rather than a sample count because settling is physics and physics runs in time; the
 same count would mean different things on corpora of different sample intervals. See
-[ADR 0019](../../../docs/adr/0019-the-settling-allowance-and-the-blind-window-it-is-bounded-by.md).
+ADR 0019.
 """
 
 

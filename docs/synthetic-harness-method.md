@@ -236,6 +236,22 @@ given that the covered-window case is a headline capability, is a real gap.
 positives from things nobody thought to simulate. The seven phenomena added here are the ones we
 could think of; the ones that matter are, almost by definition, the ones we could not.
 
+**Three of the seven phenomena were never implemented, and this was measured on 1 December 2026.**
+The realism planner drew startup transitions, grade changes and operator interventions, marked them
+all `resembles_attack`, counted them in the anti-bias check, and wrote them into `realism.json` as
+ground truth — while no plant physics read any of them. Running the water works twice from one seed
+and diffing the true state gave **zero** changed signals for each of the three. The corpora were
+byte-identical to quiet runs and the sidecars claimed events that did not happen. Two of the
+twelve U3 diagnostics were built entirely from these phenomena, so
+`startup_and_shutdown` and `process_disturbances` measured nothing and reported ordinary operation.
+`legitimate_operator_interventions` kept its real cause — the authorised HMI write — and lost only
+the inert label.
+
+`RealismProfile` now refuses those three at construction, and both diagnostics refuse rather than
+run. The benign class is honestly four kinds, not seven: ambient drift, ageing, sensor faults and
+comms dropouts. **That is a smaller benign class than this document used to describe, and the
+false-positive figures measured before the fix overstated what they had been tested against.**
+
 **Coverage collisions are rare and the sample is small.** Because the two schedules are genuinely
 independent, the number of attacks landing inside sanctioned windows in any one run is small and
 seed-dependent. Any statement about what Atlas does in the covered-window case rests on a handful

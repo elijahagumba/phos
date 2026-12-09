@@ -147,4 +147,4 @@ That is the trade, made deliberately and written down.
 [34](34-a-work-order-is-the-alibi-nobody-ships.md) and
 [38](38-the-writes-that-were-not-doing-anything.md) are the machinery the diagnostic environment
 builds on. The plan is `docs/usefulness-phase-roadmap.md`, its live state is
-`.phos_usefulness_state.json`, and the reasoning is ADR 0074.
+`RESEARCH.md`, and the reasoning is ADR 0074.

@@ -1,0 +1,582 @@
+{
+  "family": "correlation-break",
+  "generated_at": "2026-12-06T18:15:30.889940+00:00",
+  "git_commit": "d9b01d458e434dfdf21030fd845b3e6e16cde0a2",
+  "levels": [
+    "easy",
+    "moderate",
+    "hard",
+    "adversarial"
+  ],
+  "programme": "AGC-002",
+  "rows": [
+    {
+      "auc": 0.440663,
+      "auc_95ci": [
+        0.401314,
+        0.483142
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "33a9ccd16f19fe5077848b3e2fdae66af408968369b7287f9a58b420d18a1660",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.972769,
+      "auc_95ci": [
+        0.958981,
+        0.983791
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "33a9ccd16f19fe5077848b3e2fdae66af408968369b7287f9a58b420d18a1660",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.410687,
+      "auc_95ci": [
+        0.369109,
+        0.451369
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "530b753802da2fe65c6f3eaa0f1e432aaf1f53260d38c2c2f211cbec7a7b1eae",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.986081,
+      "auc_95ci": [
+        0.977616,
+        0.993328
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "530b753802da2fe65c6f3eaa0f1e432aaf1f53260d38c2c2f211cbec7a7b1eae",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.434281,
+      "auc_95ci": [
+        0.394233,
+        0.476366
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "1adfd1c6ab1d75992467688a49923eca7f0865fec3b2ff0459cfaadc48162296",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.992125,
+      "auc_95ci": [
+        0.986978,
+        0.996464
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "1adfd1c6ab1d75992467688a49923eca7f0865fec3b2ff0459cfaadc48162296",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.389875,
+      "auc_95ci": [
+        0.349374,
+        0.431981
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "6ba93ed8395f3ce19ebf6cb4f179e8cec8476024630529a3f8ff6c182a6a1e5a",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.996956,
+      "auc_95ci": [
+        0.994872,
+        0.998561
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "6ba93ed8395f3ce19ebf6cb4f179e8cec8476024630529a3f8ff6c182a6a1e5a",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.449469,
+      "auc_95ci": [
+        0.407165,
+        0.489818
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "42e90c55c460c053c4e0b48bfe62153941bb1b33853b3a85ab4a9548bbc1a9e2",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    },
+    {
+      "auc": 0.99155,
+      "auc_95ci": [
+        0.986049,
+        0.996112
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "easy",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "42e90c55c460c053c4e0b48bfe62153941bb1b33853b3a85ab4a9548bbc1a9e2",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    },
+    {
+      "auc": 0.471537,
+      "auc_95ci": [
+        0.431844,
+        0.511139
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "88b3450a799d5e17adb5c3bf79eb3644e7b1bc87b990ed60b3a731363b03d6bc",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.962,
+      "auc_95ci": [
+        0.944431,
+        0.975748
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "88b3450a799d5e17adb5c3bf79eb3644e7b1bc87b990ed60b3a731363b03d6bc",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.453444,
+      "auc_95ci": [
+        0.411938,
+        0.493678
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "98b3b7fe356dfa6e6d59c54c9979aa0fa8237e98721d0daea9d61b9320e50036",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.952981,
+      "auc_95ci": [
+        0.936896,
+        0.968106
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "98b3b7fe356dfa6e6d59c54c9979aa0fa8237e98721d0daea9d61b9320e50036",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.459375,
+      "auc_95ci": [
+        0.420809,
+        0.498857
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "9461e451cfce536825805dd0f86adc19736e3ce98785139f07ebb2ca10a5a796",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.989537,
+      "auc_95ci": [
+        0.983299,
+        0.994725
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "9461e451cfce536825805dd0f86adc19736e3ce98785139f07ebb2ca10a5a796",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.444381,
+      "auc_95ci": [
+        0.404049,
+        0.485399
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "63ecf25ab40c672dacbfa57f3cdc961360cea3860082ec4f6ecc4c4ff3065c7f",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.988988,
+      "auc_95ci": [
+        0.984085,
+        0.993085
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "63ecf25ab40c672dacbfa57f3cdc961360cea3860082ec4f6ecc4c4ff3065c7f",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.48325,
+      "auc_95ci": [
+        0.442763,
+        0.523556
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "863a86b9d5bf92bf604ff59f44aaf3437922cecae306c0ce0608cfe75c424d70",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    },
+    {
+      "auc": 0.986875,
+      "auc_95ci": [
+        0.98025,
+        0.992432
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "moderate",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "863a86b9d5bf92bf604ff59f44aaf3437922cecae306c0ce0608cfe75c424d70",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    },
+    {
+      "auc": 0.492,
+      "auc_95ci": [
+        0.45215,
+        0.530773
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "437c4fddfca6ee43f223510c7a982aef96018062aa886c0eac8a78e37e1e647a",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.9455,
+      "auc_95ci": [
+        0.926431,
+        0.961118
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "437c4fddfca6ee43f223510c7a982aef96018062aa886c0eac8a78e37e1e647a",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.489056,
+      "auc_95ci": [
+        0.447583,
+        0.529188
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "72ad7c0182791bcb5c5873f049c829e6163cff7db04d7602172e567d3935d65a",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.900406,
+      "auc_95ci": [
+        0.877168,
+        0.922875
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "72ad7c0182791bcb5c5873f049c829e6163cff7db04d7602172e567d3935d65a",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.478619,
+      "auc_95ci": [
+        0.439167,
+        0.516403
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "efc65e5b9049902cb1d475583012e1b276b5a58a9e2aa619f32f745f96624378",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.96535,
+      "auc_95ci": [
+        0.955034,
+        0.974967
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "efc65e5b9049902cb1d475583012e1b276b5a58a9e2aa619f32f745f96624378",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.479681,
+      "auc_95ci": [
+        0.438426,
+        0.519604
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "42aea3c308fa149f1fde3e22f8dcb74ee5545ea123017474c8359ec2dabcc444",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.959762,
+      "auc_95ci": [
+        0.947929,
+        0.971089
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "42aea3c308fa149f1fde3e22f8dcb74ee5545ea123017474c8359ec2dabcc444",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.510838,
+      "auc_95ci": [
+        0.471195,
+        0.55044
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "44bae01c0996e2f5e3a9c918a505774f81dffd333025b2de22407be6aff0db4e",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    },
+    {
+      "auc": 0.976525,
+      "auc_95ci": [
+        0.967805,
+        0.984244
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "hard",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "44bae01c0996e2f5e3a9c918a505774f81dffd333025b2de22407be6aff0db4e",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    },
+    {
+      "auc": 0.5023,
+      "auc_95ci": [
+        0.462214,
+        0.540953
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "bd34893d3b076f6616881d54b78d7d2c2f99dd9e9842863d9417dc4ceab6d465",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.882437,
+      "auc_95ci": [
+        0.857389,
+        0.90576
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "bd34893d3b076f6616881d54b78d7d2c2f99dd9e9842863d9417dc4ceab6d465",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 1
+    },
+    {
+      "auc": 0.508188,
+      "auc_95ci": [
+        0.466819,
+        0.548649
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "ed499b6ba353764dcf9f12c29d98703ee3ab3009da089d6f172450b9b2ba1f4c",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.766369,
+      "auc_95ci": [
+        0.732396,
+        0.798407
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "ed499b6ba353764dcf9f12c29d98703ee3ab3009da089d6f172450b9b2ba1f4c",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 2
+    },
+    {
+      "auc": 0.490387,
+      "auc_95ci": [
+        0.45053,
+        0.528162
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "a8fd16b88769022f57e7d899b079751279b7b19483ee116dbee9e948b25581d2",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.808819,
+      "auc_95ci": [
+        0.780184,
+        0.836974
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "a8fd16b88769022f57e7d899b079751279b7b19483ee116dbee9e948b25581d2",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 3
+    },
+    {
+      "auc": 0.495744,
+      "auc_95ci": [
+        0.455021,
+        0.535207
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "31a14977dfa00246426a37301a7d23f214ae8469b30be007f20eb86f53f78593",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.896663,
+      "auc_95ci": [
+        0.875953,
+        0.916306
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "31a14977dfa00246426a37301a7d23f214ae8469b30be007f20eb86f53f78593",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 4
+    },
+    {
+      "auc": 0.52555,
+      "auc_95ci": [
+        0.485071,
+        0.565031
+      ],
+      "detector": "reference-per-signal-robust-z",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "e81bcc733b064afc59e3bcd3a9ae08fc15d4aa96c41bbea667d4cab3fce52466",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    },
+    {
+      "auc": 0.907831,
+      "auc_95ci": [
+        0.889019,
+        0.926401
+      ],
+      "detector": "reference-windowed-covariance-kl",
+      "difficulty": "adversarial",
+      "family": "correlation-break-fixed-marginals",
+      "instance_digest": "e81bcc733b064afc59e3bcd3a9ae08fc15d4aa96c41bbea667d4cab3fce52466",
+      "n_abnormal": 400,
+      "n_judged": 800,
+      "seed": 5
+    }
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stage": "IX"
+}

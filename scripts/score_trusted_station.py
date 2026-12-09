@@ -35,7 +35,9 @@ from phos.eval.trusted_station import (
 
 DEVELOPMENT_OUTPUT = Path("eval_runs/build/d/trusted/h1-development.md")
 HELD_BACK_OUTPUT = Path("eval_runs/build/d/trusted/held-back.md")
-DECLARATION = Path("docs/adr/0254-trusted-station-held-back-is-declared.md")
+# The declaration a held-back score needs: written before the score runs, in the experiment's
+# own folder. Absent, this script refuses, which is the intended behaviour.
+DECLARATION = Path("experiments/trusted-station-held-back/DECLARATION.md")
 KNOWN_LINK_TESTS = (
     "tests/atlas/test_templates.py::test_a_function_change_on_a_known_link_still_supports_both",
     "tests/atlas/test_templates.py::test_a_silent_known_link_still_supports_both",

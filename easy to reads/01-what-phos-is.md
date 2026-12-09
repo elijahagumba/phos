@@ -60,4 +60,4 @@ rather than picking the story whose name comes first in the alphabet.
 - Project front page: `README.md`
 - Plain-English walkthroughs: `easy to reads/README.md`
 - Running engineering log: `PROGRESS.md`
-- Decision index: `docs/adr/README.md`
+- Decision index: `FINDINGS.md`

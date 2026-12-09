@@ -93,7 +93,7 @@ hypothesis confidence, **not** phase-conditional modelling on this corpus yet.
 
 ADR 0018 (per-phase models) is no longer blocked on a missing column. The operation logs
 declare `Executing step`. Scoring that register **raised** recall and **raised** false
-alarms ([ADR 0048](../docs/adr/0048-distillation-declared-phase-is-louder.md),
+alarms (ADR 0048,
 [note 20](20-the-recipe-log-made-atlas-louder.md)). The 2–3/day budget is **still refused**.
 What shipped without the register is a **distance gate** on the pooled joint model: quieter
 (~49 alerts/day-equivalent at the moment unit) and **half the perturbation recall**. That
@@ -104,8 +104,8 @@ story, and what it still is not, is
 
 - Join/prepare: `src/phos/eval/batch_distillation.py`
 - Registry status `integrated`; committed `data/batch-distillation/manifest.json`
-- Decision records: [ADR 0024](../docs/adr/0024-corpus-intake-a-confirmed-licence-a-version-pin-and-two-label-sources-that-disagree.md),
-  [ADR 0025](../docs/adr/0025-joining-batch-distillation-without-poisoning-the-false-positive-ruler.md)
+- Decision records: ADR 0024,
+  ADR 0025
 - Engineering log: `PROGRESS.md` PART C2
 
 The other two mixture families in the deposit are untouched. That is scope, not forgetfulness.

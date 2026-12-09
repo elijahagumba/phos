@@ -38,8 +38,8 @@ reproducibility still lists the tied ids in a stable order; it does not license 
 or naming Sentiel's `benign_role_change` because it sorts before `compromised_account`. Atlas
 and Sentiel stories both use the same ranker. The competing set **raises insufficient evidence**
 to the front. The rivals stay visible underneath. That is
-[ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md) and
-[ADR 0045](../docs/adr/0045-sentiel-ranking-shares-0036-narrative-confidence-unset.md).
+ADR 0036 and
+ADR 0045.
 
 ## Belief moves in small, reversible steps
 
@@ -70,7 +70,7 @@ window’s story: sharing a clock is not enough
 - Hypothesis **confidences** from the reasoning engine are **not** calibrated user-facing
   probabilities. They order explanations. They must not be shown as “82% sure this is an insider.”
   A story’s `overall_confidence` is left unset until that calibration exists
-  ([ADR 0045](../docs/adr/0045-sentiel-ranking-shares-0036-narrative-confidence-unset.md)).
+  (ADR 0045).
 - On plant telemetry alone, “attacker turned a valve” and “operator ran a legitimate change” can
   look identical. An **untyped** new command relationship still supports both. A **marked unknown
   master** does not: that finding contradicts maintenance. Known-link changes stay indistinguishable
@@ -80,9 +80,9 @@ window’s story: sharing a clock is not enough
 ## Where to read more
 
 - Code: `src/phos/reasoning/`
-- Decisions: [ADR 0007](../docs/adr/0007-the-evidence-boundary-and-a-calibrated-confidence.md),
-  [ADR 0008](../docs/adr/0008-template-based-hypotheses-log-odds-belief-and-the-residual.md),
-  [ADR 0027](../docs/adr/0027-unknown-master-writes-are-not-maintenance.md),
-  [ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md),
-  [ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md),
-  [ADR 0045](../docs/adr/0045-sentiel-ranking-shares-0036-narrative-confidence-unset.md)
+- Decisions: ADR 0007,
+  ADR 0008,
+  ADR 0027,
+  ADR 0036,
+  ADR 0038,
+  ADR 0045

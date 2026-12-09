@@ -65,5 +65,5 @@ So this note ends with a mechanism and no result. What changes is the conversati
 plant: instead of asking for "your maintenance data" we can now ask for a Maximo `WORKORDER`
 export with six named columns, and it drops into something already built and already tested.
 
-Detail: [ADR 0069](../docs/adr/0069-cmms-exports-reach-the-work-order-inlet.md). Nothing here
+Detail: ADR 0069. Nothing here
 changes 646.58, 53.26, or CERT's 0.104.

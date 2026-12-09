@@ -50,7 +50,7 @@ It did not, for a bookkeeping reason that must not be read as a verdict. Every
 often **tied at the ceiling**. The ranker used to break that tie alphabetically — so maintenance
 **looked** like the unique winner. That was a fake leader. PHOS now **records the tie and raises
 “insufficient evidence”** instead of naming a winner
-([ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md)). The listing
+(ADR 0036). The listing
 order is still reproducible; it is not a unique lead. Structure still moved the attack story
 **up** in most labelled command windows. Unique lead remains **0 of 16** on known-station writes
 and **1 of 4** on unknown-master writes we designed — a diagnostic, not the contract.
@@ -74,10 +74,10 @@ The ≥70% “attack explanation leads” contract is **not quoted here**. Disti
 capture. Last harness rows: known-station writes **uniquely led in 0 of 16**; unknown-master
 writes **moved up in 4 of 4** and **uniquely led in 1 of 4**. The 1/4 is a D2 diagnostic, not a
 field rate. The two numbers must not be pooled
-([ADR 0034](../docs/adr/0034-command-lead-rate-zero-on-known-link-writes.md),
-[ADR 0035](../docs/adr/0035-unknown-master-writes-still-do-not-lead.md),
-[ADR 0037](../docs/adr/0037-silence-is-judged-against-a-comparable-learned-stretch.md),
-[ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md)).
+(ADR 0034,
+ADR 0035,
+ADR 0037,
+ADR 0038).
 ADR 0036 does not rewrite those counts. It stops reading an alphabetical first place as a unique
 lead. What changed after the 0/4 row is how silence is judged and **who belongs in the story**:
 [silence, clocks, and who belongs in the story](15-silence-stretch-and-who-belongs-in-the-story.md).
@@ -103,7 +103,7 @@ Default scoring is unchanged, so the 10% row stays on the log. The opt-in policy
 
 **CERT r3.1 at 48 alerts, seed 7:** 6B peer-set precision **0.104**; `:precision` **0.083**;
 both window-recall 0.5. The policy lost. 6B remains the headline
-([ADR 0032](../docs/adr/0032-precision-policy-lost-on-cert-at-48.md)).
+(ADR 0032).
 
 ## One flicker is not a page; a backup week is not eight tickets
 
@@ -120,7 +120,7 @@ decayed. Default **off** leaves PART 6B numbers comparable. `:precision-chronic`
 log name so it cannot overwrite `:precision`.
 
 Both levers are persistence, not signatures
-([ADR 0030](../docs/adr/0030-moment-dwell-and-chronic-volume-decay.md)). What they **measure** on
+(ADR 0030). What they **measure** on
 packed plants and personas we designed is
 [the dataset library](14-the-dataset-library-is-not-a-public-corpus.md) — including that chronic
 decay did not move the library operating point at threshold 1.25, and that a 2.2/day *mean*
@@ -136,13 +136,13 @@ across dwell rows is not the 2–3/day contract.
 
 ## What you can assume exists now
 
-- Joint gate and moment detector: `src/phos/atlas/multivariate.py`; [ADR 0026](../docs/adr/0026-joint-distance-gating-and-the-actionable-alert-unit.md)
-- Unknown-master vs maintenance: `src/phos/atlas/templates.py`, `command_grounding.py`; [ADR 0027](../docs/adr/0027-unknown-master-writes-are-not-maintenance.md), [ADR 0035](../docs/adr/0035-unknown-master-writes-still-do-not-lead.md)
+- Joint gate and moment detector: `src/phos/atlas/multivariate.py`; ADR 0026
+- Unknown-master vs maintenance: `src/phos/atlas/templates.py`, `command_grounding.py`; ADR 0027, ADR 0035
 - Lead-tie refusal: `src/phos/reasoning/belief.py` (`tied_lead_ids`, `rank_hypotheses`); Atlas and
-  Sentiel stories share it ([ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md),
-  [ADR 0045](../docs/adr/0045-sentiel-ranking-shares-0036-narrative-confidence-unset.md))
-- Comparable-stretch silence and story attachment: [easy to reads/15](15-silence-stretch-and-who-belongs-in-the-story.md); [ADR 0037](../docs/adr/0037-silence-is-judged-against-a-comparable-learned-stretch.md), [ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md)
-- Precision policy: `src/phos/sentiel/scoring.py` (`precision_policy`); [ADR 0028](../docs/adr/0028-precision-policy-volume-peer-match-and-the-family-gate.md)
-- Dwell and chronic volume: same Atlas/Sentiel modules; [ADR 0030](../docs/adr/0030-moment-dwell-and-chronic-volume-decay.md)
+  Sentiel stories share it (ADR 0036,
+  ADR 0045)
+- Comparable-stretch silence and story attachment: [easy to reads/15](15-silence-stretch-and-who-belongs-in-the-story.md); ADR 0037, ADR 0038
+- Precision policy: `src/phos/sentiel/scoring.py` (`precision_policy`); ADR 0028
+- Dwell and chronic volume: same Atlas/Sentiel modules; ADR 0030
 - Packed synthetic measurement: [the dataset library](14-the-dataset-library-is-not-a-public-corpus.md)
 - Engineering log: `PROGRESS.md` cycle sections after PART C2

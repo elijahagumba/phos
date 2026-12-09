@@ -27,7 +27,7 @@ An alert attributed to the breadth column is reported as such: its meaning is "m
 mildly inconsistent at once", not "this instrument is wrong".
 
 **Nothing here edits the frozen detector.** `atlas-v1-consistency` is on the frozen list in
-`docs/rules/data-tiers.md`. This is a separate detector under a separate name, measured beside it
+the data rule in `CLAUDE.md`. This is a separate detector under a separate name, measured beside it
 (ADR 0273). Result name for anything this module scores: ``atlas-breadth-consistency``.
 """
 

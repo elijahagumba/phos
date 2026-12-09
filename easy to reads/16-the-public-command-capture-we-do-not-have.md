@@ -17,8 +17,8 @@ labelled list of **who turned which valve**.
 
 Data4Cyber ships `.pcapng`. Atlas’s packet path **opens it**. That is a real finding: an earlier
 clause that “pcapng is not yet the dpkt path” is false for this corpus
-([ADR 0040](../docs/adr/0040-no-labelled-public-command-corpus.md), amending
-[ADR 0033](../docs/adr/0033-three-campaign-licences-confirmed-and-what-they-still-cannot-be.md)
+(ADR 0040, amending
+ADR 0033
 on that clause only). Readable packets are not command ground truth.
 
 The labels on disk are **1 Hz process phases** (`attack_active`, `attack_phase`). They mark
@@ -28,13 +28,13 @@ They do not mark **this write was the attacker’s control action**.
 A publisher clock named “command execution window” is still a wall-clock span. Mapping that
 span onto the capture does **not** invent command-action labels. Inside the same span the
 capture still holds **120** legitimate EMS writes and **82,315** Modbus messages, mostly
-ordinary polling ([ADR 0040](../docs/adr/0040-no-labelled-public-command-corpus.md)). Analogy:
+ordinary polling (ADR 0040). Analogy:
 a train timetable that says the 14:00 service ran is not a passenger list. Overlap of clocks
 is not “this hand moved this switch.”
 
 About **1.6 hours** of normal CSV seconds (**5,880** rows) cannot be the false-positives-per-hour
-ruler ([ADR 0003](../docs/adr/0003-window-level-recall-and-false-positives-per-normal-hour.md),
-[ADR 0040](../docs/adr/0040-no-labelled-public-command-corpus.md)). That is judging a control
+ruler (ADR 0003,
+ADR 0040). That is judging a control
 room’s daily false-alarm rate from a short quiet morning. Do not quote a Data4Cyber FP/hour.
 
 Using the attacker’s IP as a label would make “unknown master” tautological. Identity is not a
@@ -44,7 +44,7 @@ control-action window.
 
 s7-data-modification is a parsed packet **table** (parquet). Feeding it as a capture would skip
 the dissector the security argument is built around
-([ADR 0012](../docs/adr/0012-dpkt-the-dissector-seam-and-containing-hostile-packet-input.md)).
+(ADR 0012).
 Atlas’s only protocol dissector is Modbus/TCP. A table is not a pcap.
 
 3W Petrobras class labels 1–9 remain **faults** (slugging, hydrates, and the rest). A broken pump
@@ -52,7 +52,7 @@ is not an attacker. Collapsing those classes to “attack” would be a false st
 no command capture.
 
 Licence confirmation is not a measurement. Files beat papers
-([ADR 0033](../docs/adr/0033-three-campaign-licences-confirmed-and-what-they-still-cannot-be.md)).
+(ADR 0033).
 
 ## Five sessions of plumbing do not earn the contract
 
@@ -63,9 +63,9 @@ The tripwire test that this repository holds no labelled command corpus still **
 purpose.
 
 Frozen D2, scored **apart**, not remeasured, not pooled, not the cycle contract
-([ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md),
-[ADR 0039](../docs/adr/0039-ranking-contract-lock-undoing-0036-0038-must-turn-existing-tests-red.md),
-restated in [ADR 0040](../docs/adr/0040-no-labelled-public-command-corpus.md)):
+(ADR 0038,
+ADR 0039,
+restated in ADR 0040):
 
 | Issuer kind | Moved up | Unique lead | n |
 | --- | ---: | ---: | ---: |
@@ -89,11 +89,11 @@ Nothing in this repository is live-plant ready.
 - Not a reason to grow the synthetic unknown-master battery until a denominator appears.
 - Not a live-plant product. Public-data results are not a deployment. There is no
   ten-day ship plan in this repository. Live sites remain unauthorized
-  ([ADR 0040](../docs/adr/0040-no-labelled-public-command-corpus.md)).
+  (ADR 0040).
 
 ## Where to read more
 
-- The refusal: [ADR 0040](../docs/adr/0040-no-labelled-public-command-corpus.md)
+- The refusal: ADR 0040
 - What command evidence can and cannot tell apart:
   [Atlas: listening to commands](07-atlas-listening-to-commands.md)
 - How silence and story attachment were made honest before this session:

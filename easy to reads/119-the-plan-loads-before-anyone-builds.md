@@ -3,7 +3,7 @@
 *Both tools see the same lock. The plan is the sequence. ADR 0324.*
 
 The operating plan is written down. A later session only follows it if the
-session actually loads it. Cursor loads the rules in `.cursor/rules/`. Claude
+session actually loads it. Cursor loads the rules in `CLAUDE.md`. Claude
 Code does not read that folder, and it loads what `CLAUDE.md` imports.
 
 The lock is one short rule. It points at the plan, and it says what a build

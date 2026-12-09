@@ -47,5 +47,5 @@ sees the perturbations. Tightening the bands does not earn a quiet control-room 
 **2–3 alerts per day is still refused.** The missing-column excuse is gone. The authorized
 model is louder. Raising dwell or the joint gate to hide that is still not allowed.
 
-Lines are in `eval_runs/log.jsonl`. Decision: [ADR 0048](../docs/adr/0048-distillation-declared-phase-is-louder.md).
+Lines are in `eval_runs/log.jsonl`. Decision: ADR 0048.
 The first (loud, honest) pooled number is still [note 12](12-batch-distillation-todays-work.md).

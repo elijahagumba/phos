@@ -23,7 +23,7 @@ span is written on the finding, so the mismatch is reconstructable.
 That cut the synthetic unknown-master live capture from roughly **1,450** graph findings to
 **13**. It is not a licence to raise “how many commands before we bother” until the attack
 uniquely leads
-([ADR 0037](../docs/adr/0037-silence-is-judged-against-a-comparable-learned-stretch.md)).
+(ADR 0037).
 
 ## Sharing a clock is not sharing a command
 
@@ -41,7 +41,7 @@ shares the commanded device) still can — power-plant silence is real, not a sm
 Analogy: a ward going quiet overnight is not evidence about a surgery in another building unless
 they share a patient or a surgeon. The identities come from the command graph Atlas already
 learned. They are **not** clustered from co-movement
-([ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md)).
+(ADR 0038).
 
 `ground_event` is still the three-way table an operator can ask without reading hypothesis order:
 **unauthorised**, **commanded**, or **uncommanded**. It is not a probability.
@@ -58,7 +58,7 @@ Issuer kinds stay **apart**. `leads` means unique `unauthorised_control_activity
 
 The **1 of 4** is only `wt-unknown-master-near-invisible`. The subtle window still lists at
 rank 1 with two unauthorised-control hypotheses tied, so it is **not** a unique lead
-([ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md)). That 1/4
+(ADR 0036). That 1/4
 is a **diagnostic** that the silence flood was a real mechanism. It is not ≥70%, not a field
 rate, and not a reason to keep cutting silence or tightening reachability until 4/4.
 
@@ -76,9 +76,9 @@ its recall as detection.
 
 ## Where to read more
 
-- [ADR 0036](../docs/adr/0036-a-lead-tie-is-a-refusal-not-an-alphabetical-winner.md),
-  [ADR 0037](../docs/adr/0037-silence-is-judged-against-a-comparable-learned-stretch.md),
-  [ADR 0038](../docs/adr/0038-a-windows-story-attaches-graph-findings-by-entity-reachability.md)
+- ADR 0036,
+  ADR 0037,
+  ADR 0038
 - Code: `src/phos/atlas/packet/graph.py`, `src/phos/atlas/command_grounding.py`,
   `src/phos/reasoning/engine.py`
 - Primary attachment test:

@@ -60,7 +60,7 @@ measured as **software-survival** on a separate report
 (`eval_runs/breaking/input-hostile-robustness.md`). Malformed input was **refused** loudly;
 the others **completed**; none **crashed**. Surviving rubbish we wrote is not “Atlas is
 secure,” not a detection rate, and not licence to merge those rows into the detection map
-([ADR 0041](../docs/adr/0041-input-hostile-report-must-not-overwrite-detection.md)).
+(ADR 0041).
 
 ## What this is not
 
@@ -72,10 +72,10 @@ secure,” not a detection rate, and not licence to merge those rows into the de
 
 ## Where to read more
 
-- Decisions: [ADR 0015](../docs/adr/0015-simulated-plants-the-injection-hook-and-the-true-state-record.md),
-  [ADR 0016](../docs/adr/0016-the-graded-attack-library-flavour-separation-and-the-anti-fingerprint-discipline.md),
-  [ADR 0017](../docs/adr/0017-the-breaking-harness-fingerprint-classification-and-judging-from-true-state.md),
-  [ADR 0029](../docs/adr/0029-synthetic-dataset-library-is-not-a-public-corpus.md)
+- Decisions: ADR 0015,
+  ADR 0016,
+  ADR 0017,
+  ADR 0029
 - Packed expansion: [the dataset library](14-the-dataset-library-is-not-a-public-corpus.md)
 - Map: `eval_runs/breaking/breaking-report.md`
 - Software-survival (separate file): `eval_runs/breaking/input-hostile-robustness.md`

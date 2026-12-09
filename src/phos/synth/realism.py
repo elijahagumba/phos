@@ -12,6 +12,15 @@ looks like a device going silent. That resemblance is the point. `tests/synth/te
 fails a run that produces none of them, because a benign class with no hard cases makes any
 false-positive figure measured on it meaningless.
 
+**Only four of the seven kinds have physics behind them, and that is enforced.** Measured on
+1 December 2026, `startup_transitions`, `grade_changes` and `operator_interventions` produced
+**zero** changed true-state signals against a quiet run of the same seed: the planner drew them, the
+sidecar recorded them as events that happened, and no plant ever read them. A benign phenomenon the
+process does not apply is not a hard case — it is a false ground-truth record, and it inflated the
+benign class the anti-bias check is meant to police. `IMPLEMENTED_PHENOMENA` names what has an
+effect, and `RealismProfile` **refuses** a profile asking for anything else. The three unimplemented
+kinds stay in the enum because they are the right vocabulary; they return when their physics does.
+
 **Additive, and off by default.** A `RealismProfile` left at its defaults changes nothing, so every
 corpus generated before this module existed is reproduced byte for byte. Realism is something a
 caller asks for.
@@ -39,6 +48,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 __all__ = [
     "BENIGN_PHENOMENA_ARE_NOT_ATTACKS_CAVEAT",
+    "IMPLEMENTED_PHENOMENA",
     "AmbientDrift",
     "BenignPhenomenon",
     "CommsDropout",
@@ -64,18 +74,19 @@ class PhenomenonKind(str, Enum):
     Attributes:
         GRADE_CHANGE: The process is asked to make something different — a new recipe, a different
             product grade. Several setpoints move together, which is the shape a coordinated
-            attack also has.
+            attack also has. **Not implemented**: the physics never reads it, so no profile can
+            ask for one until it is (see `IMPLEMENTED_PHENOMENA`).
         AMBIENT_DRIFT: Seasonal or daily environmental change working on the process.
         EQUIPMENT_AGEING: Fouling, wear, a filter loading up. Slow, one-directional, and the
             closest benign analogue of a patient manipulation.
         OPERATOR_INTERVENTION: A legitimate manual action outside the routine — someone taking a
-            loop to manual and putting it back.
+            loop to manual and putting it back. **Not implemented.**
         SENSOR_FAULT: An instrument going wrong. A stuck reading, a step offset, or a calibration
             walking away. Not an attack, and shaped like a falsification.
         COMMS_DROPOUT: Frames lost and retransmitted, or a device briefly unreachable. Looks like
-            a link going silent.
+            a link going silent. Applied in `phos.synth.traffic`, not to the process.
         STARTUP_TRANSITION: Coming up or shutting down. Every signal is out of its steady-state
-            band at once, legitimately.
+            band at once, legitimately. **Not implemented.**
     """
 
     GRADE_CHANGE = "GRADE_CHANGE"
@@ -85,6 +96,24 @@ class PhenomenonKind(str, Enum):
     SENSOR_FAULT = "SENSOR_FAULT"
     COMMS_DROPOUT = "COMMS_DROPOUT"
     STARTUP_TRANSITION = "STARTUP_TRANSITION"
+
+
+IMPLEMENTED_PHENOMENA: Final[frozenset[PhenomenonKind]] = frozenset(
+    {
+        PhenomenonKind.AMBIENT_DRIFT,
+        PhenomenonKind.EQUIPMENT_AGEING,
+        PhenomenonKind.SENSOR_FAULT,
+        PhenomenonKind.COMMS_DROPOUT,
+    }
+)
+"""The kinds something in the engine actually consumes.
+
+The other three are declarations with no physics behind them. They are kept in the enum because
+they are the right vocabulary and the right intent, and they are excluded here because a planned
+phenomenon the process never applies is a false ground-truth record: `realism.json` would describe
+a grade change beside telemetry byte-identical to a quiet run. `RealismProfile` refuses them, and
+`phos.synth.diagnostic_scenarios` refuses any diagnostic built entirely from them, until their
+physics exists."""
 
 
 @dataclass(frozen=True)
@@ -228,7 +257,32 @@ class RealismProfile(BaseModel):
     def _check_profile(self) -> "RealismProfile":
         if self.dropout_duration <= timedelta(0):
             raise ValueError("dropout_duration must be positive")
+        inert = self._unimplemented()
+        if inert:
+            raise ValueError(
+                f"{', '.join(inert)} have no implemented effect: the plants' physics never reads "
+                "them, so a run asking for one would write a sidecar describing an event that did "
+                "not happen. `phos.synth.plant` applies only ambient drift, ageing and sensor "
+                "faults to the process, and `phos.synth.traffic` applies comms dropouts to the "
+                "capture. Request nothing else until its physics is built."
+            )
         return self
+
+    def _unimplemented(self) -> tuple[str, ...]:
+        """Return the phenomenon fields this profile asks for that the engine cannot produce.
+
+        Kept as one named list rather than a branch per field so the refusal message and the test
+        that pins it cannot drift apart, and so adding a phenomenon's physics means deleting its
+        name here and nowhere else.
+        """
+        inert: list[str] = []
+        if self.startup_transitions:
+            inert.append("startup_transitions")
+        if self.grade_changes:
+            inert.append("grade_changes")
+        if self.operator_interventions:
+            inert.append("operator_interventions")
+        return tuple(inert)
 
     def is_quiet(self) -> bool:
         """Return whether this profile asks for nothing at all."""

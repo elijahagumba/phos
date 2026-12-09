@@ -36,7 +36,8 @@ the frozen Gram, and the scores come back identical. A test pins exactly that, s
 only difference between this detector and the one it is measured against.
 
 **Nothing here edits the frozen detector.** `atlas-v1-consistency` is on the frozen list in
-`docs/rules/data-tiers.md`; its detrending, its range score, its episode and event grouping and its
+the data rule in `CLAUDE.md`; its detrending, its range score, its episode and event grouping
+and its
 budget are imported and reused unchanged. This is a separate detector under a separate name,
 measured beside it (ADR 0273). Result name: ``atlas-bending-consistency``.
 

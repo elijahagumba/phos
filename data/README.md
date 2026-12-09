@@ -21,18 +21,18 @@ This downloads only corpora whose licence was positively established, prepares e
 adapter reads correctly, and writes `data/<name>/manifest.json`. It is idempotent — a file already
 present at its registered size is not fetched again — and it refuses anything over ~300 MB without
 explicit consent. `data/registry.json` is the catalogue it works from and the place to add a
-corpus; see [ADR 0006](../docs/adr/0006-dataset-registry-and-never-committing-data.md).
+corpus; see ADR 0006.
 
 Two corpora are integrated today: **BATADAL** (CC BY 4.0) and **HAI 21.03** (CC BY-SA 4.0).
 A third, **batch-distillation** v1.1.2 (CC BY 4.0), is integrated as one mixture family; see
-[ADR 0024](../docs/adr/0024-corpus-intake-a-confirmed-licence-a-version-pin-and-two-label-sources-that-disagree.md)
-and [ADR 0025](../docs/adr/0025-joining-batch-distillation-without-poisoning-the-false-positive-ruler.md).
+ADR 0024
+and ADR 0025.
 **Data4Cyber** (CC BY 4.0) is integrated as Track A process telemetry (S0 fit, S1 score); FP/hour
 is refused as a control-room budget and it is not a command corpus
-([ADR 0046](../docs/adr/0046-data4cyber-track-a-is-process-phase-telemetry-not-a-control-room-ruler.md)).
+(ADR 0046).
 The S7 process table is licence-confirmed and **unlabelled** (13,912 rows, no label column);
 labelled Track A is refused
-([ADR 0047](../docs/adr/0047-s7-process-parquet-is-unlabelled-track-a-refused.md)).
+(ADR 0047).
 
 
 **Why preparation exists.** Every real corpus so far ships at least one trap that makes it load
@@ -123,4 +123,4 @@ Open the CSV and check, because getting any of these wrong silently invalidates 
 
 Once the manifest and the file are both present, the guarded integration test in
 `tests/eval/test_real_dataset.py` stops skipping and exercises the whole path — load, detect,
-score. Record the dataset name, version, and columns you settled on in an ADR under `docs/adr/`.
+score. Record the dataset name, version, and columns you settled on in an ADR under git history before `pre-reset-2026-12-main`.

@@ -28,11 +28,19 @@ def row(path: str, size: int, role: str, digest: str | None = None) -> FileRow:
     return (path, size, role, digest)
 
 
+# hai-20.07 is a plain host file, not a Git LFS object, so it had no publisher digest. These four
+# were computed from the bytes already on this machine on 8 December 2026 and recorded in the
+# registry. That detects corruption and a changed upstream; it does not prove the publisher's
+# intent the way an LFS `oid` does, which is why `git_lfs` records the difference.
+_H07_T1 = "376e8288a5e3cf69bc5c506f75d6fb9cebb30ff43326c60ed675ccea37700844"
+_H07_T2 = "30caafaeba9736238fe746a780c0baf3aa71ee7bcf494fb3daf721128ad7fdde"
+_H07_E1 = "68cc18af44efcd756e9eaaa81790855836e8aee3f2ce9c4d9dd95a0ada36c2e4"
+_H07_E2 = "427841d8240d5fa557fb28ed58da21bb93d0a3c2b30e43b82ab2d816330185e2"
 HAI_20_07: tuple[FileRow, ...] = (
-    row("hai-20.07/train1.csv.gz", 35_252_451, "train"),
-    row("hai-20.07/train2.csv.gz", 26_725_939, "train"),
-    row("hai-20.07/test1.csv.gz", 32_813_703, "test"),
-    row("hai-20.07/test2.csv.gz", 16_907_509, "test"),
+    row("hai-20.07/train1.csv.gz", 35_252_451, "train", _H07_T1),
+    row("hai-20.07/train2.csv.gz", 26_725_939, "train", _H07_T2),
+    row("hai-20.07/test1.csv.gz", 32_813_703, "test", _H07_E1),
+    row("hai-20.07/test2.csv.gz", 16_907_509, "test", _H07_E2),
 )
 _T1 = "fdd0162315b32817ba665e2cc8990eb09c47c4edc29683a86b11dc9df062b3a9"
 _T2 = "c330af06a24f5fe3df864dddc0e9cbbbfd27db2e005bd32dc8ab3eb2ab356337"
@@ -302,16 +310,24 @@ def test_integrated_hai_slice_is_unchanged() -> None:
 
 
 def test_every_hai_version_is_registered_and_not_fetchable() -> None:
-    """Each version's files match the pinned tree, and ``--all`` will not download them."""
+    """``--all`` will not download any HAI edition, and a named fetch may.
+
+    The exact status string is deliberately **not** asserted here any more. It was being used as
+    a proxy for "is this on disk", and it drifted: it said ``on-disk`` for hai-21.03 and hai-22.04
+    for months after those payloads moved to the encrypted image, which cost a session real time
+    hunting for files that were not there. A string that is not measured cannot be trusted, so
+    what is asserted now is the two properties that were always the point:
+
+    - ``fetchable`` is False for every edition, so a working-set restore stays small;
+    - ``fetchable_by_name`` is True for every edition whose files carry a digest, so a session
+      that needs one can get it.
+    """
     registry = load_registry()
     for name, expected in CATALOGUE.items():
         entry = registry.by_name(name)
-        if name in ON_DISK:
-            assert entry.status == "on-disk"
-        else:
-            assert entry.status == "registered-not-fetched"
-        assert entry.status not in FETCHABLE_STATUSES
-        assert entry.fetchable is False
+        assert entry.status not in FETCHABLE_STATUSES, name
+        assert entry.fetchable is False, name
+        assert entry.fetchable_by_name is True, f"{name} should be fetchable by name"
         assert entry.prepare is None
         assert entry.release == PIN
         assert entry.domain == "ATLAS"
@@ -345,17 +361,17 @@ def test_licence_contradiction_and_file_traps_are_written_down() -> None:
     assert "train2" in " ".join(twenty["quirks"])
     full = by_name["hai-21.03"]
     assert "84" in " ".join(full["quirks"])
-    assert full["status"] == "on-disk"
+    assert full["status"] not in FETCHABLE_STATUSES
     assert "not in git" in " ".join(full["quirks"]).lower()
     later = by_name["hai-22.04"]
     later_text = " ".join(later["quirks"]).lower()
-    assert later["status"] == "on-disk"
+    assert later["status"] not in FETCHABLE_STATUSES
     assert "pointer" in later_text
     assert "gitattributes" in later_text
     assert "not scored" in later_text
     may = by_name["hai-23.05"]
     may_text = " ".join(may["quirks"]).lower()
-    assert may["status"] == "on-disk"
+    assert may["status"] not in FETCHABLE_STATUSES
     assert "on disk" in may_text
     assert "not scored" in may_text
     end = by_name["haiend-23.05"]
@@ -392,3 +408,80 @@ def test_later_hai_payloads_match_the_registered_sha256() -> None:
         pytest.skip("later HAI payloads are gitignored and not on this machine")
     for path, expected in pairs:
         assert hashlib.sha256(path.read_bytes()).hexdigest() == expected
+
+
+# --------------------------------------------------------------------------------------------
+# The media route: registered, named, and verified end to end
+# --------------------------------------------------------------------------------------------
+
+
+def test_no_hai_corpus_is_fetched_by_all() -> None:
+    """``--all`` leaves every HAI edition alone, whatever its status. A restore must stay small."""
+    registry = load_registry()
+    for name in CATALOGUE:
+        assert registry.by_name(name).fetchable is False, name
+
+
+def test_every_lfs_payload_can_be_fetched_by_name_and_is_verified() -> None:
+    """Naming a corpus may fetch it, but only when every file carries the publisher's digest.
+
+    The digest condition is the whole safety argument for the wider gate: the media host's
+    ``etag`` is the pointer's ``oid`` and the pointer's ``oid`` is the payload's SHA-256, so a
+    verified transfer cannot be a 130-byte pointer stored under a corpus's name. A corpus that
+    does not meet it is refused by name too, which is why this asserts the condition rather than
+    assuming it.
+    """
+    registry = load_registry()
+    for name in ("hai-21.03", "hai-22.04", "hai-23.05", "haiend-23.05"):
+        entry = registry.by_name(name)
+        assert entry.fetchable_by_name is True, name
+        assert entry.files
+        for item in entry.files:
+            assert item.git_lfs is True, (name, item.filename)
+            assert item.sha256 is not None, (name, item.filename)
+
+
+def test_the_transfer_url_is_the_media_host_and_the_pointer_is_not() -> None:
+    """The redirect is the fix: a raw path serves a pointer, the media path serves the payload."""
+    registry = load_registry()
+    item = registry.by_name("haiend-23.05").files[0]
+    assert item.url.startswith("https://raw.githubusercontent.com/icsdataset/hai/")
+    assert item.transfer_url == item.url.replace(
+        "https://raw.githubusercontent.com/", "https://media.githubusercontent.com/media/", 1
+    )
+
+
+def test_a_non_lfs_file_is_not_redirected() -> None:
+    """BATADAL is a plain host file. Redirecting it would break a working download."""
+    registry = load_registry()
+    entry = registry.by_name("batadal")
+    assert entry.fetchable is True
+    for item in entry.files:
+        assert item.git_lfs is False
+        assert item.transfer_url == item.url
+
+
+def test_a_named_fetch_of_a_corpus_without_digests_is_still_refused() -> None:
+    """The wider gate is conditional on verification, so a corpus with no digest stays refused."""
+    from scripts.fetch_datasets import DatasetEntry
+
+    entry = DatasetEntry.model_validate(
+        {
+            "name": "hypothetical",
+            "title": "A corpus with no publisher digest",
+            "domain": "ATLAS",
+            "homepage": "https://example.invalid",
+            "status": "on-disk",
+            "license": {"name": "None", "status": "unverified", "evidence": "none"},
+            "files": [
+                {
+                    "url": "https://raw.githubusercontent.com/o/r/c/file.csv",
+                    "filename": "file.csv",
+                    "size_bytes": 10,
+                    "git_lfs": True,
+                }
+            ],
+        }
+    )
+    assert entry.fetchable is False
+    assert entry.fetchable_by_name is False, "an unverifiable transfer must not be fetched"

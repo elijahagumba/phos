@@ -31,6 +31,6 @@ Not a revived peer claim. Not 30–50 earned on CERT. Not FastAPI. Not a live
 plant. Not ≥70% command lead. Not 10× on every dataset. Not 2–3 Atlas pages a
 day.
 
-The decisions are [ADR 0060](../docs/adr/0060-sentiel-clock-a-routing-and-cert-curve.md)
-and [ADR 0061](../docs/adr/0061-clock-a-published-partner-unearned.md).
+The decisions are ADR 0060
+and ADR 0061.
 Note 21 is the stamps public files cannot give.

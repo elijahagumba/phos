@@ -1,8 +1,6 @@
-"""ADR 0117's gate for the plant map (ADR 0142): its rule, its inputs and its one look."""
+"""The champion-versus-challenger gate: its rule, its inputs and its one look."""
 
-import hashlib
 import json
-import subprocess
 from pathlib import Path
 
 import pytest
@@ -10,8 +8,6 @@ from scripts.gate import (
     CANDIDATE,
     CORPORA,
     DECLARED_FILES,
-    DECLARED_SHA256,
-    OUT,
     PUBLISHED,
     roles_for,
     verdict,
@@ -125,53 +121,17 @@ def test_a_column_the_role_file_does_not_declare_stops_the_gate() -> None:
         roles_for(_hai_2204_roles(), ("P1_LIT01", "NOT_A_POINT"))
 
 
-def test_the_gate_ran_once_and_failed_as_adr_0143_records() -> None:
-    record = json.loads(OUT.read_text(encoding="utf-8"))
-    assert record["passes"] is False
-    assert record["declared_sha256"] == DECLARED_SHA256
-    challenger = {name: row["challenger"] for name, row in record["corpora"].items()}
-    assert challenger == {"hai-21.03": 40, "hai-22.04": 53, "hai-23.05": 35, "batadal": 5}
-    adr = (ROOT / "docs" / "adr" / "0143-the-plant-map-fails-the-gate.md").read_text("utf-8")
-    assert "**Verdict: fails ADR 0117 §3.3**" in adr
-
-
 def test_the_gate_never_appends_the_log() -> None:
     script = (ROOT / "scripts" / "gate.py").read_text(encoding="utf-8")
     assert "append_to_experiment_log" not in script
     assert 'log.jsonl"' not in script
 
 
-ADR_0142 = ROOT / "docs" / "adr" / "0142-the-plant-map-gate-is-declared.md"
-
-
-def test_the_gate_ran_on_the_files_adr_0142_pins() -> None:
-    """The pin holds at the commit the gate ran on; later commits may extend those files."""
-    assert f"`{DECLARED_SHA256}`" in ADR_0142.read_text(encoding="utf-8")
-    commit = json.loads(OUT.read_text(encoding="utf-8"))["commit"]
-    shown = subprocess.run(
-        ["git", "cat-file", "-e", f"{commit}^{{commit}}"], cwd=ROOT, capture_output=True
-    )
-    if shown.returncode != 0:
-        pytest.skip(f"gate commit {commit} is not in this checkout's history")
-    digest = hashlib.sha256()
-    for name in DECLARED_FILES:
-        blob = subprocess.run(
-            ["git", "show", f"{commit}:{name}"], cwd=ROOT, capture_output=True, check=True
-        ).stdout
-        digest.update(name.encode("utf-8") + b"\0" + blob + b"\0")
-    assert digest.hexdigest() == DECLARED_SHA256
-
-
-def test_adr_0142_pins_this_gate_script() -> None:
-    script = hashlib.sha256((ROOT / "scripts" / "gate.py").read_bytes()).hexdigest()
-    assert f"`scripts/gate.py` sha256 `{script}`" in ADR_0142.read_text(encoding="utf-8")
-
-
 def test_every_role_file_the_challenger_reads_is_declared() -> None:
-    """A role file present on disk is one ADR 0142 declared.
+    """A role file present on disk is one the gate declares in DECLARED_FILES.
 
-    ADR 0464 removes the three declared HAI role files from the checkout. Absence is
-    allowed. A file that is present and was not declared still fails.
+    The declared HAI role files are not in the checkout; they live with the sealed corpora.
+    Absence is allowed. A file that is present and was not declared still fails.
     """
     for name in CORPORA:
         path = ROOT / "data" / name / "roles.toml"

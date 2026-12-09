@@ -64,7 +64,7 @@ corpus earns one.
   recall cost, and still hundreds of alerts per day-equivalent. [Gating the moment](13-quieter-queues-and-honest-ranking.md)
   then cut that to about **49/day** at the cost of **halving perturbation recall**. The 2–3/day
   contract is **refused** on that corpus until a declared phase exists
-  ([ADR 0031](../docs/adr/0031-distillation-budget-refused-without-declared-phase.md)). Asking the
+  (ADR 0031). Asking the
   unusual chord to **hold** (dwell) was measured on plants we packed ourselves, not substituted
   for that distillation row
   ([dataset library](14-the-dataset-library-is-not-a-public-corpus.md)).
@@ -74,9 +74,9 @@ corpus earns one.
 ## Where to read more
 
 - Status report: `docs/atlas-report.md`
-- Decisions: [ADR 0009](../docs/adr/0009-joint-modelling-per-signal-attribution-and-the-model-that-lost.md),
-  [ADR 0010](../docs/adr/0010-declared-topology-and-the-granularity-hai-supports.md),
-  [ADR 0011](../docs/adr/0011-group-before-reason-ot-template-priors-and-two-honesty-guards.md),
-  [ADR 0026](../docs/adr/0026-joint-distance-gating-and-the-actionable-alert-unit.md),
-  [ADR 0031](../docs/adr/0031-distillation-budget-refused-without-declared-phase.md),
-  [ADR 0030](../docs/adr/0030-moment-dwell-and-chronic-volume-decay.md)
+- Decisions: ADR 0009,
+  ADR 0010,
+  ADR 0011,
+  ADR 0026,
+  ADR 0031,
+  ADR 0030

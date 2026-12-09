@@ -37,6 +37,6 @@ Not command 70%. Not 2–3/day. Not a labelled public command corpus. Not
 high-reliability explanation split on HAI (HAI is attack/normal, not
 "this was maintenance").
 
-The decisions are [ADR 0056](../docs/adr/0056-three-w-is-faults-not-attacks.md)
-through [ADR 0059](../docs/adr/0059-explanation-geometry-and-work-order-inlet.md).
+The decisions are ADR 0056
+through ADR 0059.
 Note 16 is still the public command capture we do not have.

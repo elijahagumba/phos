@@ -68,6 +68,16 @@ REGISTRY_PATH: Final = DATA_DIR / "registry.json"
 #: records why for each one; this is the enforcement point.
 FETCHABLE_STATUSES: Final = frozenset({"integrated", "fetched", "labels-only"})
 
+#: Statuses that a *named* fetch may download, and ``--all`` may not.
+#:
+#: Two real corpora sit here: HAI 23.05 and HAIEnd 23.05, 1.7 GB together, registered from a
+#: commit where every file is a Git LFS object. They were excluded from `FETCHABLE_STATUSES`
+#: when a plain GET returned a 130-byte pointer, which was the correct refusal then. The payloads
+#: are still reachable through the media host and every one of their SHA-256s is registered, so
+#: the refusal is now costing the top-ranked research question rather than protecting anything.
+#: Naming them fetches and verifies them; ``--all`` still leaves them alone.
+NAMED_FETCHABLE_STATUSES: Final = frozenset({"on-disk", "registered-not-fetched"})
+
 _USER_AGENT: Final = "phos-dataset-fetcher/1.0 (research; +https://github.com/icsdataset/hai)"
 _DOWNLOAD_CHUNK: Final = 1 << 20
 
@@ -122,6 +132,11 @@ class RemoteFile(BaseModel):
             the target directory already exists, so re-running the script stays free.
         extract_to: Directory the archive unpacks into, relative to the dataset directory. Used
             only to decide whether extraction has already happened.
+        git_lfs: Whether this path is a Git LFS object. The ``url`` is then the *pointer's* home
+            and downloading it returns a 130-byte text file, not the corpus. When set, the
+            transfer is redirected to the media route, which serves the payload; the pointer's
+            ``oid`` is the payload's SHA-256, which is what the registry already pins in
+            ``sha256``, so the transfer is verified rather than merely sized.
     """
 
     model_config = ConfigDict(frozen=True)
@@ -135,6 +150,31 @@ class RemoteFile(BaseModel):
     md5: str | None = None
     extract: bool = False
     extract_to: str = ""
+    git_lfs: bool = False
+
+    @property
+    def transfer_url(self) -> str:
+        """Return the URL that serves the payload, not a Git LFS pointer.
+
+        A path stored in LFS is committed to git as a small text pointer, and that text is what
+        ``raw.githubusercontent.com`` returns. The payload is served from a separate media host
+        whose path carries ``media/`` after the domain. Rewriting the host and inserting that
+        segment is the whole redirect; it needs no token, no clone and no ``git-lfs`` binary,
+        which matters because the publisher's LFS budget has returned 403 before.
+
+        The pointer's ``oid`` is the payload's SHA-256, so a file registered with a ``sha256``
+        is still verified end to end after this redirect. A file with no registered digest is
+        refused rather than fetched unverified, because a transfer whose result cannot be
+        checked is not worth 1.7 GB of anyone's bandwidth.
+        """
+        if not self.git_lfs:
+            return self.url
+        prefix = "https://raw.githubusercontent.com/"
+        if not self.url.startswith(prefix):
+            raise FetchError(
+                f"{self.filename}: git_lfs is set but the url is not a raw GitHub path ({self.url})"
+            )
+        return "https://media.githubusercontent.com/media/" + self.url.removeprefix(prefix)
 
 
 #: ADR 0117's three tiers. ``development`` may be iterated on freely; ``validation`` is seen but
@@ -253,6 +293,36 @@ class DatasetEntry(BaseModel):
     def fetchable(self) -> bool:
         """Return whether this corpus is cleared for download."""
         return self.status in FETCHABLE_STATUSES
+
+    @property
+    def fetchable_by_name(self) -> bool:
+        """Return whether naming this corpus explicitly may download it.
+
+        Deliberately wider than `fetchable`, and the difference is not a loophole. ``--all``
+        exists to restore a working set on a new machine; a corpus whose payload is 1.7 GB and
+        which only one experiment needs has no business in that restore, so it stays out of
+        `fetchable` and the tests that pin that stay true.
+
+        Naming it is a different act: it is a session saying *I am about to use this*. The extra
+        condition is that every file carries a SHA-256, so a transfer is checked against something
+        rather than trusted on its size.
+
+        The strength of that check is not uniform and the difference matters. For a Git LFS object
+        the digest is the pointer's ``oid``, which the publisher computed over the payload, and the
+        media host serves exactly that payload: the check is against the publisher. For a plain
+        host file fetched by URL the digest can only be one this repository recorded from bytes it
+        already held, which detects corruption and a silently changed upstream but does not prove
+        the file is what the publisher intended. `git_lfs` records which of the two a file is, so
+        a reader can tell without inferring it.
+
+        A corpus with no digest at all is refused, with the reason, rather than quietly downgraded
+        to a size-only check.
+        """
+        if self.fetchable:
+            return True
+        if self.status not in NAMED_FETCHABLE_STATUSES:
+            return False
+        return bool(self.files) and all(file.sha256 is not None for file in self.files)
 
     def total_bytes(self) -> int:
         """Return the summed registered size of every file this corpus would download."""
@@ -387,7 +457,7 @@ def fetch_file(remote: RemoteFile, dataset_dir: Path, *, force: bool = False) ->
     else:
         destination = dataset_dir / remote.filename
     logger.info("  GET      %-34s %14s", remote.filename, human_bytes(remote.size_bytes))
-    download(remote.url, destination)
+    download(remote.transfer_url, destination)
     size = destination.stat().st_size
     logger.info(
         "  stored   %-34s %14s  sha256=%s",
@@ -891,13 +961,20 @@ def build_release_manifest(entry: DatasetEntry, dataset_dir: Path) -> Path | Non
     return path
 
 
-def acquire(entry: DatasetEntry, *, force: bool = False) -> None:
+def acquire(entry: DatasetEntry, *, force: bool = False, by_name: bool = False) -> None:
     """Download, prepare and describe one corpus.
+
+    Args:
+        entry: The registry entry to acquire.
+        force: Re-download even when a file is already present at its registered size.
+        by_name: The caller named this corpus rather than reaching it through ``--all``. Widens
+            the status gate to `DatasetEntry.fetchable_by_name`.
 
     Raises:
         FetchError: If the corpus is not cleared for download.
     """
-    if not entry.fetchable:
+    allowed = entry.fetchable_by_name if by_name else entry.fetchable
+    if not allowed:
         raise FetchError(
             f"{entry.name} is not fetchable (status={entry.status!r}). {entry.status_note}"
         )
@@ -999,7 +1076,12 @@ def main(argv: Sequence[str] | None = None) -> int:
             if arguments.all
             else [registry.by_name(name) for name in arguments.names]
         )
-        blocked = [entry for entry in selected if not entry.fetchable]
+        # A named corpus may use the wider gate; `--all` never does.
+        blocked = [
+            entry
+            for entry in selected
+            if not (entry.fetchable if arguments.all else entry.fetchable_by_name)
+        ]
         if blocked:
             for entry in blocked:
                 logger.error("%s: %s", entry.name, entry.status_note)
@@ -1010,7 +1092,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             logger.info("Aborted; nothing downloaded.")
             return 1
         for entry in selected:
-            acquire(entry, force=arguments.force)
+            acquire(entry, force=arguments.force, by_name=not arguments.all)
     except FetchError as error:
         logger.error("%s", error)
         return 2

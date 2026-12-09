@@ -125,8 +125,7 @@ def report_markdown(law: DerivedValveLaw, result: AgreementResult) -> str:
     parted = _disagreement_lines(result.disagreements)
     return f"""# {RESULT_NAME}
 
-Declared by [ADR 0382](../../../docs/adr/0382-the-derived-valve-rule-is-the-candidate-and-a-\
-guard-holds-both-shapes.md), build brief H rung H1. This file reports **met or not met** against
+Declared by ADR 0382, build brief H rung H1. This file reports **met or not met** against
 the bars as that record
 words them. Every line in it is a standing, or a count of the cases that were checked. Nothing
 in it measures how well anything did, and nothing in it may be restated as if it did.
@@ -197,8 +196,7 @@ def refusal_markdown(refusals: Sequence[SourceRefusal]) -> str:
     )
     return f"""# {RESULT_NAME} - refused
 
-Declared by [ADR 0382](../../../docs/adr/0382-the-derived-valve-rule-is-the-candidate-and-a-\
-guard-holds-both-shapes.md), build brief H rung H1. **The run was refused before any law was
+Declared by ADR 0382, build brief H rung H1. **The run was refused before any law was
 derived**, because the declared
 source did not match what ADR 0370 pins. No bar was evaluated. Nothing here is a result
 about the derivation.

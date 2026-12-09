@@ -9,6 +9,7 @@ dependencies = [
     "numpy==2.5.1",
     "pandas==3.0.5",
     "pydantic==2.12.3",
+    "pypdf==6.1.1",
     "scikit-learn==1.9.0",
 ]
 
@@ -28,6 +29,7 @@ dev = [
     "ruff==0.14.1",
     "pandas-stubs==3.0.3.260530",
     "pyarrow==25.0.1",
+    "pytest-xdist>=3.8.0",
 ]
 
 [build-system]
@@ -39,7 +41,12 @@ packages = ["src/phos"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = '--strict-markers --strict-config --import-mode=importlib -m "not slow"'
+# `-n auto` is the default because a 6,200-test suite is the tax every session pays before it can
+# claim anything, and paying it serially cost 3 min 46 s against 1 min 1 s across 8 workers on this
+# machine. `-p no:randomly` is deliberately NOT defaulted: ordering bugs are worth catching. A test
+# that cannot run in parallel should opt out with its own marker rather than making the whole
+# suite slow for everyone.
+addopts = '--strict-markers --strict-config --import-mode=importlib -m "not slow" -n auto'
 # `tests/` mirrors `src/phos/` package by package, so two packages legitimately want a module of
 # the same name — `tests/atlas/test_engine.py` and `tests/reasoning/test_engine.py` both test the
 # engine of their own package. The default `prepend` import mode identifies a test module by its

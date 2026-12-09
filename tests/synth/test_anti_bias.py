@@ -31,7 +31,12 @@ import phos.atlas.packet as atlas_packet
 from phos.synth.catalogue_scenarios import SCENARIOS, scenarios_for
 from phos.synth.maintenance import MaintenancePractice, plan_maintenance
 from phos.synth.plant import RunSpec
-from phos.synth.realism import PhenomenonKind, RealismProfile, plan_realism
+from phos.synth.realism import (
+    IMPLEMENTED_PHENOMENA,
+    PhenomenonKind,
+    RealismProfile,
+    plan_realism,
+)
 from phos.synth.scenarios import Provenance, ProvenanceKind, Scenario
 
 GENERATOR_ROOT = Path(__file__).resolve().parents[2] / "src" / "phos" / "synth"
@@ -269,16 +274,20 @@ class TestFourTheBandThatMustBeMissed:
         assert constrained
 
     def test_a_realism_run_produces_benign_cases_that_would_tempt_a_detector(self) -> None:
+        """The hard benign cases come from the phenomena the physics actually applies.
+
+        Grade changes, operator interventions and startup transitions were removed from this
+        profile on 2026-12-01 because none of them had an implemented effect — the run was
+        byte-identical to a quiet one. Counting them here is what made the benign class look
+        larger than it was.
+        """
         plan = plan_realism(
             numpy.random.default_rng(3),
             _spec().start,
             _spec().duration,
             RealismProfile(
-                grade_changes=2,
                 sensor_faults=3,
                 comms_dropouts=2,
-                operator_interventions=2,
-                startup_transitions=1,
                 ageing_signals=("level_m",),
             ),
             {"level_m": (0.0, 6.0)},
@@ -287,30 +296,38 @@ class TestFourTheBandThatMustBeMissed:
             "a benign class with no hard cases cannot support a false-positive figure worth "
             "quoting; this run produced none"
         )
-        assert len(plan.attack_like()) >= 5
 
     def test_the_benign_phenomena_span_the_kinds_that_actually_confuse(self) -> None:
         plan = plan_realism(
             numpy.random.default_rng(3),
             _spec().start,
             _spec().duration,
-            RealismProfile(
-                grade_changes=2,
-                sensor_faults=3,
-                comms_dropouts=2,
-                operator_interventions=2,
-                startup_transitions=1,
-            ),
+            RealismProfile(sensor_faults=3, comms_dropouts=2),
             {"level_m": (0.0, 6.0)},
         )
         kinds = {item.kind for item in plan.phenomena}
-        assert {
-            PhenomenonKind.GRADE_CHANGE,
-            PhenomenonKind.SENSOR_FAULT,
-            PhenomenonKind.COMMS_DROPOUT,
-            PhenomenonKind.OPERATOR_INTERVENTION,
-            PhenomenonKind.STARTUP_TRANSITION,
-        } <= kinds
+        assert {PhenomenonKind.SENSOR_FAULT, PhenomenonKind.COMMS_DROPOUT} <= kinds
+
+    def test_no_planned_phenomenon_is_one_the_physics_cannot_produce(self) -> None:
+        """Every phenomenon a plan carries must be in `IMPLEMENTED_PHENOMENA`.
+
+        The property behind the refusal in `RealismProfile`, asserted at the plan so a future
+        phenomenon that is added to the enum but never wired to the process fails here rather
+        than silently inflating the benign class again.
+        """
+        plan = plan_realism(
+            numpy.random.default_rng(3),
+            _spec().start,
+            _spec().duration,
+            RealismProfile(
+                sensor_faults=2,
+                comms_dropouts=2,
+                ageing_signals=("level_m",),
+                ambient_signals=("level_m",),
+            ),
+            {"level_m": (0.0, 6.0)},
+        )
+        assert {item.kind for item in plan.phenomena} <= IMPLEMENTED_PHENOMENA
 
     def test_a_quiet_profile_produces_nothing_at_all(self) -> None:
         """The additive property: realism off means byte-identical to before this existed."""

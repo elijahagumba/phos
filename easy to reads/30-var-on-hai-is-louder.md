@@ -16,4 +16,4 @@ A plant that is mostly a correlated snapshot is allowed to stay a snapshot. Fitt
 one more lag, or searching a prettier threshold, would be chasing a win the files
 already refused.
 
-The decision is [ADR 0064](../docs/adr/0064-var1-on-hai-is-louder-than-snapshot-mahalanobis.md).
+The decision is ADR 0064.

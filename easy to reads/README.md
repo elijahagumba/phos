@@ -1027,3 +1027,26 @@ hand-written setpoints answers zero of six, and that zero is right rather than b
 and the hand-written record describe different processes and share no tag name, so a match was never
 available. Nothing here is a detection result, and the rules Atlas checks are still the ones the
 register names.
+
+Note 198 is [a library that refuses to pretend](<198-a-library-that-refuses-to-pretend.md>).
+PHOS kept re-reading the same books: a session would decide Atlas's open questions are not all
+inside OT security, go looking in control theory and thermodynamics and history, write a paragraph,
+and the next session would start cold. GOD is that reading kept (ADR 0474): a corpus of 2,614
+sources across eighteen fields, compiled into 22,522 claims with a passage behind each, searchable
+by meaning as well as by word. It refused the obvious cross-disciplinary claim — observability
+literature is held only in Engineering and Computer Science here, so a bridge would have needed a
+second field that does not exist — and found a real one between an information-theory bound and a
+statistical-physics one, with the difference between the domains written down beside it. The
+candidate that followed is stored as `proposed` and carries the test that would break it. Nothing
+was measured on a plant.
+
+Note 199 is [the one representation the data permits](<199-the-one-representation-the-data-permits.md>).
+The programme asked GOD to search the intellectual landscape for an architecture that could make
+Atlas fundamentally more capable. What it found instead is a measurement: twelve representations of
+an industrial process are declared, each with what it needs and what it cannot see, and under the
+information HAI actually carries **exactly one of the twelve can run**. Under a well-instrumented
+plant, eight can. Atlas is not limited by its detector; it is limited by the fact that it has one
+representation and that representation is the only one its data permits. The most promising
+architecture in the repository was refused for a nameable reason, and the remedy is three pieces of
+information a plant already has.
+

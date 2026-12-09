@@ -59,5 +59,5 @@ papered over.
 
 ## Where to read more
 
-- Decisions: [ADR 0018](../docs/adr/0018-phase-conditional-modelling-for-a-batch-process.md),
-  [ADR 0019](../docs/adr/0019-the-settling-allowance-and-the-blind-window-it-is-bounded-by.md)
+- Decisions: ADR 0018,
+  ADR 0019
