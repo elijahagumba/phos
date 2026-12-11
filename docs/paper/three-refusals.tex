@@ -1,0 +1,183 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\setlist{itemsep=2pt,topsep=4pt}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\thesection}{\Roman{section}}
+\title{Three Refusals:\\Pre-registered Negative Results from a\\Behavioural Industrial Detector}
+\author{Elijah Agumba Edoigiawerie\\[2pt]
+  \small PHOS, independent research project\\
+  \small \url{https://github.com/elijahagumba/phos}}
+\date{21 October 2026\\[4pt]\small Preprint. Not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+We report three negative results from the development of a behavioural anomaly detector for industrial control systems. Each was a self-contained attempt to improve a frozen baseline, and each had its pass condition written down and committed before the measurement ran. The first two produced a large measured gain and failed the second clause of that condition. The third could not be tested on the attack that was available. A later class, declared from the plant's own physics and without reference to the detector's threshold, did not give the joint statistic more catches than the baseline. All three are reported here because the reasons they failed are more useful than the gains.
+
+The first result is about alerting machinery rather than detection. Accumulating small deviations over time raised attacks caught from 32 of 70 to 53 of 70 on a fixed operator budget of eight alerts per shift, lost nothing, and took one attack class from 1 of 10 to 10 of 10. It also alerted later, and we show the lateness is structural: on a saturated budget, a new signal must score highly to win an alert slot at all, and scoring highly is the same quantity that makes it take over when that alert is raised. Recall and latency are coupled by the event grouping rule, not by the detector.
+
+The second result is about model fidelity. Replacing the baseline's linear predictor with a piecewise-linear one that can represent saturation, deadbands and phase changes cut false alarms on unseen attack-free data from 28.00 to between 20.00 and 24.00 per day, and cut attacks caught from 32 to between 23 and 25 at every setting tried. The detector's score is a surprise measure. A crude predictor is surprised easily; a faithful one explains more of what it sees, including the attack. Part of the baseline's sensitivity was a side effect of its misfit.
+
+The third result began as a test that could not be posed. An attempt to judge all signals jointly tied the baseline, because a multi-signal attack that a cross-signal detector can already see does not exercise breadth. After this paper's first draft, the plant's own physics were read. Its outflow is a constant while the outlet valve is open and the tank holds water, and zero otherwise, not a ratio of level. A class was then declared on those terms, the level biased by 3 to 8 per cent and the flow set to the legal value, and scored on development runs only. The joint statistic caught 15 of 32 attacks and the baseline 16 of 32. The new class itself was 2 of 4 for each. The held-out half was not opened, and the bias band was not changed after the result.
+
+Every number here is from a plant we generated ourselves. These are diagnoses, not proof, and no claim in this paper concerns detection performance on a real industrial plant.
+
+\par\medskip\noindent\textbf{Keywords:} industrial anomaly detection, pre-registration, negative results.
+\end{abstract}
+\section{Why Negative Results, and Why Pre-registration}
+Machine learning for intrusion detection has a well-known evaluation problem. A detector is tuned, measured, and reported on the same data; the comparison baseline is chosen after the fact; and the decision rule that converts scores into alerts is treated as a fixed background rather than part of the system under test. The result is a literature of improvements that do not transfer.
+
+We adopted a protocol with three properties, and the three results below are what it produced. First, every attempt declares its hypothesis, its command, its result name and its pass condition in a numbered, committed record before any measurement runs. Second, held-out data is scored once, by a command that refuses to start if a declared file hash has moved or its output already exists. Third, a refusal is recorded as a result and the attempt is not retuned to produce a better one.
+
+The protocol cost us two improvements that a looser process would have shipped, and a third idea that did not produce a gain once it could be tested. Two of the three produced headline numbers that would read well in isolation: attacks caught rising from 32 of 70 to 53 of 70, and false alarms on unseen quiet data falling from 28.00 to between 20.00 and 24.00 per day. Both were refused, because each pass condition had a second clause and each second clause failed.
+
+We think those second clauses are the interesting part of the first two results. Detection work tends to pre-register the metric it hopes to move and leave the cost side implicit. In both of those cases, the cost side is where the mechanism lived. In the third, the mechanism was what the attack class was actually testing.
+
+\section{The Baseline, the Budget and the Corpus}
+The baseline detector asks one question of every instrument at every sample: does this reading match what the rest of the plant implies? It answers with two scores. A loop score predicts each signal from every other signal at five lags using one ridge regression per signal solved from a shared Gram matrix, and takes the absolute error divided by its 99.99th percentile on attack-free training. A range score measures how far outside its training range a reading sits. Both are detrended against their own median over the previous hour and divided by the third largest episode peak that attack-free training produced for that signal.
+
+The alerting rule matters as much as the scores, and the first result below is entirely about it. A run of high score is an episode. Episodes whose onsets chain within 300 samples form one event, scored by its strongest member. Per eight-hour shift, the strongest events take one alert each. The budget is eight alerts per shift, chosen as a quantity a human operator can actually read, and it is the same for every detector compared here.
+
+\begin{table}[ht]\centering\small
+\caption{The evaluation setup.}
+\begin{tabular}{@{}rp{0.7\linewidth}@{}}\toprule
+Figure & Meaning \\ \midrule
+8 & Alerts per eight-hour shift. The budget is fixed and shared by every detector compared \\
+13 & Signals, sampled once per second, with the control traffic recorded for the same minutes \\
+32/70 & Attacks the baseline catches within budget on the development corpus used below \\
+\bottomrule\end{tabular}\end{table}
+The corpus is generated, and we are explicit about why. For labelled physical attacks on industrial processes under a licence permitting commercial research, the public supply is close to exhausted. The datasets we may iterate on are either already used to build the detector, saturated at 37 of 38 attacks caught, unlabelled in their process files, or contain only attacks that never move the plant. Several are licence-barred outright. A detector improvement therefore has to be developed against a plant we generate, and proved on data we have never opened.
+
+Our corpus provides something no public dataset we found does: the physical readings and the control-network traffic for the same plant over the same minutes, with each message attributed to the station that sent it. Runs are split into a development half, iterated on freely, and a held-out half that is generated and then not opened until a committed declaration names it. Each run carries a manifest pinning the generator's hash and a hash per data file.
+
+The attack classes are a falsified offset, a frozen reading, a replayed trace, a write from an unexpected station, reconnaissance that only reads, an attack mimicking authorised maintenance, and a coordinated low-amplitude drift across several instruments. Two benign classes, genuine maintenance and a setpoint change, are present and counted separately so that a detector cannot buy recall with noise.
+
+\section{Refusal One: Recall and Latency Are Coupled by the Alerting Rule}
+The baseline opens an episode only where a signal's score crosses its threshold at some single sample. Two consequences follow before any measurement. A reading that is mildly wrong for an hour never exceeds the threshold at any one sample, so it opens no episode however long it continues. And the detrending actively removes a slow ramp, because the trailing median follows it.
+
+We therefore added a leaky accumulator per signal over that signal's own score. The allowance below which nothing accumulates is the 99th percentile of that signal's attack-free score. The memory is the detrender's own window, so the accumulator remembers for exactly as long as the detrender forgets. Each column is calibrated by the rule the baseline already uses per signal, and appended to the score matrix so the new columns compete with the existing ones for the same eight alerts.
+
+The pass condition, written first: strictly more attacks caught within the same budget, and median detection delay no worse. Both halves were required, because a recall gain bought by alerting later is not an improvement to an operator.
+
+\begin{table}[ht]\centering\small
+\caption{Refusal One: the accumulator against the baseline.}
+\begin{tabular}{@{}lp{0.55\linewidth}@{}}\toprule
+Attacks caught of 70 & 32 baseline, \textbf{53} with the accumulator \\
+Frozen-reading class & 1 of 10 baseline, \textbf{10 of 10} with the accumulator \\
+Attacks lost & None \\
+Median delay, attacks both catch & 1~s baseline, \textbf{5~s} with the accumulator \\
+Median delay, each engine's own catches & 1~s baseline, \textbf{13~s} with the accumulator \\
+\bottomrule\end{tabular}\end{table}
+The recall half passed decisively. The accumulator caught 21 more attacks, lost none, took the frozen-reading class from 1 of 10 to 10 of 10, and detected the coordinated-drift class 22 seconds earlier than the baseline. The delay half failed under both readings of the median, so the verdict does not depend on which set of attacks the median is taken over.
+
+The cause is the rule that places an alert inside an event. An event's alert goes at the earliest member episode reaching a level defined as the maximum of a floor and a fixed fraction of the strongest member's peak, and any member whose own peak falls below that level is skipped. A tally is a sum over time, so its peak is far larger than a per-sample score. The accumulator therefore becomes its group's strongest member, raises the level, and disqualifies the modest per-sample episode that would otherwise have placed the alert early. Alone, that modest episode qualifies against itself, because the level is clamped by the strongest member's own peak.
+
+We mapped the whole trade-off rather than report one setting. The accumulator's contribution is capped, and the cap is the only quantity trading the two halves against each other.
+
+\begin{table}[ht]\centering\small
+\caption{Refusal One: catches and delay as the cap is raised.}
+\begin{tabular}{@{}lp{0.55\linewidth}@{}}\toprule
+Cap 1.05 & 39 caught, 31 shared with the baseline, delay 1~s to 2~s \\
+Cap 1.25 & 42 caught, 30 shared, delay 1~s to 3~s \\
+Cap 1.50 & 42 caught, 30 shared, delay 1~s to 4~s \\
+Cap 2.00 and above & 53 caught, 32 shared, delay 1~s to 5~s \\
+\bottomrule\end{tabular}\end{table}
+Three things follow. Caps at or above the level floor are identical, because the level is already at its floor, so the result is not an artefact of a tuned cap. Below the floor, delay is bought back only by surrendering catches. And the paired set shrinks from 32 to 30 as the cap falls, meaning a weak accumulator starts losing attacks the baseline catches, so the low end is worse on both halves at once rather than a trade.
+
+No setting of this detector, as specified, passes both halves. We report that as a property of the alerting machinery rather than of accumulation. A delay-aware placement rule would be a different event-grouping function, measured on its own terms, and it would change alert times for every column rather than only the new one.
+
+\section{Refusal Two: A Faithful Predictor Is a Quieter and Blinder Detector}
+Real plants are not linear. A valve saturates, a controller sits in its deadband, a process moves between phases. A linear predictor cannot follow any of that, so during ordinary operation it is wrong in a patterned way, and being wrong is what this detector raises alerts about. The stated hypothesis was that a predictor which can bend would cost fewer false alarms, and would also see an attacker operating inside a region the linear model cannot represent.
+
+We kept the question identical and changed only the answer. Each standardised input is expanded to its value plus a set of hinge terms, one per knot, with knots at quantiles of that signal's attack-free training distribution. A weighted sum of hinges is a piecewise-linear function, so saturation, deadbands and phase changes are all representable. Inputs are clamped to the training range, so beyond what training showed the predictor holds its edge value instead of extrapolating. The model remains linear in its parameters, so it is still one ridge solve per signal from one shared Gram matrix, still excludes the target's own history, and still returns an absolute residual in units of a training quantile.
+
+One property makes the comparison trustworthy. With zero knots the basis collapses to the input and the detector is the baseline, not approximately but identically, and a test pins that the scores agree to the last digit. The bend is therefore the only difference between the two things compared. That test earned its place: it caught a defect during development in which the fitting and scoring paths clamped inputs in different units, which would have made a reported result partly an artefact.
+
+\begin{table}[ht]\centering\small
+\caption{Refusal Two: the piecewise-linear predictor (``the bend'') against the baseline.}
+\begin{tabular}{@{}lp{0.55\linewidth}@{}}\toprule
+Attacks caught of 70 & 32 baseline, \textbf{23 to 25} with the bend \\
+Benign events alerting of 20 & 5 baseline, \textbf{1} with the bend \\
+False alarms per day, in sample & 18.00 baseline, 0.00 to 2.00 with the bend \\
+False alarms per day, leave-one-out & 28.00 baseline, \textbf{20.00 to 24.00} with the bend \\
+Frozen-reading class & 1 of 10 baseline, \textbf{0 of 10} with the bend \\
+Replayed-trace class & 5 of 10 baseline, 1 of 10 with the bend \\
+\bottomrule\end{tabular}\end{table}
+The quiet is real and was measured honestly. Both detectors are fitted on the only attack-free data the corpus has, so counting alerts on those same runs is in sample and flatters both. We therefore held one attack-free run out, fitted both detectors on the rest, counted alerts on the held-out run, and rotated. On that measurement the bend cuts false alarms from 28.00 to between 20.00 and 24.00 per day, and cuts benign events drawing an alert from 5 of 20 to 1 of 20.
+
+The blindness was not predicted. Catches fall from 32 to between 23 and 25 for any amount of bend, with one, three and five knots all measured, and do not recover as the bend changes. The effect is bending at all, not how much. Only the unexpected-station class improves, from 4 to 6.
+
+A frozen reading, a replayed trace, or a slow drift inside the plant's own non-linear envelope are all better explained by a model that can bend, so the residual they leave is smaller. The baseline's linear predictor is therefore not only a limitation to be removed. Some of its detection power is a side effect of its misfit, and removing the misfit cost more detection than the quiet it bought.
+
+A secondary finding travels with this one and applies to any false-alarm figure for this family of detector. The baseline's own rate moves from 18.00 to 28.00 alerts per day between the in-sample and leave-one-out measurements on the same runs. An in-sample false-alarm rate for a detector fitted on those runs is optimistic by roughly half again.
+
+\section{Refusal Three: The Joint Test Did Not Show a Gain}
+The baseline judges each signal alone, so an attack spread thinly across many instruments, none individually over threshold, opens no episode anywhere. We built a breadth statistic for exactly that shape: the sum over signals of each signal's score capped at the alerting threshold, so no single instrument can contribute more than one unit and only breadth across instruments can drive the column.
+
+It tied twice. On the first corpus it caught 24 of 60 against the baseline's 24, identical in every class. We then added a class designed to test it, three or four instruments each reporting 3 to 8 per cent high at once, and declared in advance that a trivially caught class would itself be the result. The new class was caught 10 of 10 by the baseline on its ordinary per-signal columns, and the breadth column tied again at 32 of 70.
+
+The reason sharpens the lane rather than refuting it. The baseline's loop score predicts each signal from the others, so biasing one reading while the rest of the plant carries on normally breaks precisely the relationship that score measures. The departure is visible in that one signal alone and breadth is not needed to see it.
+
+Testing breadth requires an attack that is invisible per signal: a manipulation consistent with the plant's own correlations, so that every reading stays plausible given the others and only the joint pattern is wrong. On this plant that is not a ratio of level to flow. At the pinned simulator commit, outflow is a constant while the outlet valve is open and the tank holds water, and zero otherwise. Scaling flow by the same fraction as level would report a flow the plant cannot emit.
+
+The shortcut we declined was to shrink the broad attack until each signal stays below the alerting threshold. That defines the attack by what the detector is built to catch, so a win against it would be true by construction. The class had to be declared on the plant's own grounds, without reference to the threshold it might evade.
+
+We then declared that class on the plant's own terms, without referring to the threshold, and scored it on development runs only. The level was biased by 3 to 8 per cent, the same instrument band already fixed for the earlier class, and the flow was set to the legal value for that reported level and the true valve. The joint statistic caught 15 of 32 attacks. The baseline caught 16 of 32. The new class itself was 2 of 4 for each, so it was not invisible to the baseline, and breadth did not catch the ones the baseline missed. The held-out half of that corpus was not opened. The 3 to 8 per cent band was not changed after the table came back. The third result is therefore a posed test that did not show a gain, not only a test that could not be asked.
+
+\section{What Was Kept, and How Shallow It Is}
+One of the four attempts passed, and we state its limits as plainly as the failures. Giving the detector the control traffic lets it learn from quiet operation which stations read and which write, and treat a station doing either for the first time as evidence. The two components, an unfamiliar reader and an unfamiliar writer, are scored separately and never pooled.
+
+\begin{table}[ht]\centering\small
+\caption{The kept result, on twenty held-out runs.}
+\begin{tabular}{@{}rp{0.7\linewidth}@{}}\toprule
+Figure & Meaning \\ \midrule
+87/120 & Attacks caught on twenty held-out runs, against the baseline's 49 \\
+20/20 & Reconnaissance caught, against 0 for any telemetry-only detector \\
+6/40 & Benign events alerting, unchanged from the baseline \\
+\bottomrule\end{tabular}\end{table}
+The reconnaissance result is the honest one. An attacker who only reads never moves the plant, so no telemetry-only detector can see it at any setting, however tuned. That is a capability added rather than a threshold sharpened.
+
+It is also shallow by construction, and the declaration said so before the measurement. Both components detect a station behaving in a way training never saw. An attacker working from the operator's own console is not an unfamiliar station, and defeats both components completely. We do not report this as detection of a command that contradicts the physics, which is a different and harder claim that this corpus cannot pose.
+
+One class resisted every attempt, and the reason is a useful negative. An attack that writes from the operator station, on the same tag and with the same values as the genuine maintenance event in the same run, is physically indistinguishable from that maintenance: across 39 summary features of the plant's behaviour during the two events, they differ by a median of 0.17 training spreads and a maximum of 1.29, with none above two. What makes it an attack is that no work order authorised it. That is a provenance question, answerable only from a maintenance-management inlet, and not recoverable from telemetry and commands at all.
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{The plant is generated.} Every number here is from a simulation we wrote. These are diagnoses and not proof, and nothing in this paper is a claim about detection performance on a real industrial plant.
+\item \textbf{One plant, one process.} The corpus is a single simulated water-handling process. We make no claim that its seven attack classes are representative of industrial attacks in general.
+\item \textbf{One baseline.} Every comparison is against our own frozen detector, scored on identical runs under an identical budget. It is not a comparison against published methods.
+\item \textbf{The budget is a choice.} Eight alerts per shift is our estimate of what an operator can read, not a measured operational constraint. Both refusals below it are budget-dependent, and the first is specifically a saturation effect.
+\item \textbf{The kept result is attribution.} It detects a station behaving unfamiliarly, not a command that contradicts the physics, and an attacker using a legitimate console defeats it.
+\item \textbf{Latency is measured against labelled windows.} Delay is the interval from an attack window's start to the first budgeted alert inside it, which is a lower bound on what an operator would experience.
+\end{itemize}
+The most important of these is the first, and it is the reason the protocol in Section I matters more to us than the results. A generated corpus can show that a detector is not lying about its own arithmetic, and it can tell two detectors apart. It cannot make a particular plant's notion of normal available, and no amount of generation substitutes for one real operator's historian.
+
+\section{What This Means for Evaluation Practice}
+Three recommendations follow from these results, and each is a direct consequence of one of them.
+
+First, treat the decision rule as part of the system under test. The first refusal is not a fact about accumulation; it is a fact about an event-grouping rule that couples a signal's strength to its right to time an alert. A paper reporting a recall gain from an added signal, on a saturated alert budget, has reported a result about that budget's allocation as much as about its detector. Latency should be reported alongside recall whenever a new signal competes for a fixed alert quota.
+
+Second, do not treat a baseline's crudeness as purely a defect. The second refusal shows a model can be made more faithful to the process and less able to detect attacks on it, because the detection statistic is a surprise measure and fidelity reduces surprise everywhere. Where a detector's score is a residual, model capacity and sensitivity trade against each other, and improving the model is not a free improvement to the detector.
+
+Third, state what an attack class is for before measuring against it. A class built to test breadth was caught by depth. Had we declared only that the class was multi-signal, we would have recorded a tie and concluded the idea was dead. Declaring what the class was supposed to exercise produced a specification, and that specification was then scored. On this plant it did not give the joint statistic more catches than the baseline.
+
+We publish these because the mechanisms generalise beyond our detector while the gains do not. An alert budget that couples strength to timing, a residual score that loses sensitivity as its model improves, and an attack class that tests the wrong property are all available to any system shaped like ours, and none of the three is visible from a single-metric comparison.
+
+\section{Reproducibility}
+Each result in this paper has a numbered decision record stating its hypothesis and pass condition, committed before the measurement ran, and a result file carrying the command, the seeds and the per-class counts. The detector source, the development harnesses, the corpus generator and every decision record are published under a noncommercial licence. The corpus payloads are not published; the generator and its pinned hash are, so the runs regenerate.
+
+Two practical notes for anyone regenerating the corpus. The simulation gives each station its own loopback address so that messages can be attributed, which requires those addresses to be configured on the host; without them every run completes and exits successfully while recording a header-only traffic file and an all-zero process file. We lost a full generation batch to exactly that before adding a check for non-zero rows and a plausible traffic file size. The generator also skips any run directory that already exists and is not empty, so a rerun over a spoiled batch silently produces nothing.
+
+We report these because they are the kind of failure that produces a plausible result from no data at all, and because a reader attempting a replication will otherwise meet them in the same order we did.
+
+\end{document}
