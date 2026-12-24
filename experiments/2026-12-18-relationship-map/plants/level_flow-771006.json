@@ -1,0 +1,611 @@
+{
+  "family": "level_flow",
+  "seed": 771006,
+  "plant_id": "level-flow-771006",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2
+  ],
+  "edges": [
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 0,
+      "weight": 0.08907339118108687
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 0,
+      "weight": -0.04950382003246132
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 0,
+      "weight": -0.0801793267735343
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 0,
+      "weight": 0.2647171024879382
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 1,
+      "weight": 0.057328519112065504
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 1,
+      "weight": -0.09512586023611036
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 1,
+      "weight": -0.061501967034408585
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 1,
+      "weight": -0.08984788733120487
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 1,
+      "weight": 0.2550621113582911
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 2,
+      "weight": -0.046987099500834406
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 2,
+      "weight": -0.0582445231843408
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 2,
+      "weight": 0.04542177282693671
+    },
+    {
+      "target": "PS.LT.101.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 2,
+      "weight": 0.2746919868632155
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 0,
+      "weight": 0.5547330632003431
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 0,
+      "weight": -0.12209031476241242
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 1,
+      "weight": -0.05630357112469462
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 1,
+      "weight": 0.2669831610875588
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 1,
+      "weight": 0.2728835508747274
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 1,
+      "weight": 0.069443740309385
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 2,
+      "weight": -0.13333911528449077
+    },
+    {
+      "target": "PS.FT.101.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 2,
+      "weight": 0.07784110256727371
+    },
+    {
+      "target": "PS.SC.101.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 0,
+      "weight": 0.0751882701867864
+    },
+    {
+      "target": "PS.SC.101.PV",
+      "source": "PS.FT.101.PV",
+      "lag": 0,
+      "weight": 0.11795555361512793
+    },
+    {
+      "target": "PS.SC.101.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 1,
+      "weight": -0.09628569896817571
+    },
+    {
+      "target": "PS.SC.101.PV",
+      "source": "PS.FT.101.PV",
+      "lag": 1,
+      "weight": 0.08771764252443329
+    },
+    {
+      "target": "PS.SC.101.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 1,
+      "weight": 0.5778293570161067
+    },
+    {
+      "target": "PS.SC.101.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 2,
+      "weight": 0.14171954570920395
+    },
+    {
+      "target": "PS.SC.101.PV",
+      "source": "PS.FT.101.PV",
+      "lag": 2,
+      "weight": 0.1260261376345507
+    },
+    {
+      "target": "PS.LC.101.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 0,
+      "weight": 1.102712190375601
+    },
+    {
+      "target": "PS.LC.101.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 1,
+      "weight": 0.13417654620754604
+    },
+    {
+      "target": "PS.LC.101.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 2,
+      "weight": -0.21415520372743568
+    },
+    {
+      "target": "PS.LC.101.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 2,
+      "weight": -0.280735702374148
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 0,
+      "weight": -0.3592132690835056
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 0,
+      "weight": 0.19289434798154081
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 0,
+      "weight": 0.2694315875098933
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 0,
+      "weight": -0.6701452365234147
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 0,
+      "weight": -0.24016999149386412
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 1,
+      "weight": -0.41505336175869345
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 1,
+      "weight": 0.2700238444142149
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 1,
+      "weight": -0.1664225438520802
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 1,
+      "weight": 0.2769643619260725
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 1,
+      "weight": -0.6766944503387141
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 1,
+      "weight": -0.23765724701499275
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 2,
+      "weight": -0.35434810140073475
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 2,
+      "weight": -0.20189235950867504
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 2,
+      "weight": 0.2265950383033534
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 2,
+      "weight": -0.6768098111839439
+    },
+    {
+      "target": "PS.LT.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 2,
+      "weight": -0.07593725331688456
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 0,
+      "weight": -0.11595577936353235
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 0,
+      "weight": 0.23883912398907528
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 0,
+      "weight": 0.6907002041200122
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 0,
+      "weight": 0.2638794781134334
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 1,
+      "weight": 0.11673740987057765
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 1,
+      "weight": -0.10166245612242855
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 1,
+      "weight": 0.08185510193964575
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 1,
+      "weight": 0.7579898115072148
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 1,
+      "weight": 0.32002257429362074
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 2,
+      "weight": 0.10282354974139944
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 2,
+      "weight": 0.35127215549012475
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 2,
+      "weight": 0.4001552367710563
+    },
+    {
+      "target": "PS.FT.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 2,
+      "weight": 0.23531995522473606
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 0,
+      "weight": -0.07711012015438015
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 0,
+      "weight": 0.05845034461389822
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 0,
+      "weight": 0.03381352931248234
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 0,
+      "weight": -0.1161327438417884
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 0,
+      "weight": 0.1481050924035782
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 0,
+      "weight": -0.15474027522061362
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 1,
+      "weight": -0.0853899198086474
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 1,
+      "weight": 0.06857455341084538
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 1,
+      "weight": -0.04302795095604531
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 1,
+      "weight": -0.21116294041742728
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 1,
+      "weight": 0.13306724460805985
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 1,
+      "weight": -0.17734854039602813
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 2,
+      "weight": -0.06918070905632365
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LC.101.PV",
+      "lag": 2,
+      "weight": -0.054587340873119276
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 2,
+      "weight": -0.08120107273977131
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 2,
+      "weight": 0.1559232496644567
+    },
+    {
+      "target": "PS.SC.201.PV",
+      "source": "PS.FT.301.PV",
+      "lag": 2,
+      "weight": -0.15695032801141096
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 0,
+      "weight": 0.25703572871136515
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.FT.101.PV",
+      "lag": 0,
+      "weight": -0.030781884070408373
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 0,
+      "weight": -0.05017431647225556
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 0,
+      "weight": 0.04477688206025934
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 0,
+      "weight": -0.11153883263679987
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 1,
+      "weight": 0.270663265817771
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 1,
+      "weight": 0.03944273391318487
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.LT.201.PV",
+      "lag": 1,
+      "weight": -0.030427302410514796
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 1,
+      "weight": 0.062473127749506
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 1,
+      "weight": -0.11474178769022227
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.LT.101.PV",
+      "lag": 2,
+      "weight": 0.2450916989871936
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.SC.101.PV",
+      "lag": 2,
+      "weight": -0.027352010480270247
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.FT.201.PV",
+      "lag": 2,
+      "weight": 0.03026217065656305
+    },
+    {
+      "target": "PS.FT.301.PV",
+      "source": "PS.SC.201.PV",
+      "lag": 2,
+      "weight": -0.12254806202612933
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "PS.FT.101.PV",
+      "drivers": [
+        "PS.SC.101.PV"
+      ]
+    },
+    {
+      "driven": "PS.FT.201.PV",
+      "drivers": [
+        "PS.SC.201.PV"
+      ]
+    },
+    {
+      "driven": "PS.LT.101.PV",
+      "drivers": [
+        "PS.FT.101.PV",
+        "PS.FT.201.PV"
+      ]
+    },
+    {
+      "driven": "PS.LT.201.PV",
+      "drivers": [
+        "PS.FT.201.PV",
+        "PS.FT.301.PV"
+      ]
+    },
+    {
+      "driven": "PS.SC.101.PV",
+      "drivers": [
+        "PS.LC.101.PV",
+        "PS.LT.101.PV"
+      ]
+    },
+    {
+      "driven": "PS.SC.201.PV",
+      "drivers": [
+        "PS.LC.201.PV",
+        "PS.LT.201.PV"
+      ]
+    }
+  ],
+  "declared": 10,
+  "found": 8,
+  "invented": 32,
+  "no_ground_truth": false
+}

@@ -1,0 +1,1816 @@
+{
+  "family": "hybrid",
+  "seed": 773014,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": 0.08999642930382543
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.11344555870603898
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 1,
+      "weight": 0.09903760995505725
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": -0.026032395257764848
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": -0.11470941238813913
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 2,
+      "weight": 0.09488122950542086
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 2,
+      "weight": -0.06017870089960697
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 2,
+      "weight": -0.02647074642358087
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 4,
+      "weight": -0.08641786906109891
+    },
+    {
+      "target": "LEVEL.101.M.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 8,
+      "weight": -0.07232645643942297
+    },
+    {
+      "target": "TEMPERATURE.101.DEGC.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 0,
+      "weight": 0.10872270503701159
+    },
+    {
+      "target": "TEMPERATURE.101.DEGC.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": 0.34198374272852905
+    },
+    {
+      "target": "TEMPERATURE.101.DEGC.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": 0.1688241459036533
+    },
+    {
+      "target": "TEMPERATURE.101.DEGC.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": 0.4242654756945536
+    },
+    {
+      "target": "TEMPERATURE.101.DEGC.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 2,
+      "weight": 0.14371082903715693
+    },
+    {
+      "target": "TEMPERATURE.101.DEGC.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 4,
+      "weight": 0.09191063758322793
+    },
+    {
+      "target": "TEMPERATURE.101.DEGC.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 8,
+      "weight": 0.08190589446111246
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "INFLOW.101.M3PH.PV",
+      "lag": 0,
+      "weight": 0.034593910312525906
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": -0.27786688040299284
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "LEVEL_SETPOINT.101.M.PV",
+      "lag": 0,
+      "weight": -0.07048122539044645
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 0,
+      "weight": 0.11843027476587412
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 0,
+      "weight": -0.14493236095379147
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 0,
+      "weight": 0.04407466515638248
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": 0.21466833524874862
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 0,
+      "weight": 0.07643880815000126
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 0,
+      "weight": -0.10889833542263601
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 1,
+      "weight": -0.0632267474856759
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": -0.05838700664609976
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "INFLOW.101.M3PH.PV",
+      "lag": 1,
+      "weight": 0.04188495939695328
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 1,
+      "weight": -0.2797997896827956
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 1,
+      "weight": 0.12826886866046713
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 1,
+      "weight": -0.1345507331049693
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": 0.07176064251659894
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": 0.2014509054045351
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 1,
+      "weight": -0.11627885328760314
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 2,
+      "weight": -0.0472988918497248
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "INFLOW.101.M3PH.PV",
+      "lag": 2,
+      "weight": 0.038113632533904075
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 2,
+      "weight": -0.13402281783353254
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "LEVEL.201.M.PV",
+      "lag": 2,
+      "weight": 0.042756734731685606
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 2,
+      "weight": 0.11890097760170515
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 2,
+      "weight": -0.1282956264412055
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 2,
+      "weight": 0.07178689194500867
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "LEVEL.202.M.PV",
+      "lag": 2,
+      "weight": 0.04727291988253741
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 2,
+      "weight": -0.11406883439836427
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "INFLOW.101.M3PH.PV",
+      "lag": 4,
+      "weight": 0.04003373932135976
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 4,
+      "weight": -0.13952718703751132
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 4,
+      "weight": 0.11777775245870516
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 4,
+      "weight": -0.11633799938934616
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 4,
+      "weight": 0.042873169655970794
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 4,
+      "weight": 0.08761177872165367
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 4,
+      "weight": -0.13350904269873165
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "INFLOW.101.M3PH.PV",
+      "lag": 8,
+      "weight": 0.03736187244392279
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 8,
+      "weight": -0.14789492358969827
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "LEVEL_SETPOINT.101.M.PV",
+      "lag": 8,
+      "weight": 0.06376733232884317
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 8,
+      "weight": 0.10065060439712156
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 8,
+      "weight": -0.10287643642381945
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 8,
+      "weight": 0.03766813463451642
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 8,
+      "weight": 0.0702236284399189
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 8,
+      "weight": -0.05536889506872294
+    },
+    {
+      "target": "PUMP_SPEED.101.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 8,
+      "weight": -0.12107239426281108
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 0,
+      "weight": 0.07029709784037669
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 0,
+      "weight": -0.028600007496770052
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 0,
+      "weight": 0.03918014182464513
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 0,
+      "weight": 0.11245557847880956
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": 0.2393854856187103
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 1,
+      "weight": 0.07118906800349215
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": -0.1348384650658861
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 1,
+      "weight": -0.028478709795548354
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 1,
+      "weight": 0.03688312011541288
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 1,
+      "weight": -0.02782497995529967
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 1,
+      "weight": 0.02881521792392699
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": 0.053470585922989027
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 1,
+      "weight": 0.10509715526787833
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": 0.22756159795891395
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 2,
+      "weight": 0.0754346793410455
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 2,
+      "weight": -0.05707975452990083
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 2,
+      "weight": 0.02458258234047816
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 2,
+      "weight": 0.05354527357702104
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 2,
+      "weight": 0.10267497936353455
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 2,
+      "weight": 0.05747348270285278
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 4,
+      "weight": 0.0733257882090454
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 4,
+      "weight": -0.04332978226116414
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 4,
+      "weight": 0.024611435631794746
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 4,
+      "weight": 0.10615437347613797
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 4,
+      "weight": 0.0661678549128587
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 8,
+      "weight": 0.07728990465840899
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 8,
+      "weight": -0.04030122232282455
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 8,
+      "weight": 0.11114697196175799
+    },
+    {
+      "target": "DUTY.101.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 8,
+      "weight": 0.06798399179421728
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 0,
+      "weight": -0.5512130928983822
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 0,
+      "weight": 0.17054875355139418
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 0,
+      "weight": 0.9398970584169715
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": 0.5503252491880083
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 0,
+      "weight": -0.2068837743200039
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.5314720107895073
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 1,
+      "weight": -0.4932983454808753
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": 0.2578245509946382
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 1,
+      "weight": 0.6552232627496095
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 1,
+      "weight": 0.5493873246056291
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": -0.290921666650538
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": -0.4774663677881468
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 2,
+      "weight": -0.5189103277081203
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 2,
+      "weight": 0.2219362626884836
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 2,
+      "weight": 0.6333977409147423
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 2,
+      "weight": -0.2831342570342176
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 4,
+      "weight": -0.5595723108054054
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 4,
+      "weight": 0.17583590605964755
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 4,
+      "weight": -0.19916988515902467
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 8,
+      "weight": -0.5274002510310355
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 8,
+      "weight": 0.18820682379131976
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 8,
+      "weight": -0.6856478529464721
+    },
+    {
+      "target": "LEVEL_SETPOINT.101.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 8,
+      "weight": -0.18108417715004096
+    },
+    {
+      "target": "LEVEL.201.M.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 4,
+      "weight": -0.07225227707652475
+    },
+    {
+      "target": "TEMPERATURE.201.DEGC.PV",
+      "source": "TEMPERATURE.202.DEGC.PV",
+      "lag": 0,
+      "weight": 0.0749689676000038
+    },
+    {
+      "target": "TEMPERATURE.201.DEGC.PV",
+      "source": "TEMPERATURE.302.DEGC.PV",
+      "lag": 0,
+      "weight": 0.08627642959170864
+    },
+    {
+      "target": "TEMPERATURE.201.DEGC.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": -0.3843332285811947
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": 0.045267360817593624
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 0,
+      "weight": 0.09388029762916683
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "LEVEL.201.M.PV",
+      "lag": 1,
+      "weight": -0.15347314511533366
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 1,
+      "weight": 0.1155211451027632
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 2,
+      "weight": 0.09969335747716791
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 4,
+      "weight": 0.06700592072334813
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 4,
+      "weight": 0.11122337990999046
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 8,
+      "weight": 0.049785328024000076
+    },
+    {
+      "target": "PUMP_SPEED.201.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 8,
+      "weight": 0.11970588645702895
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 0,
+      "weight": 0.12734988612521092
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 0,
+      "weight": 0.13081141903087423
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "TEMPERATURE.201.DEGC.PV",
+      "lag": 1,
+      "weight": -0.08640936728521054
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 1,
+      "weight": 0.10984766165335322
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 1,
+      "weight": 0.10324851884564482
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 2,
+      "weight": 0.02093703673743987
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 2,
+      "weight": 0.07350074936454504
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 4,
+      "weight": 0.06046862224534504
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 4,
+      "weight": 0.04708372829000583
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 8,
+      "weight": 0.09620388865543837
+    },
+    {
+      "target": "DUTY.201.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 8,
+      "weight": 0.07942920968323908
+    },
+    {
+      "target": "LEVEL.301.M.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 0,
+      "weight": -0.12231205378398328
+    },
+    {
+      "target": "LEVEL.301.M.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 0,
+      "weight": -0.028822734595341223
+    },
+    {
+      "target": "LEVEL.301.M.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 2,
+      "weight": -0.12018797597763636
+    },
+    {
+      "target": "LEVEL.301.M.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 4,
+      "weight": -0.11412576472826075
+    },
+    {
+      "target": "INFLOW.301.M3PH.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.41396787468102336
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.021684925638814412
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.026567783227137633
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 0,
+      "weight": 0.10052828789411561
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 1,
+      "weight": 0.027425551432308102
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "LEVEL.301.M.PV",
+      "lag": 1,
+      "weight": -0.08639879327369686
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": -0.020275339920649716
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 1,
+      "weight": 0.08888975496743566
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 2,
+      "weight": 0.025174543923738114
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 2,
+      "weight": 0.08049848254261616
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "LEVEL.301.M.PV",
+      "lag": 4,
+      "weight": -0.02036876099427593
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 4,
+      "weight": 0.02635374457749746
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 4,
+      "weight": 0.09252417429514594
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.202.PCT.PV",
+      "lag": 8,
+      "weight": 0.023387996828546375
+    },
+    {
+      "target": "PUMP_SPEED.301.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 8,
+      "weight": 0.08435535215667397
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 0,
+      "weight": 0.23275018968911826
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 0,
+      "weight": 0.09374455002733387
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.302.PCT.PV",
+      "lag": 0,
+      "weight": 0.10101012929394847
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 1,
+      "weight": 0.22652022771014196
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "TEMPERATURE.301.DEGC.PV",
+      "lag": 1,
+      "weight": -0.09324564446516471
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 1,
+      "weight": 0.10769617657312602
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 1,
+      "weight": -0.046631988593118505
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.302.PCT.PV",
+      "lag": 1,
+      "weight": 0.1656564435321338
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 2,
+      "weight": 0.059138726934933376
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 4,
+      "weight": 0.08580695349770717
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 4,
+      "weight": 0.05652784877062137
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 4,
+      "weight": -0.046227026047529575
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.302.PCT.PV",
+      "lag": 4,
+      "weight": 0.04676900722045601
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 8,
+      "weight": 0.06857235149557965
+    },
+    {
+      "target": "DUTY.301.PCT.PV",
+      "source": "DUTY.302.PCT.PV",
+      "lag": 8,
+      "weight": 0.09800433860570365
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 0,
+      "weight": 0.13664610733441362
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": 0.4750192833756991
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "LEVEL.301.M.PV",
+      "lag": 0,
+      "weight": -0.1420715483141441
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 0,
+      "weight": -0.22319705873171447
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": 0.1548270569468524
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 1,
+      "weight": 0.4992635869070144
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 1,
+      "weight": -0.2971546626479759
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 1,
+      "weight": -0.21985598351873545
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 2,
+      "weight": 0.17962876107376838
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 4,
+      "weight": 0.13760671795226523
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 8,
+      "weight": 0.15036530375009827
+    },
+    {
+      "target": "TEMPERATURE.102.DEGC.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 8,
+      "weight": -0.18131051562108447
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": 0.16495131372507868
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 0,
+      "weight": -0.072379371354988
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.14708691772388005
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": 0.024743021772911447
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 1,
+      "weight": 0.17043223446049297
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "LEVEL.102.M.PV",
+      "lag": 1,
+      "weight": -0.05769297153559903
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": -0.03295464500685639
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": -0.1526789203293022
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 2,
+      "weight": 0.031046101111759292
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 2,
+      "weight": 0.08351853289529519
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 2,
+      "weight": 0.0645461088607669
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 2,
+      "weight": -0.04216401405782888
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 2,
+      "weight": -0.07934220807893198
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 4,
+      "weight": 0.07586914157041905
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 4,
+      "weight": 0.056117108552986586
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 4,
+      "weight": -0.09388357162678408
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 8,
+      "weight": 0.12475206305728383
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 8,
+      "weight": 0.05429895572029695
+    },
+    {
+      "target": "PUMP_SPEED.102.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 8,
+      "weight": -0.0655591077132093
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 0,
+      "weight": -0.11882424697425549
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": 0.3450331953398773
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.15909424469110953
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 0,
+      "weight": 0.04245936839102108
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 0,
+      "weight": -0.053689879985087556
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 1,
+      "weight": -0.11855667679360891
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": 0.06311095587125093
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 1,
+      "weight": 0.3559823274513161
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": -0.1711128979053368
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 1,
+      "weight": -0.15472395716703524
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 1,
+      "weight": 0.04717524129565582
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 1,
+      "weight": -0.06001585156820614
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 2,
+      "weight": -0.1277302104078588
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 2,
+      "weight": 0.06301491140875123
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 2,
+      "weight": 0.0559065722153314
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 2,
+      "weight": 0.1667069539001757
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 2,
+      "weight": -0.05926870303428649
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 2,
+      "weight": -0.15365566012612233
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 2,
+      "weight": 0.04597342711707596
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 2,
+      "weight": -0.06634481322417264
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 4,
+      "weight": -0.1251468428801513
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.101.PCT.PV",
+      "lag": 4,
+      "weight": 0.04873897536608231
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 4,
+      "weight": 0.15864953497030573
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 4,
+      "weight": -0.05894701169221374
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 4,
+      "weight": -0.1552180383966539
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 4,
+      "weight": 0.04975590126815974
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 4,
+      "weight": -0.0813652206247835
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 8,
+      "weight": -0.12917142115787636
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 8,
+      "weight": 0.17587789234328896
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.301.M.PV",
+      "lag": 8,
+      "weight": 0.039035375571413095
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 8,
+      "weight": -0.04331656697937656
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 8,
+      "weight": -0.1645797584502486
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 8,
+      "weight": 0.054866047465194655
+    },
+    {
+      "target": "DUTY.102.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 8,
+      "weight": -0.07544956747158887
+    },
+    {
+      "target": "LEVEL.202.M.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 1,
+      "weight": -0.11903589475062824
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 0,
+      "weight": 0.0956573542110561
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 0,
+      "weight": 0.061703572861838196
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 0,
+      "weight": 0.06317699856812296
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 1,
+      "weight": 0.10642071969445267
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "LEVEL.301.M.PV",
+      "lag": 1,
+      "weight": 0.03880865347851906
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "TEMPERATURE.102.DEGC.PV",
+      "lag": 1,
+      "weight": 0.020573619749158806
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "LEVEL.202.M.PV",
+      "lag": 1,
+      "weight": -0.12751855172405813
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 2,
+      "weight": 0.08241002499708883
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 2,
+      "weight": 0.08566441902087134
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 2,
+      "weight": 0.04875621774903734
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 4,
+      "weight": 0.11515766040824628
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 4,
+      "weight": 0.05384696244495313
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 8,
+      "weight": 0.09295940314594124
+    },
+    {
+      "target": "PUMP_SPEED.202.PCT.PV",
+      "source": "PUMP_SPEED.102.PCT.PV",
+      "lag": 8,
+      "weight": 0.05555325510962109
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 0,
+      "weight": 0.0252118881804811
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 0,
+      "weight": 0.20232241933026698
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 0,
+      "weight": 0.0698922958007389
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 0,
+      "weight": -0.09109367025004597
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": 0.030063791612902586
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 1,
+      "weight": 0.23273083220577695
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 1,
+      "weight": 0.06634097590175049
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "TEMPERATURE.202.DEGC.PV",
+      "lag": 1,
+      "weight": -0.07275459556390276
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 1,
+      "weight": -0.10909876667853494
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 2,
+      "weight": 0.02696863605864022
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 2,
+      "weight": -0.10099928094840167
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 2,
+      "weight": 0.055967488208798634
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 2,
+      "weight": -0.08422787105330758
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.302.PCT.PV",
+      "lag": 2,
+      "weight": -0.04440440256502578
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 4,
+      "weight": 0.028420157872145708
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 4,
+      "weight": -0.10489881631821034
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 4,
+      "weight": 0.07296227517175566
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 4,
+      "weight": -0.09954604488994762
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 8,
+      "weight": 0.03173463955198411
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 8,
+      "weight": -0.10134756438911707
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.201.PCT.PV",
+      "lag": 8,
+      "weight": 0.11219502379302353
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "PUMP_SPEED.302.PCT.PV",
+      "lag": 8,
+      "weight": -0.10011438351503742
+    },
+    {
+      "target": "DUTY.202.PCT.PV",
+      "source": "DUTY.302.PCT.PV",
+      "lag": 8,
+      "weight": -0.04879133761643472
+    },
+    {
+      "target": "LEVEL.302.M.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 1,
+      "weight": -0.06329692171359637
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 0,
+      "weight": 0.10296195455969195
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 0,
+      "weight": -0.021227759562370534
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "PUMP_SPEED.201.PCT.PV",
+      "lag": 1,
+      "weight": 0.02225452813211835
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 1,
+      "weight": 0.09131261081626137
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "DUTY.102.PCT.PV",
+      "lag": 1,
+      "weight": -0.025783571032420384
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 1,
+      "weight": -0.09043278858253961
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "LEVEL.101.M.PV",
+      "lag": 2,
+      "weight": -0.02049120579284778
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 2,
+      "weight": 0.09313085026893997
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 4,
+      "weight": 0.08081709475069752
+    },
+    {
+      "target": "PUMP_SPEED.302.PCT.PV",
+      "source": "PUMP_SPEED.301.PCT.PV",
+      "lag": 8,
+      "weight": 0.10735292589962134
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 0,
+      "weight": 0.3214947232508711
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 0,
+      "weight": -0.18350747363347392
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 0,
+      "weight": 0.07927707804201674
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 1,
+      "weight": 0.1798621401185372
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "DUTY.202.PCT.PV",
+      "lag": 1,
+      "weight": -0.1902632442612708
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 1,
+      "weight": 0.09458148721504296
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "TEMPERATURE.302.DEGC.PV",
+      "lag": 1,
+      "weight": -0.10525400929319902
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 2,
+      "weight": 0.176172205092094
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 2,
+      "weight": 0.09352621894102917
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 4,
+      "weight": 0.14450898853560695
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 4,
+      "weight": 0.09022950003933833
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 8,
+      "weight": 0.038522884706233225
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "DUTY.301.PCT.PV",
+      "lag": 8,
+      "weight": 0.1119229011322402
+    },
+    {
+      "target": "DUTY.302.PCT.PV",
+      "source": "LEVEL.302.M.PV",
+      "lag": 8,
+      "weight": 0.07616355563750908
+    },
+    {
+      "target": "OUTFLOW.401.M3PH.PV",
+      "source": "TEMPERATURE.301.DEGC.PV",
+      "lag": 1,
+      "weight": 0.03428890983681595
+    },
+    {
+      "target": "AMBIENT.402.DEGC.PV",
+      "source": "DUTY.101.PCT.PV",
+      "lag": 0,
+      "weight": -0.21519600273292916
+    },
+    {
+      "target": "AMBIENT.402.DEGC.PV",
+      "source": "TEMPERATURE.101.DEGC.PV",
+      "lag": 1,
+      "weight": -0.0864712948901531
+    }
+  ],
+  "found": 16,
+  "declared": 60,
+  "invented": 101
+}

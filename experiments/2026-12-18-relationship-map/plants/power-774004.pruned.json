@@ -1,0 +1,208 @@
+{
+  "family": "power",
+  "seed": 774004,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "STN.fuel.1.pct_VAL",
+      "source": "STN.output.1.MW_VAL",
+      "lag": 0,
+      "weight": 0.16672286182657456
+    },
+    {
+      "target": "STN.fuel.1.pct_VAL",
+      "source": "STN.dispatch_setpoint.1.MW_VAL",
+      "lag": 0,
+      "weight": 0.6507410200513869
+    },
+    {
+      "target": "STN.fuel.1.pct_VAL",
+      "source": "STN.output.1.MW_VAL",
+      "lag": 3,
+      "weight": 0.12445661040264701
+    },
+    {
+      "target": "STN.fuel.1.pct_VAL",
+      "source": "STN.output.1.MW_VAL",
+      "lag": 8,
+      "weight": 0.12795902707272996
+    },
+    {
+      "target": "STN.fuel.1.pct_VAL",
+      "source": "STN.output.1.MW_VAL",
+      "lag": 15,
+      "weight": 0.11759080339622316
+    },
+    {
+      "target": "STN.fuel.1.pct_VAL",
+      "source": "STN.output.1.MW_VAL",
+      "lag": 30,
+      "weight": 0.11214327364598399
+    },
+    {
+      "target": "STN.output.1.MW_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 0,
+      "weight": 0.35366944494365715
+    },
+    {
+      "target": "STN.output.1.MW_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 3,
+      "weight": 0.18672546682928773
+    },
+    {
+      "target": "STN.output.1.MW_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 8,
+      "weight": 0.14151418042933736
+    },
+    {
+      "target": "STN.output.1.MW_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 15,
+      "weight": 0.12113714169034176
+    },
+    {
+      "target": "STN.frequency.1.Hz_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 0,
+      "weight": -0.8032966180576857
+    },
+    {
+      "target": "STN.frequency.1.Hz_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 3,
+      "weight": -0.3945559611074553
+    },
+    {
+      "target": "STN.frequency.1.Hz_VAL",
+      "source": "STN.dispatch_setpoint.1.MW_VAL",
+      "lag": 3,
+      "weight": 1.3938142649879863
+    },
+    {
+      "target": "STN.frequency.1.Hz_VAL",
+      "source": "STN.dispatch_setpoint.1.MW_VAL",
+      "lag": 8,
+      "weight": 1.6416702653340827
+    },
+    {
+      "target": "STN.frequency.1.Hz_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 30,
+      "weight": 0.9305071011639424
+    },
+    {
+      "target": "STN.frequency.1.Hz_VAL",
+      "source": "STN.dispatch_setpoint.1.MW_VAL",
+      "lag": 30,
+      "weight": -3.3192606588721882
+    },
+    {
+      "target": "STN.excitation.1.pct_VAL",
+      "source": "STN.bus_voltage.1.kV_VAL",
+      "lag": 0,
+      "weight": 0.09344007561357576
+    },
+    {
+      "target": "STN.excitation.1.pct_VAL",
+      "source": "STN.voltage_setpoint.1.kV_VAL",
+      "lag": 30,
+      "weight": 0.30171153178381427
+    },
+    {
+      "target": "STN.bus_voltage.1.kV_VAL",
+      "source": "STN.excitation.1.pct_VAL",
+      "lag": 0,
+      "weight": 0.3694284007916992
+    },
+    {
+      "target": "STN.bus_voltage.1.kV_VAL",
+      "source": "STN.excitation.1.pct_VAL",
+      "lag": 3,
+      "weight": 0.1091444683133829
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.excitation.1.pct_VAL",
+      "lag": 0,
+      "weight": 0.20584259353534076
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.bus_voltage.1.kV_VAL",
+      "lag": 0,
+      "weight": 0.030999728612577975
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.excitation.1.pct_VAL",
+      "lag": 3,
+      "weight": 0.18935077479120296
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.bus_voltage.1.kV_VAL",
+      "lag": 3,
+      "weight": 0.033675689279370466
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.excitation.1.pct_VAL",
+      "lag": 8,
+      "weight": 0.184068008533164
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.bus_voltage.1.kV_VAL",
+      "lag": 8,
+      "weight": 0.03258716446426993
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.excitation.1.pct_VAL",
+      "lag": 15,
+      "weight": 0.16497938458964823
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.bus_voltage.1.kV_VAL",
+      "lag": 15,
+      "weight": 0.03593410876833927
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.excitation.1.pct_VAL",
+      "lag": 30,
+      "weight": 0.14119922560146683
+    },
+    {
+      "target": "STN.voltage_setpoint.1.kV_VAL",
+      "source": "STN.bus_voltage.1.kV_VAL",
+      "lag": 30,
+      "weight": 0.031706647480625974
+    },
+    {
+      "target": "STN.feeder_power.1.MW_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 8,
+      "weight": 0.23595685981699807
+    },
+    {
+      "target": "STN.feeder_current.1.A_VAL",
+      "source": "STN.fuel.1.pct_VAL",
+      "lag": 0,
+      "weight": 0.22974320524131506
+    },
+    {
+      "target": "STN.feeder_power.4.MW_VAL",
+      "source": "STN.voltage_setpoint.1.kV_VAL",
+      "lag": 30,
+      "weight": 0.7174916330023028
+    }
+  ],
+  "found": 5,
+  "declared": 27,
+  "invented": 8
+}

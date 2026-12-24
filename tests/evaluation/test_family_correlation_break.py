@@ -268,7 +268,7 @@ def test_a_broken_construction_is_refused_rather_than_shipped() -> None:
         with pytest.raises(ValueError, match="variance"):
             family.generate(5, Difficulty.EASY)
     finally:
-        numpy.linalg.cholesky = original  # type: ignore[assignment]
+        numpy.linalg.cholesky = original
 
 
 # ------------------------------------------------------------------------------------------------

@@ -1,6 +1,6 @@
 # code-law:guard-form
 
-Declared by [ADR 0382](../../../docs/adr/0382-the-derived-valve-rule-is-the-candidate-and-a-guard-holds-both-shapes.md), build brief H rung H1. This file reports **met or not met** against
+Declared by ADR 0382, build brief H rung H1. This file reports **met or not met** against
 the bars as that record
 words them. Every line in it is a standing, or a count of the cases that were checked. Nothing
 in it measures how well anything did, and nothing in it may be restated as if it did.

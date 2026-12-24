@@ -1,0 +1,790 @@
+{
+  "family": "hybrid",
+  "seed": 773017,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "HX.level.1.m",
+      "source": "HX.duty.1.pct",
+      "lag": 0,
+      "weight": 0.15265548853278518
+    },
+    {
+      "target": "HX.level.1.m",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 0,
+      "weight": -0.5092646458601944
+    },
+    {
+      "target": "HX.level.1.m",
+      "source": "HX.duty.1.pct",
+      "lag": 1,
+      "weight": 0.1215623680019657
+    },
+    {
+      "target": "HX.level.1.m",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 1,
+      "weight": -0.5195633573766231
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 0,
+      "weight": -0.9756784625620224
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.duty.1.pct",
+      "lag": 0,
+      "weight": -0.27184588998556053
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.temperature.2.degC",
+      "lag": 0,
+      "weight": 0.2025382566380667
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.6509494561689283
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.436035099439977
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.ambient.13.degC",
+      "lag": 0,
+      "weight": 0.7077600552623377
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": -0.5831583829837887
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 1,
+      "weight": -0.786152288597393
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 1,
+      "weight": 0.4346436770100544
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.duty.1.pct",
+      "lag": 1,
+      "weight": 0.15259175560212598
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 1,
+      "weight": 0.5210810863660919
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.duty.2.pct",
+      "lag": 1,
+      "weight": -0.19633709666191324
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": -0.4332624197259957
+    },
+    {
+      "target": "HX.temperature.1.degC",
+      "source": "HX.ambient.13.degC",
+      "lag": 1,
+      "weight": 0.7665887994443594
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.temperature.1.degC",
+      "lag": 0,
+      "weight": -0.1787471332415064
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.5354379321942164
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.duty.1.pct",
+      "lag": 0,
+      "weight": -0.07472707131121459
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.temperature.2.degC",
+      "lag": 0,
+      "weight": 0.09992061845236284
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": 0.12894868359071812
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.ambient.13.degC",
+      "lag": 0,
+      "weight": 0.37024041432558397
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": -0.2817532420239687
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.temperature.1.degC",
+      "lag": 1,
+      "weight": -0.11180237435743352
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": 0.1391991992597142
+    },
+    {
+      "target": "HX.inflow.1.m3ph",
+      "source": "HX.ambient.13.degC",
+      "lag": 1,
+      "weight": 0.3428740654567329
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 0,
+      "weight": 0.35058433001071665
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.duty.1.pct",
+      "lag": 0,
+      "weight": 0.0919607631643972
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.level.2.m",
+      "lag": 0,
+      "weight": 0.15509362878360958
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.temperature.2.degC",
+      "lag": 0,
+      "weight": -0.08511995434700713
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.3434579012836157
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.duty.2.pct",
+      "lag": 0,
+      "weight": -0.09040495661390723
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.22631024801089067
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": -0.29364330792789967
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 1,
+      "weight": 0.17882888159886018
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.duty.1.pct",
+      "lag": 1,
+      "weight": 0.08010743293618945
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.level.2.m",
+      "lag": 1,
+      "weight": 0.27403734900632715
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.duty.2.pct",
+      "lag": 1,
+      "weight": -0.08436285496838784
+    },
+    {
+      "target": "HX.pump_speed.1.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": -0.24933775516342255
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.level.1.m",
+      "lag": 0,
+      "weight": 0.7270057973338565
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 0,
+      "weight": -0.36155282189520943
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 1.525936137187388
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.level.2.m",
+      "lag": 0,
+      "weight": -0.3748720872764158
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.3804988353736598
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": 0.5192931657180714
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.ambient.13.degC",
+      "lag": 0,
+      "weight": 0.5961030165445481
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": 1.1521104697843723
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.temperature.1.degC",
+      "lag": 1,
+      "weight": -0.38599101189947005
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 1,
+      "weight": -0.8347889324965763
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 1,
+      "weight": 0.6693355290580624
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.duty.2.pct",
+      "lag": 1,
+      "weight": 0.3898860190871678
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": 0.6519680942874915
+    },
+    {
+      "target": "HX.duty.1.pct",
+      "source": "HX.ambient.13.degC",
+      "lag": 1,
+      "weight": 0.7319608801054402
+    },
+    {
+      "target": "HX.level_setpoint.1.m",
+      "source": "HX.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": 0.14279237043494314
+    },
+    {
+      "target": "HX.level_setpoint.1.m",
+      "source": "HX.level_setpoint.2.m",
+      "lag": 0,
+      "weight": 0.14279237043489704
+    },
+    {
+      "target": "HX.level_setpoint.1.m",
+      "source": "HX.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": 0.142792370434897
+    },
+    {
+      "target": "HX.level_setpoint.1.m",
+      "source": "HX.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": 0.1427923704349919
+    },
+    {
+      "target": "HX.level_setpoint.1.m",
+      "source": "HX.level_setpoint.2.m",
+      "lag": 1,
+      "weight": 0.14279237043502846
+    },
+    {
+      "target": "HX.level_setpoint.1.m",
+      "source": "HX.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": 0.14279237043500997
+    },
+    {
+      "target": "HX.temperature_setpoint.1.degC",
+      "source": "HX.level_setpoint.1.m",
+      "lag": 0,
+      "weight": 0.14279237043494314
+    },
+    {
+      "target": "HX.temperature_setpoint.1.degC",
+      "source": "HX.level_setpoint.2.m",
+      "lag": 0,
+      "weight": 0.14279237043489704
+    },
+    {
+      "target": "HX.temperature_setpoint.1.degC",
+      "source": "HX.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": 0.142792370434897
+    },
+    {
+      "target": "HX.temperature_setpoint.1.degC",
+      "source": "HX.level_setpoint.1.m",
+      "lag": 1,
+      "weight": 0.1427923704349919
+    },
+    {
+      "target": "HX.temperature_setpoint.1.degC",
+      "source": "HX.level_setpoint.2.m",
+      "lag": 1,
+      "weight": 0.14279237043502846
+    },
+    {
+      "target": "HX.temperature_setpoint.1.degC",
+      "source": "HX.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": 0.14279237043500997
+    },
+    {
+      "target": "HX.level.2.m",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.29948683789406483
+    },
+    {
+      "target": "HX.level.2.m",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 0,
+      "weight": -0.24912184546850158
+    },
+    {
+      "target": "HX.level.2.m",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.16228475008456644
+    },
+    {
+      "target": "HX.level.2.m",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": 0.1800327810108515
+    },
+    {
+      "target": "HX.level.2.m",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": -0.1487656298419708
+    },
+    {
+      "target": "HX.temperature.2.degC",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 0,
+      "weight": 0.4100929237026523
+    },
+    {
+      "target": "HX.temperature.2.degC",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 0,
+      "weight": -0.6056318487965304
+    },
+    {
+      "target": "HX.temperature.2.degC",
+      "source": "HX.duty.2.pct",
+      "lag": 0,
+      "weight": -0.8875000325005974
+    },
+    {
+      "target": "HX.temperature.2.degC",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 1,
+      "weight": 0.4962898552733233
+    },
+    {
+      "target": "HX.temperature.2.degC",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 1,
+      "weight": -0.37993878578419177
+    },
+    {
+      "target": "HX.temperature.2.degC",
+      "source": "HX.duty.2.pct",
+      "lag": 1,
+      "weight": 0.2019351348942492
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.level.1.m",
+      "lag": 0,
+      "weight": -0.1580264510613177
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.12721911769358082
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.level.2.m",
+      "lag": 0,
+      "weight": -0.0947434281590245
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": 0.1936185923863515
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": -0.08367668816010443
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.temperature.1.degC",
+      "lag": 1,
+      "weight": 0.06758190667778051
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 1,
+      "weight": 0.07250977130747184
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 1,
+      "weight": 0.1961713530422232
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.level.2.m",
+      "lag": 1,
+      "weight": -0.43793614718487506
+    },
+    {
+      "target": "HX.pump_speed.2.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": 0.20035333494824167
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 0,
+      "weight": -0.843641702203314
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.duty.1.pct",
+      "lag": 0,
+      "weight": 0.12425345351871214
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.temperature.2.degC",
+      "lag": 0,
+      "weight": -0.23010452364661735
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.3952354974312812
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.ambient.13.degC",
+      "lag": 0,
+      "weight": 0.6124831372614347
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": -0.5994362049561359
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.temperature.2.degC",
+      "lag": 1,
+      "weight": -0.39456693096862405
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": -0.5319028264494032
+    },
+    {
+      "target": "HX.duty.2.pct",
+      "source": "HX.ambient.13.degC",
+      "lag": 1,
+      "weight": 0.6397178674115245
+    },
+    {
+      "target": "HX.level_setpoint.2.m",
+      "source": "HX.level_setpoint.1.m",
+      "lag": 0,
+      "weight": 0.1427923704349389
+    },
+    {
+      "target": "HX.level_setpoint.2.m",
+      "source": "HX.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": 0.1427923704349013
+    },
+    {
+      "target": "HX.level_setpoint.2.m",
+      "source": "HX.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": 0.14279237043491355
+    },
+    {
+      "target": "HX.level_setpoint.2.m",
+      "source": "HX.level_setpoint.1.m",
+      "lag": 1,
+      "weight": 0.14279237043500098
+    },
+    {
+      "target": "HX.level_setpoint.2.m",
+      "source": "HX.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": 0.14279237043500095
+    },
+    {
+      "target": "HX.level_setpoint.2.m",
+      "source": "HX.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": 0.14279237043501053
+    },
+    {
+      "target": "HX.temperature_setpoint.2.degC",
+      "source": "HX.level_setpoint.1.m",
+      "lag": 0,
+      "weight": 0.1427923704349389
+    },
+    {
+      "target": "HX.temperature_setpoint.2.degC",
+      "source": "HX.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": 0.1427923704349013
+    },
+    {
+      "target": "HX.temperature_setpoint.2.degC",
+      "source": "HX.level_setpoint.2.m",
+      "lag": 0,
+      "weight": 0.14279237043491355
+    },
+    {
+      "target": "HX.temperature_setpoint.2.degC",
+      "source": "HX.level_setpoint.1.m",
+      "lag": 1,
+      "weight": 0.14279237043500098
+    },
+    {
+      "target": "HX.temperature_setpoint.2.degC",
+      "source": "HX.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": 0.14279237043500095
+    },
+    {
+      "target": "HX.temperature_setpoint.2.degC",
+      "source": "HX.level_setpoint.2.m",
+      "lag": 1,
+      "weight": 0.14279237043501053
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 0,
+      "weight": 0.061958275618518126
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 0,
+      "weight": -0.13956252202891148
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.level.2.m",
+      "lag": 0,
+      "weight": -0.06502232326164775
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.15304567538820657
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.duty.2.pct",
+      "lag": 0,
+      "weight": -0.05406226940701846
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.ambient.13.degC",
+      "lag": 0,
+      "weight": -0.29789383701044236
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 1,
+      "weight": 0.06552997367786692
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 1,
+      "weight": -0.1140530616651361
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 1,
+      "weight": 0.17977957827944344
+    },
+    {
+      "target": "HX.outflow.3.m3ph",
+      "source": "HX.ambient.13.degC",
+      "lag": 1,
+      "weight": -0.29163255116919046
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 0,
+      "weight": 0.20952491547776136
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.duty.1.pct",
+      "lag": 0,
+      "weight": 0.04320602819576079
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.07861771557043634
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.duty.2.pct",
+      "lag": 0,
+      "weight": 0.04820978281901087
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.342542287276625
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.level.1.m",
+      "lag": 1,
+      "weight": 0.11556468384733426
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.temperature.1.degC",
+      "lag": 1,
+      "weight": 0.06672389600940136
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.inflow.1.m3ph",
+      "lag": 1,
+      "weight": 0.14186445136404968
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.pump_speed.1.pct",
+      "lag": 1,
+      "weight": -0.11302001467847646
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.duty.2.pct",
+      "lag": 1,
+      "weight": 0.0614371350101437
+    },
+    {
+      "target": "HX.ambient.13.degC",
+      "source": "HX.outflow.3.m3ph",
+      "lag": 1,
+      "weight": -0.315206334959888
+    }
+  ],
+  "found": 12,
+  "declared": 20,
+  "invented": 68
+}

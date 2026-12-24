@@ -52,6 +52,7 @@ from phos.synth.plant import (
 )
 from phos.synth.plant_spec import PlantSpec, pi_controller
 from phos.synth.process import PiController, clamp, cycle_factor, first_order
+from phos.synth.process_fault import ProcessFault
 from phos.synth.realism import RealismProfile
 from phos.synth.templates import register_template
 
@@ -111,6 +112,7 @@ class ThermalPlant(Plant):
         commands: CommandSource | None = None,
         realism: RealismProfile | None = None,
         plant_spec: PlantSpec | None = None,
+        process_faults: Sequence[ProcessFault] | None = None,
     ) -> None:
         """Build the chain and its loops for one run.
 
@@ -120,6 +122,7 @@ class ThermalPlant(Plant):
                 `phos.synth.plant.Plant`.
             realism: Ordinary trouble to apply, or ``None`` for a quiet profile.
             plant_spec: The plant to build. Required: this is a process, not a plant.
+            process_faults: Process faults that change the physics, or ``None`` for none.
 
         Raises:
             ValueError: If no spec is given.
@@ -154,7 +157,7 @@ class ThermalPlant(Plant):
                 loop = duty_loop_id(train, stage)
                 self._loops[(train, stage)] = pi_controller(plant_spec, loop)
                 self._biases[(train, stage)] = plant_spec.controller(loop).bias
-        super().__init__(spec, commands=commands, realism=realism)
+        super().__init__(spec, commands=commands, realism=realism, process_faults=process_faults)
 
     @property
     def description(self) -> PlantDescription:
@@ -245,7 +248,9 @@ class ThermalPlant(Plant):
                     previous, target=inlet, dt_seconds=dt_seconds, tau_seconds=residence_tau
                 )
                 duty = clamp(actuators[self._tag(DUTY, train, stage)], 0.0, 100.0)
-                heater_kw = duty / 100.0 * self._rated_kw
+                heater_kw = (
+                    duty / 100.0 * self._rated_kw * self.heat_factor(self._tag(DUTY, train, stage))
+                )
                 loss_kw = self._ua_kw_per_k * (previous - ambient)
                 temperature = clamp(
                     after_flow + (heater_kw - loss_kw) * dt_seconds / capacity,

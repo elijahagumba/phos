@@ -47,6 +47,7 @@ from phos.synth.plant import (
 )
 from phos.synth.plant_spec import PlantSpec, pi_controller
 from phos.synth.process import PiController, clamp, first_order, square_law_flow
+from phos.synth.process_fault import ProcessFault
 from phos.synth.realism import RealismProfile
 from phos.synth.templates import register_template
 
@@ -152,6 +153,7 @@ class BatchMixPlant(Plant):
         commands: CommandSource | None = None,
         realism: RealismProfile | None = None,
         plant_spec: PlantSpec | None = None,
+        process_faults: Sequence[ProcessFault] | None = None,
     ) -> None:
         """Build the trains and their cascades for one run.
 
@@ -161,6 +163,7 @@ class BatchMixPlant(Plant):
                 `phos.synth.plant.Plant`.
             realism: Ordinary trouble to apply, or ``None`` for a quiet profile.
             plant_spec: The plant to build. Required: this is a process, not a plant.
+            process_faults: Process faults that change the physics, or ``None`` for none.
 
         Raises:
             ValueError: If no spec is given.
@@ -207,7 +210,7 @@ class BatchMixPlant(Plant):
             self._masters[train] = pi_controller(plant_spec, temperature_loop_id(train))
             self._slaves[train] = pi_controller(plant_spec, jacket_loop_id(train))
             self._slave_bias[train] = plant_spec.controller(jacket_loop_id(train)).bias
-        super().__init__(spec, commands=commands, realism=realism)
+        super().__init__(spec, commands=commands, realism=realism, process_faults=process_faults)
 
     @property
     def description(self) -> PlantDescription:
@@ -326,7 +329,10 @@ class BatchMixPlant(Plant):
         )
         share = converted / mass if mass > 1e-9 else 0.0
         converted = max(converted - drawn * share, 0.0)
-        mass = clamp(mass - drawn + charged, 0.0, self._full_charge_kg)
+        leaked = (
+            self.leak_share(self._tag(CHARGE, train)) * self._full_charge_kg * dt_seconds / 3600.0
+        )
+        mass = clamp(mass - drawn + charged - leaked, 0.0, self._full_charge_kg)
 
         jacket = first_order(
             state[self._tag(JACKET_TEMPERATURE, train)],
@@ -347,7 +353,8 @@ class BatchMixPlant(Plant):
             mixed,
             target=jacket,
             dt_seconds=dt_seconds,
-            tau_seconds=capacity / max(self._wall_ua_kw_per_k, 1e-9),
+            tau_seconds=capacity
+            / max(self._wall_ua_kw_per_k * self.heat_factor(self._tag(DUTY, train)), 1e-9),
         )
 
         rate_per_second = self._prefactor * math.exp(-self._activation_k / (temperature + 273.15))

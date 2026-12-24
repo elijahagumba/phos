@@ -1,0 +1,388 @@
+{
+  "family": "thermal",
+  "seed": 772019,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 0,
+      "weight": 0.2702400778965626
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 1,
+      "weight": 0.31332163213347236
+    },
+    {
+      "target": "HT.TT.01.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 0,
+      "weight": 0.4516413038970985
+    },
+    {
+      "target": "HT.TT.01.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.4928213791410787
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": 0.5238265437351447
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": -0.3224454010255125
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.21021142537688392
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 1,
+      "weight": 0.43220955214752
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 0,
+      "weight": 0.1428132097022444
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 0,
+      "weight": 0.1428132097022408
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 0,
+      "weight": 0.14281320970223943
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 1,
+      "weight": 0.14281320970218822
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 1,
+      "weight": 0.1428132097021854
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 1,
+      "weight": 0.14281320970220815
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": 0.1691019384537754
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 0,
+      "weight": 0.4046380122527088
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.1767562234339296
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": 0.529640885187695
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.5355381804831493
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": -0.5640746907295691
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": 0.36740633783145116
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 1,
+      "weight": 0.3795856833743102
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 0,
+      "weight": 0.1428132097022461
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 0,
+      "weight": 0.14281320970220154
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 0,
+      "weight": 0.1428132097022082
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 1,
+      "weight": 0.14281320970217204
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 1,
+      "weight": 0.14281320970222378
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 1,
+      "weight": 0.14281320970225678
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 0,
+      "weight": 0.2959311829823344
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 1,
+      "weight": 0.22478072756098286
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TA.03.PV",
+      "lag": 1,
+      "weight": -0.27888757724752483
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 0,
+      "weight": 0.4185803075143443
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": 0.20786421531852733
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": 0.5539367794838915
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": 0.5497878151157599
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 0,
+      "weight": 0.0657511443286033
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": 0.23553999884530777
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": 0.4196233107631833
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": -0.2900967949514535
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 0,
+      "weight": 0.14281320970222913
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 0,
+      "weight": 0.1428132097022106
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 0,
+      "weight": 0.14281320970218753
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 1,
+      "weight": 0.1428132097021704
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 1,
+      "weight": 0.1428132097021704
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 1,
+      "weight": 0.14281320970229847
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 0,
+      "weight": 0.4033017986706951
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": 0.128174243612286
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": 0.4935484594429579
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": 0.5507922153320017
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 0,
+      "weight": 0.19899822846782023
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": 0.3473363703257446
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 1,
+      "weight": 0.3568891189209195
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": -0.6075898223103487
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 0,
+      "weight": 0.14281320970224298
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 0,
+      "weight": 0.14281320970222453
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 0,
+      "weight": 0.14281320970220152
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 1,
+      "weight": 0.14281320970218442
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 1,
+      "weight": 0.14281320970218442
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 1,
+      "weight": 0.1428132097022496
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 0,
+      "weight": -0.2588005432854755
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 0,
+      "weight": -0.3032198153282953
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 1,
+      "weight": -0.28422838418725466
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 1,
+      "weight": -0.27043188870319734
+    }
+  ],
+  "found": 4,
+  "declared": 22,
+  "invented": 34
+}

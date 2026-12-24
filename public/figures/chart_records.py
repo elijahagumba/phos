@@ -1,7 +1,7 @@
-"""Read the committed records the public charts plot.
+"""Read the committed records behind the tables on the public technical page.
 
-Nothing here draws. Every value a chart shows is read from a file in this repository at build
-time, so a chart cannot carry a number the record does not hold (ADR 0381). A record whose shape
+``tests/public/test_tables_match_records.py`` compares the page with what is read here, so a table
+cannot carry a number the record does not hold (ADR 0381). A record whose shape
 has moved raises here rather than quietly plotting a shorter series: the records are markdown and
 JSON written by the harnesses, and a silently empty table would be worse than a failed build.
 
@@ -15,8 +15,7 @@ Three records are read:
 * ``eval_runs/v1/a2-status.json`` for the older engine against the best grouped checked opponent
   on the three later HAI editions (ADR 0116).
 
-This module imports nothing outside the standard library, so a test can read the records without
-the font tooling the plates need.
+This module imports nothing outside the standard library.
 """
 
 from __future__ import annotations

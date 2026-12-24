@@ -58,6 +58,7 @@ from phos.synth.plant import (
 )
 from phos.synth.plant_spec import PlantSpec, fixed_setpoint, pi_controller
 from phos.synth.process import accumulate, clamp, cycle_factor, first_order
+from phos.synth.process_fault import ProcessFault
 from phos.synth.realism import RealismProfile
 from phos.synth.templates import register_template
 
@@ -127,6 +128,7 @@ class GenerationPlant(Plant):
         commands: CommandSource | None = None,
         realism: RealismProfile | None = None,
         plant_spec: PlantSpec | None = None,
+        process_faults: Sequence[ProcessFault] | None = None,
     ) -> None:
         """Build the machine and its regulators for one run.
 
@@ -136,6 +138,7 @@ class GenerationPlant(Plant):
                 `phos.synth.plant.Plant`.
             realism: Ordinary trouble to apply, or ``None`` for a quiet profile.
             plant_spec: The plant to build. Required: this is a process, not a plant.
+            process_faults: Process faults that change the physics, or ``None`` for none.
 
         Raises:
             ValueError: If no spec is given.
@@ -165,7 +168,7 @@ class GenerationPlant(Plant):
         self._avr = pi_controller(plant_spec, AVR)
         self._governor_setpoint = fixed_setpoint(plant_spec, GOVERNOR)
         self._avr_bias = plant_spec.controller(AVR).bias
-        super().__init__(spec, commands=commands, realism=realism)
+        super().__init__(spec, commands=commands, realism=realism, process_faults=process_faults)
 
     @property
     def description(self) -> PlantDescription:
@@ -250,7 +253,7 @@ class GenerationPlant(Plant):
 
         output = first_order(
             state[self._tag(OUTPUT)],
-            target=fuel / 100.0 * self._rated_mw,
+            target=fuel / 100.0 * self._rated_mw * self.wear_factor(self._tag(FUEL)),
             dt_seconds=dt_seconds,
             tau_seconds=self._fuel_tau_s,
         )

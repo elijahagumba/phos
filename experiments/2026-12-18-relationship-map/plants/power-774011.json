@@ -1,0 +1,1439 @@
+{
+  "family": "power",
+  "seed": 774011,
+  "plant_id": "generation-774011",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2,
+    3,
+    6
+  ],
+  "edges": [
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 0,
+      "weight": 0.11878687849008272
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": 0.02191382808181279
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.025459080183679976
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 0,
+      "weight": 0.026250067901683303
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 0,
+      "weight": 0.025911227703775734
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 1,
+      "weight": 0.11874301578564858
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 1,
+      "weight": -0.14559777352515743
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 1,
+      "weight": 0.024143210386834032
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 1,
+      "weight": 0.03231637186737563
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 2,
+      "weight": 0.11701783955778963
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.03506745629017039
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 2,
+      "weight": 0.02503516689089626
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 2,
+      "weight": 0.029520989271160317
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 3,
+      "weight": 0.09961861601952063
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": 0.030435805521308697
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 3,
+      "weight": 0.030283010231830235
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 3,
+      "weight": 0.024474042377670462
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 6,
+      "weight": 0.09901420022252833
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 6,
+      "weight": 0.025329826337531062
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 6,
+      "weight": 0.030398486324524764
+    },
+    {
+      "target": "GEN_fuel_101_pct.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 6,
+      "weight": 0.022503948826438646
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.14778614033587695
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.3933542419128804
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 1,
+      "weight": -0.17413770150764743
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": 0.33191461203058215
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.0794436970457412
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": 0.09043964562571839
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": 0.057216458441071615
+    },
+    {
+      "target": "GEN_output_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.05773443558190387
+    },
+    {
+      "target": "GEN_frequency_101_Hz.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": -3.1348507739229103
+    },
+    {
+      "target": "GEN_frequency_101_Hz.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": -1.1720643871296244
+    },
+    {
+      "target": "GEN_frequency_101_Hz.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": 0.47280931754926153
+    },
+    {
+      "target": "GEN_frequency_101_Hz.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 3.2889375421715292
+    },
+    {
+      "target": "GEN_excitation_101_pct.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.20250868361230542
+    },
+    {
+      "target": "GEN_excitation_101_pct.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 0,
+      "weight": 0.09252241536807515
+    },
+    {
+      "target": "GEN_excitation_101_pct.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.18651367197242538
+    },
+    {
+      "target": "GEN_excitation_101_pct.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": -0.49254040817609207
+    },
+    {
+      "target": "GEN_excitation_101_pct.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": 0.2638806915475368
+    },
+    {
+      "target": "GEN_excitation_101_pct.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": 0.07636963929101274
+    },
+    {
+      "target": "GEN_excitation_101_pct.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.0550136688186099
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": -0.8700032698930446
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": 0.10932739053765861
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.8175121324701391
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.15017289992593094
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 1,
+      "weight": 0.22243804691846622
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 1,
+      "weight": -0.15021082293041713
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 1,
+      "weight": 0.2086910187453377
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": -0.30625852352879585
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 2,
+      "weight": -0.14785464586073743
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.19359649916653673
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": 0.1319941157154178
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 3,
+      "weight": -0.12563939793780754
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": -0.19640217305768157
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.4446601552712736
+    },
+    {
+      "target": "GEN_bus_voltage_101_kV.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 6,
+      "weight": -0.08725735104623701
+    },
+    {
+      "target": "GEN_dispatch_setpoint_101_MW.PV",
+      "source": "GEN_voltage_setpoint_101_kV.PV",
+      "lag": 0,
+      "weight": 0.16665686811206556
+    },
+    {
+      "target": "GEN_dispatch_setpoint_101_MW.PV",
+      "source": "GEN_voltage_setpoint_101_kV.PV",
+      "lag": 1,
+      "weight": 0.16665686811233338
+    },
+    {
+      "target": "GEN_dispatch_setpoint_101_MW.PV",
+      "source": "GEN_voltage_setpoint_101_kV.PV",
+      "lag": 2,
+      "weight": 0.16665686811140107
+    },
+    {
+      "target": "GEN_dispatch_setpoint_101_MW.PV",
+      "source": "GEN_voltage_setpoint_101_kV.PV",
+      "lag": 3,
+      "weight": 0.16665686811140112
+    },
+    {
+      "target": "GEN_dispatch_setpoint_101_MW.PV",
+      "source": "GEN_voltage_setpoint_101_kV.PV",
+      "lag": 6,
+      "weight": 0.16665686811207442
+    },
+    {
+      "target": "GEN_voltage_setpoint_101_kV.PV",
+      "source": "GEN_dispatch_setpoint_101_MW.PV",
+      "lag": 0,
+      "weight": 0.16665686811206556
+    },
+    {
+      "target": "GEN_voltage_setpoint_101_kV.PV",
+      "source": "GEN_dispatch_setpoint_101_MW.PV",
+      "lag": 1,
+      "weight": 0.16665686811233338
+    },
+    {
+      "target": "GEN_voltage_setpoint_101_kV.PV",
+      "source": "GEN_dispatch_setpoint_101_MW.PV",
+      "lag": 2,
+      "weight": 0.16665686811140107
+    },
+    {
+      "target": "GEN_voltage_setpoint_101_kV.PV",
+      "source": "GEN_dispatch_setpoint_101_MW.PV",
+      "lag": 3,
+      "weight": 0.16665686811140112
+    },
+    {
+      "target": "GEN_voltage_setpoint_101_kV.PV",
+      "source": "GEN_dispatch_setpoint_101_MW.PV",
+      "lag": 6,
+      "weight": 0.16665686811207442
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.4534919414694819
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.1877967604029203
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": -0.12973935272842024
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.19779419980185192
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 1,
+      "weight": 0.06116832741769278
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 1,
+      "weight": 0.14336504419010854
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": -0.08779510784679602
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": 0.3063261855122823
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.0809764484359193
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": -0.06759107243476146
+    },
+    {
+      "target": "GEN_feeder_power_101_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": 0.06558766024814094
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.4427416806088567
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.19280008221971776
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": -0.31209478492952897
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_feeder_current_301_A.PV",
+      "lag": 0,
+      "weight": 0.045756381680617055
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.20663126624404368
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 1,
+      "weight": 0.0658211513776482
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": -0.19264014990726738
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": 0.14064511258706447
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 2,
+      "weight": -0.06031005750796089
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 2,
+      "weight": 0.27832003476143
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 2,
+      "weight": -0.05703187041475711
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": 0.08015136037039383
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": 0.07694660507715059
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 3,
+      "weight": 0.12905762546992638
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": -0.05199376950350129
+    },
+    {
+      "target": "GEN_feeder_current_101_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 6,
+      "weight": 0.05593240288099185
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": -0.25267448062526227
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 0,
+      "weight": -0.09075689462846638
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.28007076511344814
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": -0.757871582655503
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 1,
+      "weight": -0.1100385674796305
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 1,
+      "weight": -0.2029136345349669
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": 0.1041485049984281
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_feeder_power_301_MW.PV",
+      "lag": 1,
+      "weight": -0.07819902092863164
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": 0.19262355488587282
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": -0.12270015241146284
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 2,
+      "weight": -0.10057323756219994
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": 0.33993690538424615
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": 0.09913048377663075
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.46162645559289645
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 6,
+      "weight": 0.19809303102816667
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 6,
+      "weight": 0.10024796374563447
+    },
+    {
+      "target": "GEN_power_factor_101.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 6,
+      "weight": 0.08342913899661332
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.3631038522393015
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.09257914339259543
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.12787814410425347
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 0,
+      "weight": 0.05992754707338583
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.582695003635793
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 1,
+      "weight": -0.0964569120534217
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": 0.11359030878998129
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": -0.2401574917400549
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.15082484164152804
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 2,
+      "weight": -0.11160062228759764
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": -0.34792370501959924
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 3,
+      "weight": 0.10967735939577598
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": -0.08686159104950815
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 3,
+      "weight": -0.07010099818839852
+    },
+    {
+      "target": "GEN_feeder_power_201_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.29826331910344406
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.254046468311336
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 0,
+      "weight": 0.19184882786196944
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.12892079331386003
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.03550458559074885
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 0,
+      "weight": 0.04379269663679929
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 0,
+      "weight": 0.02791564568370959
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_power_301_MW.PV",
+      "lag": 0,
+      "weight": 0.037264361106608176
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_current_301_A.PV",
+      "lag": 0,
+      "weight": -0.04124844635190787
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": -0.055196931076486364
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 1,
+      "weight": 0.11699968138578196
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 1,
+      "weight": 0.055675098407244626
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 1,
+      "weight": 0.0579124258232904
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_current_301_A.PV",
+      "lag": 1,
+      "weight": 0.03700746268717445
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": 0.2542196682509414
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 2,
+      "weight": 0.03848019455788011
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.04288090690228941
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 2,
+      "weight": 0.0972943635680721
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_power_201_MW.PV",
+      "lag": 2,
+      "weight": -0.025879578773103904
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": -0.2242214765418438
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 3,
+      "weight": 0.0472101345771156
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": -0.033478239793612516
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 6,
+      "weight": 0.060163256911991585
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 6,
+      "weight": -0.03772584764531293
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_power_301_MW.PV",
+      "lag": 6,
+      "weight": -0.03424893837757014
+    },
+    {
+      "target": "GEN_feeder_current_201_A.PV",
+      "source": "GEN_feeder_current_301_A.PV",
+      "lag": 6,
+      "weight": 0.03190176004345209
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": -0.18090638840368486
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.045236842093168854
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": -0.07254717502259374
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 0,
+      "weight": 0.05165664597863886
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_power_201_MW.PV",
+      "lag": 0,
+      "weight": -0.04298245938918144
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_power_301_MW.PV",
+      "lag": 0,
+      "weight": -0.07850825800505291
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.3024548823870834
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 1,
+      "weight": -0.42218201723539067
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_power_301_MW.PV",
+      "lag": 1,
+      "weight": -0.04907997524156045
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": -0.11325483302754961
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 2,
+      "weight": 0.05959369813211668
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.10590753063301456
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 2,
+      "weight": 0.31770350891472576
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 2,
+      "weight": -0.22331247750384411
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 2,
+      "weight": 0.11577327884510338
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_power_201_MW.PV",
+      "lag": 2,
+      "weight": -0.06572822492165287
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 3,
+      "weight": 0.06332409715537793
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": -0.13639666324002345
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 3,
+      "weight": 0.1280568640291961
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 3,
+      "weight": -0.10922801786825122
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_feeder_power_201_MW.PV",
+      "lag": 3,
+      "weight": -0.06397704119929305
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.08816917938999053
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 6,
+      "weight": 0.07691908373856234
+    },
+    {
+      "target": "GEN_power_factor_201.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 6,
+      "weight": 0.04930662120043597
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.44502498583534933
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.14886675201124813
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.10694548213992784
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.31502199840926925
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 1,
+      "weight": 0.07373388775741253
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": 0.06956333100695844
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": -0.07164062057645901
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.08825411434488062
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 2,
+      "weight": -0.05927057876829049
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 2,
+      "weight": -0.05731187865508058
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": -0.07103194795029948
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 3,
+      "weight": 0.04681967388359105
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 3,
+      "weight": -0.06009549532573193
+    },
+    {
+      "target": "GEN_feeder_power_301_MW.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.19035367059722796
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.29096615416571653
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 0,
+      "weight": -0.09656552167691375
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.18557392340752912
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.029627280308953886
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 0,
+      "weight": -0.046943294841182044
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 0,
+      "weight": 0.09879972903237151
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": 0.1629982147040822
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 1,
+      "weight": 0.0551868257927267
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 1,
+      "weight": 0.0786363330769931
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": 0.03940044213523078
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_feeder_power_201_MW.PV",
+      "lag": 1,
+      "weight": -0.03448250174475721
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_feeder_current_201_A.PV",
+      "lag": 1,
+      "weight": -0.03217977264790757
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": 0.2475698140633358
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_output_101_MW.PV",
+      "lag": 2,
+      "weight": -0.03796965445003048
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 2,
+      "weight": 0.05453692073168123
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 2,
+      "weight": -0.15048452062200862
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 2,
+      "weight": 0.06034501241100973
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": 0.09438755127392723
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 3,
+      "weight": 0.06633327865141142
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 3,
+      "weight": -0.06976210307153365
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_feeder_power_101_MW.PV",
+      "lag": 3,
+      "weight": -0.04060845874690446
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.17247391976949908
+    },
+    {
+      "target": "GEN_feeder_current_301_A.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 6,
+      "weight": 0.051905749012906004
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 0,
+      "weight": 0.8368164970848913
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 0,
+      "weight": -0.09505520937910021
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 0,
+      "weight": 0.3213451292600324
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 0,
+      "weight": -0.1009427422385639
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 1,
+      "weight": -0.3340704511954879
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_frequency_101_Hz.PV",
+      "lag": 1,
+      "weight": 0.1929371154197862
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 1,
+      "weight": 0.3845123990960738
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 1,
+      "weight": 0.19240100722992987
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 2,
+      "weight": -0.35898979969930117
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_excitation_101_pct.PV",
+      "lag": 2,
+      "weight": -0.6284616477106284
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 2,
+      "weight": 0.2276840471112583
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 3,
+      "weight": -0.5966219145173103
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_bus_voltage_101_kV.PV",
+      "lag": 3,
+      "weight": -0.2551883676762627
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_feeder_current_101_A.PV",
+      "lag": 3,
+      "weight": 0.131500281257702
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_feeder_current_301_A.PV",
+      "lag": 3,
+      "weight": 0.09019980989049699
+    },
+    {
+      "target": "GEN_power_factor_301.PV",
+      "source": "GEN_fuel_101_pct.PV",
+      "lag": 6,
+      "weight": 0.39103303387715427
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "GEN_bus_voltage_101_kV.PV",
+      "drivers": [
+        "GEN_excitation_101_pct.PV",
+        "GEN_feeder_current_101_A.PV",
+        "GEN_feeder_current_201_A.PV",
+        "GEN_feeder_current_301_A.PV"
+      ]
+    },
+    {
+      "driven": "GEN_excitation_101_pct.PV",
+      "drivers": [
+        "GEN_bus_voltage_101_kV.PV",
+        "GEN_voltage_setpoint_101_kV.PV"
+      ]
+    },
+    {
+      "driven": "GEN_feeder_current_101_A.PV",
+      "drivers": [
+        "GEN_bus_voltage_101_kV.PV",
+        "GEN_feeder_power_101_MW.PV",
+        "GEN_power_factor_101.PV"
+      ]
+    },
+    {
+      "driven": "GEN_feeder_current_201_A.PV",
+      "drivers": [
+        "GEN_bus_voltage_101_kV.PV",
+        "GEN_feeder_power_201_MW.PV",
+        "GEN_power_factor_201.PV"
+      ]
+    },
+    {
+      "driven": "GEN_feeder_current_301_A.PV",
+      "drivers": [
+        "GEN_bus_voltage_101_kV.PV",
+        "GEN_feeder_power_301_MW.PV",
+        "GEN_power_factor_301.PV"
+      ]
+    },
+    {
+      "driven": "GEN_frequency_101_Hz.PV",
+      "drivers": [
+        "GEN_feeder_power_101_MW.PV",
+        "GEN_feeder_power_201_MW.PV",
+        "GEN_feeder_power_301_MW.PV",
+        "GEN_output_101_MW.PV"
+      ]
+    },
+    {
+      "driven": "GEN_fuel_101_pct.PV",
+      "drivers": [
+        "GEN_dispatch_setpoint_101_MW.PV",
+        "GEN_frequency_101_Hz.PV"
+      ]
+    },
+    {
+      "driven": "GEN_output_101_MW.PV",
+      "drivers": [
+        "GEN_fuel_101_pct.PV"
+      ]
+    }
+  ],
+  "declared": 22,
+  "found": 8,
+  "invented": 72,
+  "no_ground_truth": false
+}

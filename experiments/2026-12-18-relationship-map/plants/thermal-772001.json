@@ -1,0 +1,421 @@
+{
+  "family": "thermal",
+  "seed": 772001,
+  "plant_id": "thermal-772001",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 0,
+      "weight": -0.16803439714602542
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 0,
+      "weight": -0.43657266363581676
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 0,
+      "weight": 0.1830298081050228
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 0,
+      "weight": 0.3473468109105474
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 0,
+      "weight": -0.5602854613679586
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 1,
+      "weight": -0.3324889590676854
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 1,
+      "weight": -0.23424253940362577
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 1,
+      "weight": 0.30722842455977345
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 1,
+      "weight": 0.1573909805655884
+    },
+    {
+      "target": "UNIT.FT.101.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 1,
+      "weight": -0.5654562453920187
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 0,
+      "weight": -0.13161174995210162
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 0,
+      "weight": 0.10108913586350106
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 0,
+      "weight": 0.4031134929929915
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 0,
+      "weight": -0.06666921958193016
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 0,
+      "weight": -0.16960568794093733
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 1,
+      "weight": -0.0725771555255463
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 1,
+      "weight": 0.21989824448420847
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 1,
+      "weight": 0.36000455139499415
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 1,
+      "weight": -0.22793473712137374
+    },
+    {
+      "target": "UNIT.TT.101.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 1,
+      "weight": -0.22913124720453035
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 0,
+      "weight": -0.18841276895244446
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 0,
+      "weight": 0.42382720771072946
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 0,
+      "weight": -0.09044236768631157
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 0,
+      "weight": 0.417536673115667
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 0,
+      "weight": -0.17018450751551853
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 1,
+      "weight": -0.17595220468755662
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 1,
+      "weight": -0.09198501187216834
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 1,
+      "weight": 0.40105647628675234
+    },
+    {
+      "target": "UNIT.YC.101.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 1,
+      "weight": -0.13963245421956352
+    },
+    {
+      "target": "UNIT.TC.101.PV",
+      "source": "UNIT.TC.201.PV",
+      "lag": 0,
+      "weight": 0.3330705624611293
+    },
+    {
+      "target": "UNIT.TC.101.PV",
+      "source": "UNIT.TC.201.PV",
+      "lag": 1,
+      "weight": 0.33307056246115374
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 0,
+      "weight": 0.1508068872304658
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 0,
+      "weight": 0.5552493529007937
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 0,
+      "weight": 0.07915754267208899
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 0,
+      "weight": 0.2511965756108243
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 1,
+      "weight": 0.1534239934018346
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 1,
+      "weight": 0.6108469685697627
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 1,
+      "weight": -0.1895867562708674
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 1,
+      "weight": 0.16798101659171796
+    },
+    {
+      "target": "UNIT.TT.201.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 1,
+      "weight": 0.2915957454281154
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 0,
+      "weight": 0.19605448943691345
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 0,
+      "weight": -0.286644149668812
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 0,
+      "weight": 0.5086046521478917
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 0,
+      "weight": 0.3215418937399406
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 0,
+      "weight": 0.14965174572807138
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 1,
+      "weight": 0.17496137244820278
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 1,
+      "weight": -0.17874030224955148
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 1,
+      "weight": 0.5972213259678653
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 1,
+      "weight": -0.2003268799810575
+    },
+    {
+      "target": "UNIT.YC.201.PV",
+      "source": "UNIT.TA.301.PV",
+      "lag": 1,
+      "weight": 0.10826260335395199
+    },
+    {
+      "target": "UNIT.TC.201.PV",
+      "source": "UNIT.TC.101.PV",
+      "lag": 0,
+      "weight": 0.3330705624611062
+    },
+    {
+      "target": "UNIT.TC.201.PV",
+      "source": "UNIT.TC.101.PV",
+      "lag": 1,
+      "weight": 0.3330705624611572
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 0,
+      "weight": -0.44644318692108326
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 0,
+      "weight": -0.1989763396750796
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 0,
+      "weight": -0.33487281539043523
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 0,
+      "weight": 0.29966414898665666
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 0,
+      "weight": 0.18224978840075584
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.FT.101.PV",
+      "lag": 1,
+      "weight": -0.34759701000265597
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.TT.101.PV",
+      "lag": 1,
+      "weight": -0.48797763902224434
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.YC.101.PV",
+      "lag": 1,
+      "weight": -0.06422004350231833
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.TT.201.PV",
+      "lag": 1,
+      "weight": 0.291527023886324
+    },
+    {
+      "target": "UNIT.TA.301.PV",
+      "source": "UNIT.YC.201.PV",
+      "lag": 1,
+      "weight": 0.0671837170121807
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "UNIT.TT.101.PV",
+      "drivers": [
+        "UNIT.FT.101.PV",
+        "UNIT.TA.301.PV",
+        "UNIT.YC.101.PV"
+      ]
+    },
+    {
+      "driven": "UNIT.TT.201.PV",
+      "drivers": [
+        "UNIT.FT.101.PV",
+        "UNIT.TA.301.PV",
+        "UNIT.TT.101.PV",
+        "UNIT.YC.201.PV"
+      ]
+    },
+    {
+      "driven": "UNIT.YC.101.PV",
+      "drivers": [
+        "UNIT.TC.101.PV",
+        "UNIT.TT.101.PV"
+      ]
+    },
+    {
+      "driven": "UNIT.YC.201.PV",
+      "drivers": [
+        "UNIT.TC.201.PV",
+        "UNIT.TT.201.PV"
+      ]
+    }
+  ],
+  "declared": 11,
+  "found": 9,
+  "invented": 23,
+  "no_ground_truth": false
+}

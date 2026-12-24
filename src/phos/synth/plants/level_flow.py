@@ -45,6 +45,7 @@ from phos.synth.plant import (
 )
 from phos.synth.plant_spec import PlantSpec, pi_controller
 from phos.synth.process import PiController, accumulate, clamp, cycle_factor, square_law_flow
+from phos.synth.process_fault import ProcessFault
 from phos.synth.realism import RealismProfile
 from phos.synth.templates import register_template
 
@@ -88,6 +89,7 @@ class LevelFlowPlant(Plant):
         commands: CommandSource | None = None,
         realism: RealismProfile | None = None,
         plant_spec: PlantSpec | None = None,
+        process_faults: Sequence[ProcessFault] | None = None,
     ) -> None:
         """Build the chain and its loops for one run.
 
@@ -98,6 +100,7 @@ class LevelFlowPlant(Plant):
             realism: Ordinary trouble to apply, or ``None`` for a quiet profile.
             plant_spec: The plant to build. Required: unlike the three hand-written plants there
                 is no canonical instance of this process, because a process is not a plant.
+            process_faults: Process faults that change the physics, or ``None`` for none.
 
         Raises:
             ValueError: If no spec is given.
@@ -129,7 +132,7 @@ class LevelFlowPlant(Plant):
                 controller_id = loop_id(train, stage)
                 self._loops[(train, stage)] = pi_controller(plant_spec, controller_id)
                 self._biases[(train, stage)] = plant_spec.controller(controller_id).bias
-        super().__init__(spec, commands=commands, realism=realism)
+        super().__init__(spec, commands=commands, realism=realism, process_faults=process_faults)
 
     @property
     def description(self) -> PlantDescription:
@@ -222,9 +225,10 @@ class LevelFlowPlant(Plant):
             ]
             for stage in range(self._stages):
                 out = flows[stage + 1] if stage + 1 < self._stages else share
+                leak = self.leak_share(self._tag(LEVEL, train, stage)) * self._max_pump_flow_m3ph
                 level = accumulate(
                     state[self._tag(LEVEL, train, stage)],
-                    rate_per_second=(flows[stage] - out) / self._tank_area_m2 / 3600.0,
+                    rate_per_second=(flows[stage] - out - leak) / self._tank_area_m2 / 3600.0,
                     dt_seconds=dt_seconds,
                     low=0.0,
                     high=self._level_span_m,
@@ -315,7 +319,8 @@ class LevelFlowPlant(Plant):
         commanded = square_law_flow(
             clamp(actuators[self._tag(PUMP_SPEED, train, stage)], 0.0, 100.0),
             self._max_pump_flow_m3ph,
-        )
+        ) * self.wear_factor(self._tag(PUMP_SPEED, train, stage))
+        commanded = float(commanded)
         previous = state[flow_state_key(train, stage)]
         fraction = min(1.0, dt_seconds / self._flow_tau_s)
         return previous + (commanded - previous) * fraction

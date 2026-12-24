@@ -84,10 +84,19 @@ def test_the_copula_really_ramps(difficulty: Difficulty) -> None:
     instance = family.generate(4, difficulty)
     ramp = RAMP_BY_DIFFICULTY[difficulty]
     off = ~numpy.eye(instance.n_signals, dtype=bool)
-    before = numpy.corrcoef(instance.data[: family.onset], rowvar=False)[off].mean()
-    at_end = numpy.corrcoef(
-        instance.data[family.onset + ramp : family.onset + ramp + 150], rowvar=False
-    )[off].mean()
+    before_matrix = numpy.asarray(
+        numpy.corrcoef(instance.data[: family.onset], rowvar=False),
+        dtype=numpy.float64,
+    )
+    at_end_matrix = numpy.asarray(
+        numpy.corrcoef(
+            instance.data[family.onset + ramp : family.onset + ramp + 150],
+            rowvar=False,
+        ),
+        dtype=numpy.float64,
+    )
+    before = before_matrix[off].mean()
+    at_end = at_end_matrix[off].mean()
     assert at_end > before + 0.25, (
         f"the sample correlation went from {before:.3f} to {at_end:.3f}; the ramp did not move it"
     )

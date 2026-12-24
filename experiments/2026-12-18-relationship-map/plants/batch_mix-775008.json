@@ -1,0 +1,2817 @@
+{
+  "family": "batch_mix",
+  "seed": 775008,
+  "plant_id": "batch-mix-775008",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2
+  ],
+  "edges": [
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 0,
+      "weight": 1.0355298627124518
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.2760185175069026
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": 0.1787269504026582
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": -0.5119322098648778
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.11382859646629834
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.11316379532114451
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": 0.17384827419441093
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 1,
+      "weight": -0.13975085884333835
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.18803409059144455
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.13824876621260784
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.12837978164060004
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.1588428508469284
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.12747239760653106
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 2,
+      "weight": 0.22602510573479598
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.32871189179395266
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.1351579869383609
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.17202251035080615
+    },
+    {
+      "target": "RX_phase_101_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": -0.10477820471082666
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": 0.1314660954102086
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.16920292312944613
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": -0.06775632284892918
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.23742380301740637
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.06702638308758731
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": -0.15126656031450414
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": -0.27748292368804983
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.10533741019478056
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.28985744190718127
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.185466572939955
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.38051301729074855
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.17181354171827334
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": -0.12194450409463481
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": -0.20503705371576178
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": -0.0831710522742286
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": 0.31676154808054274
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.08225727448100562
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.11276178293166106
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.15580306213192763
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.12071224222553995
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": -0.06822917485176776
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": -0.41231653784353844
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.07226559345582545
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.4451104280922195
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.17207253257380617
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.12982658558905474
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.06428184961937684
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": -0.08950593239498518
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 1,
+      "weight": -0.0785186803099946
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": -0.05760052040195283
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.5601769711364593
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.06420408447081612
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.15333708015303318
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.19724052004837914
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": -0.21139080539680205
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.24895850321951868
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.1772861189885912
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.1699733062183045
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 2,
+      "weight": -0.10242095560985226
+    },
+    {
+      "target": "RX_charge_101_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": 0.2410439544672682
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": -0.05000315629073126
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.16196347753623766
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.0308886915609375
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.18407152081277084
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.06231185614479603
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": -0.03615123283811727
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": 0.08727207177555436
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": 0.09979845349570213
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.07111769060601739
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.08728122538505328
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.206404230010196
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.08765884767106237
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": 0.09128715408816257
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 0.09322329398346925
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": 0.05571265962694679
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.13559979127445396
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.06572549060858107
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": 0.22283221710263007
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.10975339589230508
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.06554310455575928
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": -0.04050455203040267
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 1,
+      "weight": 0.1156731896416489
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 0.20552349599594005
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.21462082090932932
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.07376505836327543
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.0637393048207798
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.03496825831773133
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": 0.05735200159866964
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": 0.11636223111291642
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.12551908157184452
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.1442462813520349
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.27024175340472933
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.14892766801774987
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.09123798753168964
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 2,
+      "weight": -0.03789897170846852
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": 0.08691632509197988
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": 0.11886301207093092
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.10764258341928448
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.0746567320504298
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.13379919279647504
+    },
+    {
+      "target": "RX_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": -0.17806431874266923
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": 0.7310934377086835
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": -0.17732223745458922
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.27026065842740765
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": -0.13898118051386088
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": 0.4513444359119432
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": 0.09307419275387466
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": -0.1761124004442528
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 1,
+      "weight": 0.16081382568422836
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.14964311615258596
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.099739188433399
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.08516254048759553
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.1314643721479986
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.14938016986647246
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.07605332131849077
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 2,
+      "weight": -0.2380043583333416
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": 0.08433957891106501
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": 0.11341522606765864
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.3025419013407677
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.17027310950499497
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.12042919887638397
+    },
+    {
+      "target": "RX_conversion_101_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.0790241778375383
+    },
+    {
+      "target": "RX_temperature_setpoint_101_degC_VAL",
+      "source": "RX_temperature_setpoint_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.24991365184882114
+    },
+    {
+      "target": "RX_temperature_setpoint_101_degC_VAL",
+      "source": "RX_temperature_setpoint_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.2499136518488325
+    },
+    {
+      "target": "RX_temperature_setpoint_101_degC_VAL",
+      "source": "RX_temperature_setpoint_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.24991365184879988
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.09686135450922444
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.6334939994214699
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": 0.17213167443568475
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": -0.07149072297760348
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.09182093322791657
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.15269036273595027
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": -0.10248104074444918
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": 0.2990101379444982
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.1274927847135274
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": 0.12102330402374785
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 1,
+      "weight": -0.13708319455314105
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": -0.1375357985011126
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.13463179401705946
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": -0.12731193123348553
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.08171222032180996
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.15721534149865526
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.23406417452210573
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": -0.09113018269120526
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": -0.0971365895807768
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.06384549989977274
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.1130199283664782
+    },
+    {
+      "target": "RX_jacket_temperature_101_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": 0.1648597990830997
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": -0.12612198885028642
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 1.2434875287258291
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.22329159191430864
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": 0.5116814241450875
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": 0.3239961294686535
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.14250607772608506
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.21711527955823537
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 0.232524791416212
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": 0.3401313965558492
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.13072313681758016
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.21129475420180793
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.36598411434536415
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 1,
+      "weight": -0.14714670012566863
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 0.16773052714090048
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.19309716690069817
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": -0.14133662113921094
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.16957383847191432
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.19425990920688826
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.12929516858170995
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.8317424643210138
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.24335510900622664
+    },
+    {
+      "target": "RX_duty_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.1441278998118902
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": -0.1440607131548586
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 1.1194138354879404
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": -0.4176509712970734
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.9445554173902633
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": -0.31245118856539955
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": 1.0197607684277465
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": 0.36475387418952576
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.6037873120083178
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.41362102551526825
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.33319513254465555
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.3405963246128129
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.13524003918566965
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 0.4134391738841692
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": 0.6340992321590692
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.18791161723374333
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.6138351209838775
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.1504842528363251
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": -0.3748366635167416
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 1,
+      "weight": 0.22819647776142873
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 0.276461028346975
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.3695769729172079
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.2895726615946329
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.3423041998291247
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": 0.11821586415602336
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": -0.12253095379270951
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.5335076261251254
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.13934299646670614
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.20837197792951428
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 2,
+      "weight": -0.4162483000294263
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": 0.21187301352149082
+    },
+    {
+      "target": "RX_feed_valve_101_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.33052770909808493
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.0864136846218592
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.3441233527108602
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": 0.5569146610479118
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": 0.1145889918210023
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.10350790038679111
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.13705373124294162
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 1,
+      "weight": 0.14363376355180338
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": 0.16494106745811193
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.18152685861972226
+    },
+    {
+      "target": "RX_agitator_speed_101_rpm_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.07479337616897765
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": -0.10911897062105769
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.11373283511222847
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.1194213210857697
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.13816013579942124
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.30280764783029407
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.18237736910500668
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": 0.6153175281743135
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": -0.4261282692432792
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": 0.06930803033084866
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.43493286439636825
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.1701783302225156
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": 0.25432268161649135
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.0979192202911302
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.06578618563685958
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.10647763082466086
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 2,
+      "weight": 0.16506059779083884
+    },
+    {
+      "target": "RX_agitator_power_101_kW_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.08287403915664257
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.21076510899725043
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.10668596323066298
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": 1.0304174687198369
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.14248768851961627
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.3870002893418364
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.1970428232807525
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": 0.15933352194370654
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": -0.5246491806574811
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.1790049555691685
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": 0.1565231072940016
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.16009536147880588
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.23335885592146874
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.11373193457091897
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": 0.18610054449864058
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 1,
+      "weight": -0.15474025474444342
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.17490659043041823
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.3489155320920179
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.12134647125464121
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.1801216136331676
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.1210897206347277
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.20766807127743417
+    },
+    {
+      "target": "RX_phase_102_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 2,
+      "weight": 0.16367773906648447
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": 0.04322168543633265
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.12381415145593326
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.08067026572902151
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.07110771707955146
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": -0.09506369670356041
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.15232378496510987
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 0,
+      "weight": 0.1956887238583383
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": 0.42866467505037564
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.4130097947138346
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.36259797528600196
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.08152174665332017
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.16290548386913015
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.06926512079136575
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": 0.053623225190915995
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": 0.05370827669447033
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.11568014260915024
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.0707791797243984
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.07325479228148375
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.1833940989470286
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.11970547520285887
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": 0.20178226501507643
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.3040975859608905
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.09819440570865798
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.07753845616455773
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.06869296602234917
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 1,
+      "weight": -0.04311357290113895
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.14322256139153924
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.2940200927775703
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.0831993186677705
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 2,
+      "weight": 0.19355640660724252
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": -0.05290407606092352
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.1366582332127896
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.11518480551970015
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.3098179951948546
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.4300427392295481
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 2,
+      "weight": 0.07822401611832182
+    },
+    {
+      "target": "RX_charge_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": -0.1782361246753894
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": 0.15997158568308434
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.07948619123206552
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.15972165705642197
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.058044941229296154
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.05624648577978466
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 0,
+      "weight": 0.05790728850465916
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": -0.08089336775675932
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.10204463487025611
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.21960270905159696
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": -0.04154254304141769
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": 0.09775851170842359
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.03074480104177606
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.10479075404205258
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.041010560531909386
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": -0.06860082051732701
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.0656265433398982
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.24312583072916283
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.15303501514798593
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.044782977617474
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": 0.045546108413616705
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 1,
+      "weight": 0.07976564434933651
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": 0.06409854372717218
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.07625482663503215
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.10354231673658998
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.030536411279087548
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.0725457970555017
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.11619986142997447
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": -0.08819576835263095
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": 0.1709211997953231
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.21849612865335016
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.2935447854436989
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.21089611332574756
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.038373958498464415
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 2,
+      "weight": 0.05716612161253974
+    },
+    {
+      "target": "RX_temperature_102_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": 0.08142523617797953
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.18189123395069565
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.11185100714884302
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": 0.7328627657636466
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.10562487545948346
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.11716510033300288
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.33135520542501345
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.17200904559894523
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": -0.1821618224785232
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 0.5040940762931336
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.15725732460363762
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.10626633964864467
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.1403720521091882
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.17983502091078926
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 0.10934254743199433
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.09678955240423244
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": -0.23271507850610815
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 1,
+      "weight": 0.20494289208272257
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.15804542164526778
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.29446667721638925
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.20298583495053346
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.0983003850124493
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.16760266918179192
+    },
+    {
+      "target": "RX_conversion_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 2,
+      "weight": -0.15631907311583573
+    },
+    {
+      "target": "RX_temperature_setpoint_102_degC_VAL",
+      "source": "RX_temperature_setpoint_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.249913651848917
+    },
+    {
+      "target": "RX_temperature_setpoint_102_degC_VAL",
+      "source": "RX_temperature_setpoint_101_degC_VAL",
+      "lag": 1,
+      "weight": 0.24991365184889597
+    },
+    {
+      "target": "RX_temperature_setpoint_102_degC_VAL",
+      "source": "RX_temperature_setpoint_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.24991365184880968
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 0,
+      "weight": -0.10670964856021778
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.08665103715593164
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": -0.09904987107706154
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.08422437853925863
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": 0.09885157580624429
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.5692531358726086
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.11010640173116262
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.11176414807779186
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.07898825492794936
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": 0.10814636157603785
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 0.15654380375806567
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 1,
+      "weight": -0.0682394536245965
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.08753072051786925
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.0916602819237926
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.0651249430605153
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 0.2148265656578572
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": 0.2705220102957821
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.22401896495812595
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.13755262758995557
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_phase_101_VAL",
+      "lag": 2,
+      "weight": -0.07340216303410181
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.08872956346815296
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.08605016796807084
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.08271620780950159
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.11870185127574184
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.15505995049549265
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": -0.09255109289743894
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.07532393832919192
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.12310386276895291
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.27347924113221395
+    },
+    {
+      "target": "RX_jacket_temperature_102_degC_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": -0.1038790592296977
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.1370630698325233
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.19825635087762913
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.19829083912217263
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 1.2114175021089257
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.2541788659156296
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": 0.44245865163407144
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 0.41376985182196097
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.13313957245291194
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.1434614887002397
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_conversion_101_pct_VAL",
+      "lag": 1,
+      "weight": -0.12438874905895035
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 0.4399106653937626
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.16283828073707027
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.4661126775365091
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.15393581522006689
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.35239120995306805
+    },
+    {
+      "target": "RX_duty_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": -0.9185346680188669
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 0,
+      "weight": 0.37627602064106774
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": -0.2828687793791591
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 0,
+      "weight": 0.16828770661739365
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 0,
+      "weight": -0.2097156155187955
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": 0.2925662819860022
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_charge_102_pct_VAL",
+      "lag": 0,
+      "weight": 1.1703300821875917
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.6555547030810264
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": -0.3012386746033405
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": -0.2615407959676026
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": -1.2376415829084404
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": -0.46710542024824014
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 1.4721817918009488
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 1,
+      "weight": 0.3340364130574834
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": -0.4194321824637001
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 1,
+      "weight": 0.227766637677843
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 1.3142560363093911
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": -1.3566986218365684
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 1,
+      "weight": -0.1554362382495481
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": -0.5447049495029478
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 1,
+      "weight": 0.6084438101607689
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_charge_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.3457975355938853
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": -0.6495367640872479
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_jacket_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.24560611401270913
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.27837387849424483
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": -0.4096982512537511
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": 0.5431627693180218
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_charge_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.9537929385145524
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_temperature_102_degC_VAL",
+      "lag": 2,
+      "weight": 0.33083458027312285
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.5888060504087476
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": 0.42131810554540106
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 2,
+      "weight": -0.5221129332895219
+    },
+    {
+      "target": "RX_feed_valve_102_pct_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 2,
+      "weight": 0.16261553759623218
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.3081634412344989
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 0,
+      "weight": 0.5994448993656958
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": 0.12293628138770908
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.11330849257572811
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.10218872585513897
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_agitator_power_102_kW_VAL",
+      "lag": 1,
+      "weight": 0.12268284749063225
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.06549613945247976
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": 0.08457544274623019
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 2,
+      "weight": 0.15773623746355617
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.19104728708776175
+    },
+    {
+      "target": "RX_agitator_speed_102_rpm_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.06943490002051493
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 0,
+      "weight": -0.08744127555995185
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_charge_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.06049499862617878
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.11507167428075099
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_jacket_temperature_102_degC_VAL",
+      "lag": 0,
+      "weight": 0.08030374286391018
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.34210792813798196
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_feed_valve_102_pct_VAL",
+      "lag": 0,
+      "weight": 0.1866273180690047
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 0,
+      "weight": 0.5346705040621808
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_agitator_speed_101_rpm_VAL",
+      "lag": 1,
+      "weight": -0.057573310483218766
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_phase_102_VAL",
+      "lag": 1,
+      "weight": -0.4628021758262985
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_conversion_102_pct_VAL",
+      "lag": 1,
+      "weight": 0.4743028488029752
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 1,
+      "weight": -0.16214876436243605
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 1,
+      "weight": 0.20003649840626186
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_temperature_101_degC_VAL",
+      "lag": 2,
+      "weight": 0.0858736134333783
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_duty_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.11664128193442475
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_feed_valve_101_pct_VAL",
+      "lag": 2,
+      "weight": 0.11759514061808854
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_agitator_power_101_kW_VAL",
+      "lag": 2,
+      "weight": -0.056703534306340765
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_duty_102_pct_VAL",
+      "lag": 2,
+      "weight": -0.1387776050384381
+    },
+    {
+      "target": "RX_agitator_power_102_kW_VAL",
+      "source": "RX_agitator_speed_102_rpm_VAL",
+      "lag": 2,
+      "weight": 0.13321041525706406
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "RX_agitator_power_101_kW_VAL",
+      "drivers": [
+        "RX_agitator_speed_101_rpm_VAL",
+        "RX_charge_101_pct_VAL",
+        "RX_conversion_101_pct_VAL"
+      ]
+    },
+    {
+      "driven": "RX_agitator_power_102_kW_VAL",
+      "drivers": [
+        "RX_agitator_speed_102_rpm_VAL",
+        "RX_charge_102_pct_VAL",
+        "RX_conversion_102_pct_VAL"
+      ]
+    },
+    {
+      "driven": "RX_charge_101_pct_VAL",
+      "drivers": [
+        "RX_feed_valve_101_pct_VAL",
+        "RX_phase_101_VAL"
+      ]
+    },
+    {
+      "driven": "RX_charge_102_pct_VAL",
+      "drivers": [
+        "RX_feed_valve_102_pct_VAL",
+        "RX_phase_102_VAL"
+      ]
+    },
+    {
+      "driven": "RX_conversion_101_pct_VAL",
+      "drivers": [
+        "RX_temperature_101_degC_VAL"
+      ]
+    },
+    {
+      "driven": "RX_conversion_102_pct_VAL",
+      "drivers": [
+        "RX_temperature_102_degC_VAL"
+      ]
+    },
+    {
+      "driven": "RX_duty_101_pct_VAL",
+      "drivers": [
+        "RX_jacket_temperature_101_degC_VAL",
+        "RX_temperature_101_degC_VAL",
+        "RX_temperature_setpoint_101_degC_VAL"
+      ]
+    },
+    {
+      "driven": "RX_duty_102_pct_VAL",
+      "drivers": [
+        "RX_jacket_temperature_102_degC_VAL",
+        "RX_temperature_102_degC_VAL",
+        "RX_temperature_setpoint_102_degC_VAL"
+      ]
+    },
+    {
+      "driven": "RX_jacket_temperature_101_degC_VAL",
+      "drivers": [
+        "RX_duty_101_pct_VAL"
+      ]
+    },
+    {
+      "driven": "RX_jacket_temperature_102_degC_VAL",
+      "drivers": [
+        "RX_duty_102_pct_VAL"
+      ]
+    },
+    {
+      "driven": "RX_temperature_101_degC_VAL",
+      "drivers": [
+        "RX_charge_101_pct_VAL",
+        "RX_conversion_101_pct_VAL",
+        "RX_jacket_temperature_101_degC_VAL"
+      ]
+    },
+    {
+      "driven": "RX_temperature_102_degC_VAL",
+      "drivers": [
+        "RX_charge_102_pct_VAL",
+        "RX_conversion_102_pct_VAL",
+        "RX_jacket_temperature_102_degC_VAL"
+      ]
+    }
+  ],
+  "declared": 26,
+  "found": 23,
+  "invented": 195,
+  "no_ground_truth": false
+}

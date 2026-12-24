@@ -1,6 +1,6 @@
 # PHOS Benchmark v1
 
-Frozen **before** Clock B model work ([ADR 0062](../adr/0062-clock-b-freeze-before-optimise.md)).
+Frozen **before** Clock B model work (ADR 0062).
 Cited cells copy already-published public rows. REFUSED cells are measurements: the files cannot
 support the claim.
 

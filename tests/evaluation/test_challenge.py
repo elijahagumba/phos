@@ -215,7 +215,7 @@ def test_assert_reproducible_names_the_difference() -> None:
     family = _LinearFamily()
     first = family.generate(1, Difficulty.EASY)
     other = _LinearFamily()
-    other.CHANGE_AT = 60  # type: ignore[misc]
+    other.CHANGE_AT = 60
     second = other.generate(1, Difficulty.EASY)
     with pytest.raises(ValueError, match="different data"):
         first.assert_reproducible(second)

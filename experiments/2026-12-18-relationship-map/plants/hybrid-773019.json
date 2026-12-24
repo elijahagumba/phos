@@ -1,0 +1,4267 @@
+{
+  "family": "hybrid",
+  "seed": 773019,
+  "plant_id": "heated-chain-773019",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2
+  ],
+  "edges": [
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.03574639295710858
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.13876101790678486
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": -0.10201595424994687
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 0,
+      "weight": 0.04183116327745509
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.07038881403584692
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": 0.08732098092404908
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": 0.1519131884427387
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.07197645435153531
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": 0.11854448183471113
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": -0.06420784590313514
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": 0.03930051603862497
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": -0.12234372846022869
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 0,
+      "weight": 0.09213009993990989
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.09767993946384226
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": 0.11885358771063759
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.17434653034298925
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.09541938610903039
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.06567506193351967
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_TT_2_VAL",
+      "lag": 1,
+      "weight": 0.028563079764323367
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.08700455434312275
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": 0.07729228965992996
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 1,
+      "weight": 0.1431430838983018
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": -0.09574363371824818
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": -0.04881562096510577
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_TT_12_VAL",
+      "lag": 1,
+      "weight": 0.02596820997701135
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": -0.055475922677195706
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": -0.21333820444154958
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 1,
+      "weight": 0.10092839894072039
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.09545889414024436
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": -0.02395144928188891
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.10035999975246701
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": -0.2235529988947247
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": 0.05043114788437813
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_TT_2_VAL",
+      "lag": 2,
+      "weight": 0.023913799858526413
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": 0.024241315895430042
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": 0.1269240504772048
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": -0.08553587713938357
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 2,
+      "weight": -0.05465740003393103
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_TT_12_VAL",
+      "lag": 2,
+      "weight": 0.0282280970428759
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": -0.062344865018271745
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": -0.08571367668540181
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 2,
+      "weight": 0.033539322818218247
+    },
+    {
+      "target": "TRANSFER_LT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.06339625096848155
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.23577097216363868
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": 0.0730129853942668
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": -0.26632454705462166
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 0,
+      "weight": -0.16707171706137908
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.10279735548767686
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": -0.12247365371477516
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.08737924900206417
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": 0.17957829493980443
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": 0.18151732278552923
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": 0.4330658346307467
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": -0.15425471388929332
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": 0.33673065965735877
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": -0.17764678140465334
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": -0.187747897884367
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": 0.19236714978737993
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": -0.4444653780719725
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": -0.09030384113876302
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.22703090250345276
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": -0.1971588745601157
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": -0.12037070890749414
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": -0.10984440321128054
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": -0.3098435414288026
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": -0.2563162531227969
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": -0.2246742915242926
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": 0.16037903312555712
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": -0.7144814363243701
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": 0.31009353041001025
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 2,
+      "weight": -0.07459199454935674
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.42890942341131205
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": -0.1390151688828964
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.48193535180836167
+    },
+    {
+      "target": "TRANSFER_TT_1_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 2,
+      "weight": -0.15877910705672907
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": 0.06324558525507502
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.16765477419247743
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": 0.11857815700978402
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": -0.0552001971774463
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.457957524163349
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.3663781993433798
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": 0.08450903281856352
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": 0.04824483502991973
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.05490209080336505
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": 0.10991468570047269
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.46680029667558665
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": 0.05509525777033788
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": -0.0910488623048035
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": 0.05205659226719216
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": -0.06447134330348055
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": 0.05201228577360841
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.4541458697192378
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.2809589803160774
+    },
+    {
+      "target": "TRANSFER_FT_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": 0.05254991428645123
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": -0.061990440357451757
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.09773638594521734
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": -0.03896553952533837
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.3765014516286783
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": 0.04182420773118293
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.05346021424011965
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 0,
+      "weight": 0.04650741980235014
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": -0.0876515992350539
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": -0.05575678224023217
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.0455825589941008
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": 0.03920469783925125
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.2789367086659344
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 1,
+      "weight": 0.05435930165187616
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": -0.044785510240811816
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": -0.0643440162846556
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": -0.04209791735589288
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.2585532229560693
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.04754120948061192
+    },
+    {
+      "target": "TRANSFER_SC_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.037921038083929104
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": -0.06515717170213066
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.11094356229474654
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 0,
+      "weight": 0.052286326855033934
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.09945788770558472
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": 0.4412334638996303
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": 0.10707609770006817
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_TT_1_VAL",
+      "lag": 1,
+      "weight": -0.15240306963119737
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.09201040341179374
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": 0.05485624255320132
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": 0.04855998589811517
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.11647891060117307
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": 0.17740688119950887
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": 0.10769612181146189
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.057739680698412905
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": -0.07923271148878572
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": 0.06324053674908939
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.0859896157226974
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": 0.21228869424643357
+    },
+    {
+      "target": "TRANSFER_YC_1_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": 0.07065037222346185
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 0,
+      "weight": -0.0454526835378052
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 0,
+      "weight": 0.045452683538058467
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 0,
+      "weight": -0.04545268353805834
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 0,
+      "weight": 0.04545268353786528
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 0,
+      "weight": -0.04545268353786527
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 0,
+      "weight": 0.045452683537934704
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 0,
+      "weight": -0.04545268353802882
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 1,
+      "weight": -0.04545268353778958
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 1,
+      "weight": 0.04545268353778959
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 1,
+      "weight": -0.045452683537789584
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 1,
+      "weight": 0.04545268353778958
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 1,
+      "weight": -0.0454526835377896
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 1,
+      "weight": 0.0454526835377896
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 1,
+      "weight": -0.045452683537789605
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 2,
+      "weight": -0.0454526835377896
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 2,
+      "weight": 0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 2,
+      "weight": -0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 2,
+      "weight": 0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 2,
+      "weight": -0.0454526835379736
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 2,
+      "weight": 0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_LC_1_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 2,
+      "weight": -0.045452683537973576
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 0,
+      "weight": -0.0454526835378052
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 0,
+      "weight": -0.045452683538058467
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 0,
+      "weight": 0.04545268353805834
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 0,
+      "weight": -0.04545268353786528
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 0,
+      "weight": 0.04545268353786527
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 0,
+      "weight": -0.045452683537934704
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 0,
+      "weight": 0.04545268353802882
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 1,
+      "weight": -0.04545268353778958
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 1,
+      "weight": -0.04545268353778959
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 1,
+      "weight": 0.045452683537789584
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 1,
+      "weight": -0.04545268353778958
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 1,
+      "weight": 0.0454526835377896
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 1,
+      "weight": -0.0454526835377896
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 1,
+      "weight": 0.045452683537789605
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 2,
+      "weight": -0.0454526835377896
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 2,
+      "weight": -0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 2,
+      "weight": 0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 2,
+      "weight": -0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 2,
+      "weight": 0.0454526835379736
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 2,
+      "weight": -0.04545268353797359
+    },
+    {
+      "target": "TRANSFER_TC_1_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 2,
+      "weight": 0.045452683537973576
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.04841210665306021
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": 0.03973981203279862
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.06496223532921182
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": -0.032840372369968146
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": 0.20536023209201218
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": 0.0752126517879981
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": 0.16724229391437553
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.20814268590321094
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": -0.04058784742065149
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.06932153095260725
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.09264792664991048
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.05028667708526374
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": -0.04674785228807075
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.043094817545135944
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": -0.10407926269040672
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": 0.26163019240907914
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.06525304642767005
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.1371046617515177
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": -0.06340038871466697
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": 0.028608851204570702
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": -0.07521498112116397
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": -0.02853807984580471
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.035811651367180036
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 2,
+      "weight": 0.22554483159006217
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.07889002746567175
+    },
+    {
+      "target": "TRANSFER_LT_2_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 2,
+      "weight": -0.06567427186768621
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": -0.27801495197510107
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.4364435804382776
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.3409266155978864
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.9508766648151019
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": 0.09785860951667073
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_TT_11_VAL",
+      "lag": 0,
+      "weight": -0.10322338731135988
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.3292203903037651
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": 0.1665095128447839
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": 0.1065137935865324
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.31747299808246504
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": -0.2770676631158293
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 0,
+      "weight": -0.13198954577158004
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.41861595247051053
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": -0.35712915574396836
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.09753905929115132
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.48345861592483147
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.17203884059758776
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": 0.4391023767448719
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": 0.12772588400285664
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 1,
+      "weight": 0.15577761039325483
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": -0.4777372975967475
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": -0.3029221621798836
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": -0.13903458017178902
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": 0.5598039337037819
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.42040956097050275
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": 0.2572564057388739
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": -0.2519230075898564
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.6989634140200146
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.21113796413770247
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": -0.35113129123851183
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": 0.4769246089748373
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": 0.14238405536156606
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": -0.5544650453999854
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 2,
+      "weight": -0.249290846242265
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": -0.19387830323002028
+    },
+    {
+      "target": "TRANSFER_TT_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": 0.28137566313276896
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.063473492644444
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": -0.03625354481515989
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": 0.3596591071645175
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.058565761762130894
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.10999022932945564
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.2921343476522917
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.047481458092089215
+    },
+    {
+      "target": "TRANSFER_SC_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": 0.29858501869291837
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": 0.14016184835221318
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": -0.2549441087600182
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": 0.2557645173543102
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": 0.10331310159697064
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 0,
+      "weight": -0.10139493200991156
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": 0.113332270575716
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": -0.11625516949642127
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.2851253861560898
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": 0.3287686320830957
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 0,
+      "weight": 0.1165713067157098
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.09172231771142608
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": 0.1238162651740375
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": -0.1220357215871038
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": 0.3202313628182004
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.05630344022673869
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.14575045789015736
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_TT_2_VAL",
+      "lag": 1,
+      "weight": -0.3022095007738071
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.0652660056224425
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 1,
+      "weight": 0.08837936698891967
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.10178760156234935
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": -0.13348055639051262
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.2829014120323467
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.12336247385959166
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": 0.13301582502035808
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.17023128876688057
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": -0.1715465357047004
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": 0.054832502978641985
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": 0.07380286844133196
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.048849408364541505
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": -0.04717134729510149
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.2286299544914121
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": 0.3486745150045267
+    },
+    {
+      "target": "TRANSFER_YC_2_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.06358313754698472
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 0,
+      "weight": 0.045452683537816126
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 0,
+      "weight": -0.045452683537822294
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 0,
+      "weight": -0.045452683537951524
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 0,
+      "weight": 0.04545268353771814
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 0,
+      "weight": -0.04545268353771813
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 0,
+      "weight": 0.045452683537828706
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 0,
+      "weight": -0.0454526835379314
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 1,
+      "weight": 0.045452683537924844
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 1,
+      "weight": -0.04545268353792483
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 1,
+      "weight": -0.045452683537924844
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 1,
+      "weight": 0.04545268353792485
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 1,
+      "weight": -0.045452683537924865
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 1,
+      "weight": 0.04545268353792486
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 1,
+      "weight": -0.04545268353792486
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 2,
+      "weight": 0.045452683537924865
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 2,
+      "weight": -0.045452683537924865
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 2,
+      "weight": -0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 2,
+      "weight": 0.04545268353799805
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 2,
+      "weight": -0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 2,
+      "weight": 0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_LC_2_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 2,
+      "weight": -0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 0,
+      "weight": -0.045452683537816126
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 0,
+      "weight": 0.045452683537822294
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 0,
+      "weight": -0.045452683537951524
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 0,
+      "weight": -0.04545268353771814
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 0,
+      "weight": 0.04545268353771813
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 0,
+      "weight": -0.045452683537828706
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 0,
+      "weight": 0.0454526835379314
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 1,
+      "weight": -0.045452683537924844
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 1,
+      "weight": 0.04545268353792483
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 1,
+      "weight": -0.045452683537924844
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 1,
+      "weight": -0.04545268353792485
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 1,
+      "weight": 0.045452683537924865
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 1,
+      "weight": -0.04545268353792486
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 1,
+      "weight": 0.04545268353792486
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 2,
+      "weight": -0.045452683537924865
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 2,
+      "weight": 0.045452683537924865
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 2,
+      "weight": -0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 2,
+      "weight": -0.04545268353799805
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 2,
+      "weight": 0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 2,
+      "weight": -0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_TC_2_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 2,
+      "weight": 0.04545268353799804
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": 0.13422222884447227
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": -0.08716124221418137
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.1626480456088482
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.05963416806713099
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": 0.03278055786263144
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": -0.07021865764477861
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": -0.1337503572065147
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": -0.039983612046430875
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": 0.05185738362321614
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": -0.14556555144236527
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 0,
+      "weight": 0.03794909336201544
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.06554661241675791
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 0,
+      "weight": -0.04969252287415513
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": 0.07818235592659592
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": 0.0332717756291612
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.088016536948777
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.1251626859302392
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.02282643007975908
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.04918402188323597
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": 0.08878550164407682
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.036944004572891036
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": -0.08231813382862836
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": -0.0900347750265324
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 1,
+      "weight": 0.0998275793040716
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.04641320137899005
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": -0.045805834258863795
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": 0.14236202812262
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.07234566526433656
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": -0.21649658611783776
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_TT_2_VAL",
+      "lag": 2,
+      "weight": 0.027033320639667013
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": -0.07331707467895171
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": 0.06419233337483676
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 2,
+      "weight": -0.038957794044934234
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": -0.04809635014554396
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": -0.08038075538992544
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.16768017879951583
+    },
+    {
+      "target": "TRANSFER_LT_11_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 2,
+      "weight": 0.02204251746428549
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": -0.08738755613525859
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": -0.4704971888960714
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": 0.1163152864989834
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": -0.8245499982321363
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": 0.3495380080995561
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": 0.09615976689352809
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": 0.12067706728003429
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": -0.17933430954371984
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": 0.12066793317664448
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": -0.09062119214422122
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.1394443364161356
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": -0.2556123929616546
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.1754808944928644
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": -0.10828369816728094
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": 0.134671027762327
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.17684707158112223
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": 0.14025902339530985
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 1,
+      "weight": -0.19752909581179545
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": -0.20310536726613537
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": 0.4970216933293148
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": -0.1522267454976653
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": -0.12303544066998692
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": 0.2387710205847014
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": -0.11145521689771888
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.3082433660350472
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.24412085903539849
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": -0.28028508537223573
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": 0.15477773881371462
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": 0.12319051387583876
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": -0.39072621773771843
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.14954641102420074
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": -0.3474298452248425
+    },
+    {
+      "target": "TRANSFER_TT_11_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.19109243794841047
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.14932131518225886
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": 0.20649605060253023
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": 0.030042887370887412
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": 0.1390665152797977
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": -0.03549611514796651
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": 0.10083332288690951
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": 0.23561992482462116
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 1,
+      "weight": -0.042216887887870536
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": -0.054408235916807386
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": 0.02667441044959672
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": 0.02737035536634685
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.05311486083249556
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.2376294596487048
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": 0.0333996065785214
+    },
+    {
+      "target": "TRANSFER_SC_11_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": -0.11610642861757081
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.09400268002155764
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": 0.0968244347207524
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": 0.3714612983133109
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": -0.1107774211877301
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.08591236813755851
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_TT_1_VAL",
+      "lag": 1,
+      "weight": 0.06446918624990547
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": 0.08447274097189132
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.5311644070173811
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_TT_11_VAL",
+      "lag": 1,
+      "weight": -0.11096506389224145
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": -0.13078876082973204
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 1,
+      "weight": -0.055001265361079646
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": 0.06070931183315101
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_TT_1_VAL",
+      "lag": 2,
+      "weight": 0.07899017915709798
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": -0.06518554670546953
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.07444083699426311
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": 0.13761453009133393
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": -0.06380746665022077
+    },
+    {
+      "target": "TRANSFER_YC_11_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": -0.12952870650167603
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 0,
+      "weight": 0.045452683537592166
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 0,
+      "weight": -0.04545268353759817
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 0,
+      "weight": 0.0454526835377248
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 0,
+      "weight": -0.045452683537707365
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 0,
+      "weight": -0.0454526835377349
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 0,
+      "weight": 0.04545268353792151
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 0,
+      "weight": -0.04545268353806413
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809126
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809127
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809124
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809128
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 2,
+      "weight": 0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 2,
+      "weight": -0.04545268353809128
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 2,
+      "weight": 0.04545268353777397
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 2,
+      "weight": -0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 2,
+      "weight": -0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 2,
+      "weight": 0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_LC_11_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 2,
+      "weight": -0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 0,
+      "weight": -0.045452683537592166
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 0,
+      "weight": 0.04545268353759817
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 0,
+      "weight": -0.0454526835377248
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 0,
+      "weight": 0.045452683537707365
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 0,
+      "weight": -0.0454526835377349
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 0,
+      "weight": -0.04545268353792151
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 0,
+      "weight": 0.04545268353806413
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809126
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809127
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809124
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809128
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 2,
+      "weight": -0.04545268353809129
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 2,
+      "weight": 0.04545268353809128
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 2,
+      "weight": -0.04545268353777397
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 2,
+      "weight": 0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 2,
+      "weight": -0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 2,
+      "weight": -0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_TC_11_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 2,
+      "weight": 0.045452683537773965
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": -0.03677090195471787
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": -0.10957032024579577
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": 0.07714261737842973
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 0,
+      "weight": 0.22117955072877063
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.10921771356331812
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": -0.033431227855931465
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": -0.03332078969399149
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": -0.03513052569827987
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.14971164457101543
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.11342380280240459
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 0,
+      "weight": -0.03179807888009718
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": -0.04936948477349733
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": 0.13158138508819223
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": -0.0955413941812904
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": 0.1889238032974518
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.10971434004155117
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": 0.033910712605286976
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": -0.0530452528842755
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.0884993079982957
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.10678299627562646
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": -0.03346086285435083
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.09649549154621453
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": -0.06687804259427743
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": 0.03621869314083108
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": 0.24370226387922606
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": -0.20190140188876285
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": -0.03128330280340812
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": -0.07457022589897594
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": -0.032447420092074644
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.08975324862323833
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": 0.1552464580046005
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.11754376266734574
+    },
+    {
+      "target": "TRANSFER_LT_12_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 2,
+      "weight": 0.031820670650843826
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": -0.2113354585125907
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.28006575254225113
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": -0.32287284311546477
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.35757361370526
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": -0.9565601171030447
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": 0.7233933492513813
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": 0.22217594682312186
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.19566422786737114
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 0,
+      "weight": 0.10134900334880764
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": 0.3944291738474333
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 0,
+      "weight": 0.3077934000827987
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": 0.09914630717120634
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_TT_1_VAL",
+      "lag": 1,
+      "weight": -0.12191730442346987
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": 0.18970725621597045
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.2198683643420444
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": -0.4738318236092149
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": 0.30463827611779576
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": 0.29128387852927967
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": 0.12382095559233054
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.09877345013361981
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": -0.2285079186190745
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": -0.11785696575216034
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": 0.24272608865048304
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": 0.15846333483954034
+    },
+    {
+      "target": "TRANSFER_TT_12_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 2,
+      "weight": 0.17091764011483757
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": -0.9590386540577107
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.21540480047086175
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": -0.11464566060347671
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.2917117100049418
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": -0.11483364723606851
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": -0.2858877248187977
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.23716212588170993
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": -0.16875829414464882
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.18241476675353474
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": -0.11067666614427374
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.7042057627958711
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": -0.10789111111254412
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": 0.17316361814122336
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.12146266779002338
+    },
+    {
+      "target": "TRANSFER_FT_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": 0.45360730196899685
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": 0.04000479671853969
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": 0.2772897848662066
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": 0.03206964854415765
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": 0.04931470510609909
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": 0.318998669711129
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": -0.07026428307274543
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 1,
+      "weight": 0.03263650600450079
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": -0.037590352655571584
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": 0.04544068062047802
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": 0.2966258935452149
+    },
+    {
+      "target": "TRANSFER_SC_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": -0.03967409429132569
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": 0.15079431281704073
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": 0.4355742745250502
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": 0.22658307388787333
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 0,
+      "weight": -0.07622445924520066
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.11170569282028733
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": 0.06113544380237399
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": 0.10878180733107157
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": -0.04535220788001931
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": -0.14286124972364847
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.04810834550382989
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": 0.2655744443542605
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": 0.20201825545193688
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": 0.44234146631179827
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.0834131670336541
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.045381721119763116
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": 0.058258608038229
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 1,
+      "weight": 0.14190902904945032
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": -0.052209115227656436
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_TT_12_VAL",
+      "lag": 1,
+      "weight": -0.2590095194412008
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.3321267508230414
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": 0.1955225119936391
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": -0.11265186793046562
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.18949454886145956
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 2,
+      "weight": 0.044600276372276745
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": 0.12973106376951352
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": -0.18635876154536327
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": -0.057754721655621934
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.12964738145312626
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": 0.34469860976504957
+    },
+    {
+      "target": "TRANSFER_YC_12_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.0733217582989705
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 0,
+      "weight": 0.045452683537626576
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 0,
+      "weight": -0.0454526835376325
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 0,
+      "weight": 0.04545268353775924
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 0,
+      "weight": -0.04545268353774181
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 0,
+      "weight": 0.045452683537769295
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 0,
+      "weight": -0.045452683537769295
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 0,
+      "weight": -0.0454526835380674
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809452
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809453
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809455
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 1,
+      "weight": -0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 1,
+      "weight": 0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809451
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 1,
+      "weight": -0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 2,
+      "weight": 0.04545268353809454
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 2,
+      "weight": -0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 2,
+      "weight": 0.04545268353780834
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 2,
+      "weight": -0.04545268353780834
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 2,
+      "weight": 0.045452683537808326
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 2,
+      "weight": -0.04545268353780832
+    },
+    {
+      "target": "TRANSFER_LC_12_VAL",
+      "source": "TRANSFER_TC_12_VAL",
+      "lag": 2,
+      "weight": -0.04545268353780832
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 0,
+      "weight": -0.045452683537626576
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 0,
+      "weight": 0.0454526835376325
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 0,
+      "weight": -0.04545268353775924
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 0,
+      "weight": 0.04545268353774181
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 0,
+      "weight": -0.045452683537769295
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 0,
+      "weight": 0.045452683537769295
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 0,
+      "weight": -0.0454526835380674
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809452
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809453
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 1,
+      "weight": -0.04545268353809455
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 1,
+      "weight": 0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 1,
+      "weight": -0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 1,
+      "weight": 0.04545268353809451
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 1,
+      "weight": -0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_1_VAL",
+      "lag": 2,
+      "weight": -0.04545268353809454
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_1_VAL",
+      "lag": 2,
+      "weight": 0.045452683538094535
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_2_VAL",
+      "lag": 2,
+      "weight": -0.04545268353780834
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_2_VAL",
+      "lag": 2,
+      "weight": 0.04545268353780834
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_11_VAL",
+      "lag": 2,
+      "weight": -0.045452683537808326
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_TC_11_VAL",
+      "lag": 2,
+      "weight": 0.04545268353780832
+    },
+    {
+      "target": "TRANSFER_TC_12_VAL",
+      "source": "TRANSFER_LC_12_VAL",
+      "lag": 2,
+      "weight": -0.04545268353780832
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 0,
+      "weight": -0.04092923253843646
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.05970280547276611
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": 0.10326231443039648
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 0,
+      "weight": -0.12041979477111393
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": -0.1636500772973096
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 0,
+      "weight": -0.03133789007254719
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": -0.05081691466357632
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 0,
+      "weight": -0.05502705899537786
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": -0.08918648984323232
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 0,
+      "weight": -0.04812961032709666
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 0,
+      "weight": 0.04500922217914534
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 0,
+      "weight": -0.15872697395105648
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": -0.056564923004237634
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.10998592875572398
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.07663353806809763
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.12649353805893065
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": -0.12044130016617963
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_2_VAL",
+      "lag": 1,
+      "weight": -0.02207932416080043
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 1,
+      "weight": -0.05986386606871187
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": -0.06606394811038976
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 1,
+      "weight": -0.08936030861820042
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": -0.03271752792119871
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": 0.033640239909635154
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 1,
+      "weight": -0.17795037242692732
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 2,
+      "weight": -0.042348175040052755
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 2,
+      "weight": 0.11751555509629007
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": -0.05796007701599481
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": 0.043053721677932706
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 2,
+      "weight": -0.10378833413492346
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": -0.02976995357764038
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 2,
+      "weight": -0.04541425160133714
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.029433745042428388
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": 0.02704788656766937
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 2,
+      "weight": -0.09424509605591588
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.10602387162941651
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": 0.07018596043224144
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 2,
+      "weight": -0.026851207594394636
+    },
+    {
+      "target": "TRANSFER_FT_3_VAL",
+      "source": "TRANSFER_TA_13_VAL",
+      "lag": 2,
+      "weight": -0.16797346176149383
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 0,
+      "weight": -0.07471579879057538
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 0,
+      "weight": -0.04228258824780216
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 0,
+      "weight": -0.05182290653249481
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 0,
+      "weight": 0.09301974071660582
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_LT_11_VAL",
+      "lag": 0,
+      "weight": -0.05559802043801757
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 0,
+      "weight": 0.11260672808261286
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 0,
+      "weight": -0.04471520086228381
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 0,
+      "weight": -0.06632686835347426
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 0,
+      "weight": -0.2849424632893875
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_LT_1_VAL",
+      "lag": 1,
+      "weight": -0.04000888187296498
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_FT_1_VAL",
+      "lag": 1,
+      "weight": 0.058430710878920794
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 1,
+      "weight": -0.07265364321734989
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 1,
+      "weight": 0.03556890319835034
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_LT_2_VAL",
+      "lag": 1,
+      "weight": -0.029302261274108767
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 1,
+      "weight": 0.14800060765735618
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 1,
+      "weight": 0.056782943223817536
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 1,
+      "weight": 0.13082759655217535
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 1,
+      "weight": -0.03327967131602672
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 1,
+      "weight": -0.09378420857330405
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_YC_12_VAL",
+      "lag": 1,
+      "weight": 0.08518492352480411
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 1,
+      "weight": -0.25608319808095664
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_1_VAL",
+      "lag": 2,
+      "weight": 0.1048109348142013
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_YC_1_VAL",
+      "lag": 2,
+      "weight": 0.08113741440091128
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_2_VAL",
+      "lag": 2,
+      "weight": 0.033437144698078056
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_11_VAL",
+      "lag": 2,
+      "weight": 0.041102214843804455
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_YC_11_VAL",
+      "lag": 2,
+      "weight": 0.053018112680476785
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_LT_12_VAL",
+      "lag": 2,
+      "weight": -0.03284308393744948
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_FT_12_VAL",
+      "lag": 2,
+      "weight": 0.10067784014530626
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_SC_12_VAL",
+      "lag": 2,
+      "weight": -0.15058293531618713
+    },
+    {
+      "target": "TRANSFER_TA_13_VAL",
+      "source": "TRANSFER_FT_3_VAL",
+      "lag": 2,
+      "weight": -0.28848773252001586
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "TRANSFER_LT_11_VAL",
+      "drivers": [
+        "TRANSFER_SC_11_VAL",
+        "TRANSFER_SC_12_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_LT_12_VAL",
+      "drivers": [
+        "TRANSFER_FT_12_VAL",
+        "TRANSFER_FT_3_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_LT_1_VAL",
+      "drivers": [
+        "TRANSFER_FT_1_VAL",
+        "TRANSFER_SC_2_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_LT_2_VAL",
+      "drivers": [
+        "TRANSFER_FT_3_VAL",
+        "TRANSFER_SC_2_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_SC_11_VAL",
+      "drivers": [
+        "TRANSFER_LC_11_VAL",
+        "TRANSFER_LT_11_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_SC_12_VAL",
+      "drivers": [
+        "TRANSFER_LC_12_VAL",
+        "TRANSFER_LT_12_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_SC_1_VAL",
+      "drivers": [
+        "TRANSFER_LC_1_VAL",
+        "TRANSFER_LT_1_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_SC_2_VAL",
+      "drivers": [
+        "TRANSFER_LC_2_VAL",
+        "TRANSFER_LT_2_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_TT_11_VAL",
+      "drivers": [
+        "TRANSFER_LT_11_VAL",
+        "TRANSFER_SC_11_VAL",
+        "TRANSFER_TA_13_VAL",
+        "TRANSFER_YC_11_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_TT_12_VAL",
+      "drivers": [
+        "TRANSFER_LT_12_VAL",
+        "TRANSFER_TA_13_VAL",
+        "TRANSFER_TT_11_VAL",
+        "TRANSFER_YC_12_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_TT_1_VAL",
+      "drivers": [
+        "TRANSFER_FT_1_VAL",
+        "TRANSFER_LT_1_VAL",
+        "TRANSFER_TA_13_VAL",
+        "TRANSFER_YC_1_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_TT_2_VAL",
+      "drivers": [
+        "TRANSFER_LT_2_VAL",
+        "TRANSFER_TA_13_VAL",
+        "TRANSFER_TT_1_VAL",
+        "TRANSFER_YC_2_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_YC_11_VAL",
+      "drivers": [
+        "TRANSFER_TC_11_VAL",
+        "TRANSFER_TT_11_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_YC_12_VAL",
+      "drivers": [
+        "TRANSFER_TC_12_VAL",
+        "TRANSFER_TT_12_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_YC_1_VAL",
+      "drivers": [
+        "TRANSFER_TC_1_VAL",
+        "TRANSFER_TT_1_VAL"
+      ]
+    },
+    {
+      "driven": "TRANSFER_YC_2_VAL",
+      "drivers": [
+        "TRANSFER_TC_2_VAL",
+        "TRANSFER_TT_2_VAL"
+      ]
+    }
+  ],
+  "declared": 40,
+  "found": 29,
+  "invented": 269,
+  "no_ground_truth": false
+}

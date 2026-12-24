@@ -1,0 +1,454 @@
+{
+  "family": "batch_mix",
+  "seed": 775001,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "PLANT.phase.1.PV",
+      "source": "PLANT.charge.1.pct.PV",
+      "lag": 0,
+      "weight": -4.281690219273675
+    },
+    {
+      "target": "PLANT.phase.1.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 0,
+      "weight": 0.5222109103095457
+    },
+    {
+      "target": "PLANT.phase.1.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 1,
+      "weight": 0.591961643241843
+    },
+    {
+      "target": "PLANT.phase.1.PV",
+      "source": "PLANT.charge.1.pct.PV",
+      "lag": 2,
+      "weight": 4.773938127291282
+    },
+    {
+      "target": "PLANT.phase.1.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 2,
+      "weight": 0.5730522868774856
+    },
+    {
+      "target": "PLANT.phase.1.PV",
+      "source": "PLANT.agitator_speed.1.rpm.PV",
+      "lag": 2,
+      "weight": -0.5769140001626866
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.phase.1.PV",
+      "lag": 0,
+      "weight": 0.296263592892161
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 0,
+      "weight": -0.29856089676259984
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 0,
+      "weight": 0.30848463982599267
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 0,
+      "weight": -0.3119524948386636
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 1,
+      "weight": 0.43908357994209285
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 1,
+      "weight": 0.25457575380842157
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 2,
+      "weight": 0.3999946720425063
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 2,
+      "weight": 0.22520023256416571
+    },
+    {
+      "target": "PLANT.charge.1.pct.PV",
+      "source": "PLANT.feed_valve.1.pct.PV",
+      "lag": 2,
+      "weight": 0.3738826671389749
+    },
+    {
+      "target": "PLANT.temperature.1.degC.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 0,
+      "weight": 0.3100696015177124
+    },
+    {
+      "target": "PLANT.temperature.1.degC.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 1,
+      "weight": 0.3280058060713637
+    },
+    {
+      "target": "PLANT.temperature.1.degC.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 2,
+      "weight": 0.3603713938628189
+    },
+    {
+      "target": "PLANT.conversion.1.pct.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 0,
+      "weight": -0.478713132309501
+    },
+    {
+      "target": "PLANT.conversion.1.pct.PV",
+      "source": "PLANT.feed_valve.1.pct.PV",
+      "lag": 0,
+      "weight": -0.4667481730114769
+    },
+    {
+      "target": "PLANT.conversion.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 0,
+      "weight": 0.7269328491574981
+    },
+    {
+      "target": "PLANT.conversion.1.pct.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 1,
+      "weight": -0.490881456646171
+    },
+    {
+      "target": "PLANT.conversion.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 1,
+      "weight": 0.6180668959494511
+    },
+    {
+      "target": "PLANT.conversion.1.pct.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 2,
+      "weight": -0.46076153334952347
+    },
+    {
+      "target": "PLANT.conversion.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 2,
+      "weight": 0.4996241991679102
+    },
+    {
+      "target": "PLANT.jacket_temperature.1.degC.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 0,
+      "weight": 0.27640618513746223
+    },
+    {
+      "target": "PLANT.jacket_temperature.1.degC.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 0,
+      "weight": 0.05472848734010439
+    },
+    {
+      "target": "PLANT.jacket_temperature.1.degC.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 1,
+      "weight": 0.28778471537787276
+    },
+    {
+      "target": "PLANT.jacket_temperature.1.degC.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 1,
+      "weight": 0.03699232225054417
+    },
+    {
+      "target": "PLANT.jacket_temperature.1.degC.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 2,
+      "weight": 0.2954636657767851
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 0,
+      "weight": 0.22277866800098972
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.conversion.1.pct.PV",
+      "lag": 0,
+      "weight": -0.16519138471955974
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 0,
+      "weight": 0.5463699820766854
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.feed_valve.1.pct.PV",
+      "lag": 0,
+      "weight": -0.14772206409938005
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.agitator_speed.1.rpm.PV",
+      "lag": 0,
+      "weight": 0.749025277735985
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 0,
+      "weight": 0.1920292926183962
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 1,
+      "weight": -0.3914952910175869
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 1,
+      "weight": -0.8207559098353211
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.agitator_speed.1.rpm.PV",
+      "lag": 1,
+      "weight": 0.17172383880502598
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 1,
+      "weight": -0.13982604726256406
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 2,
+      "weight": 0.12267317690276083
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.conversion.1.pct.PV",
+      "lag": 2,
+      "weight": 0.12425059906019605
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 2,
+      "weight": 0.3361424488224087
+    },
+    {
+      "target": "PLANT.duty.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 2,
+      "weight": -0.09880922108108606
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.charge.1.pct.PV",
+      "lag": 0,
+      "weight": 4.86945769607782
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.conversion.1.pct.PV",
+      "lag": 0,
+      "weight": -1.1894977534483393
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 0,
+      "weight": -0.652913616383752
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.agitator_speed.1.rpm.PV",
+      "lag": 0,
+      "weight": -0.9452174717182027
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 0,
+      "weight": 1.031246092941577
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 1,
+      "weight": -0.5955379036285302
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 1,
+      "weight": -0.5627494163312311
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.charge.1.pct.PV",
+      "lag": 2,
+      "weight": -4.349308920761911
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.conversion.1.pct.PV",
+      "lag": 2,
+      "weight": 0.5452335971772746
+    },
+    {
+      "target": "PLANT.feed_valve.1.pct.PV",
+      "source": "PLANT.agitator_speed.1.rpm.PV",
+      "lag": 2,
+      "weight": 0.6874815412457401
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.conversion.1.pct.PV",
+      "lag": 0,
+      "weight": -0.12491481280435196
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 0,
+      "weight": 0.343142220275237
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.feed_valve.1.pct.PV",
+      "lag": 0,
+      "weight": -0.10401612506862731
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 0,
+      "weight": 0.5393220762153479
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.conversion.1.pct.PV",
+      "lag": 1,
+      "weight": 0.10343437593341107
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.jacket_temperature.1.degC.PV",
+      "lag": 1,
+      "weight": 0.1665881033880703
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 1,
+      "weight": 0.28917488283436965
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.feed_valve.1.pct.PV",
+      "lag": 1,
+      "weight": 0.08621121219011821
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 1,
+      "weight": -0.23262760997522702
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 2,
+      "weight": -0.15092012484508688
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 2,
+      "weight": 0.21715352315361708
+    },
+    {
+      "target": "PLANT.agitator_speed.1.rpm.PV",
+      "source": "PLANT.agitator_power.1.kW.PV",
+      "lag": 2,
+      "weight": -0.18740968285375176
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.charge.1.pct.PV",
+      "lag": 0,
+      "weight": 0.2941597013447873
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 0,
+      "weight": -0.1314373628458838
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.agitator_speed.1.rpm.PV",
+      "lag": 0,
+      "weight": 1.0891201272234576
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 1,
+      "weight": -0.201587945553209
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.agitator_speed.1.rpm.PV",
+      "lag": 1,
+      "weight": 0.27133780789279843
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.charge.1.pct.PV",
+      "lag": 2,
+      "weight": -0.38210730366102746
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.temperature.1.degC.PV",
+      "lag": 2,
+      "weight": 0.1871802527523044
+    },
+    {
+      "target": "PLANT.agitator_power.1.kW.PV",
+      "source": "PLANT.duty.1.pct.PV",
+      "lag": 2,
+      "weight": -0.1429338760043624
+    }
+  ],
+  "found": 8,
+  "declared": 13,
+  "invented": 29
+}

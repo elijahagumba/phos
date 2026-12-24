@@ -1,0 +1,1095 @@
+{
+  "family": "batch_mix",
+  "seed": 775020,
+  "plant_id": "batch-mix-775020",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "edges": [
+    {
+      "target": "RX-SI-01",
+      "source": "RX-WI-01",
+      "lag": 0,
+      "weight": -0.21456909528563806
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-QT-01",
+      "lag": 0,
+      "weight": 1.2784302233856746
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": 0.5335861878411581
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-FE-01",
+      "lag": 0,
+      "weight": 0.21419459792156154
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-SC-01",
+      "lag": 0,
+      "weight": 0.28215277168690583
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-JI-01",
+      "lag": 0,
+      "weight": -0.7695022030017389
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-SC-01",
+      "lag": 1,
+      "weight": 0.25691168426731203
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-JI-01",
+      "lag": 1,
+      "weight": -0.375274301413658
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-SC-01",
+      "lag": 2,
+      "weight": 0.23590210479447052
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-JI-01",
+      "lag": 2,
+      "weight": -0.2098669653946117
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": 0.32394548442874904
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-YC-01",
+      "lag": 4,
+      "weight": -0.20160044465642668
+    },
+    {
+      "target": "RX-SI-01",
+      "source": "RX-SC-01",
+      "lag": 4,
+      "weight": 0.22854884780697013
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-SI-01",
+      "lag": 0,
+      "weight": 0.3179599754420825
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-TT-01",
+      "lag": 0,
+      "weight": 0.850898275850431
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-QT-01",
+      "lag": 0,
+      "weight": -0.18408162202708547
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": 0.3454749351886149
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-JI-01",
+      "lag": 0,
+      "weight": -0.22913923425022037
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-SI-01",
+      "lag": 1,
+      "weight": -0.09793989532402671
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-TT-01",
+      "lag": 1,
+      "weight": 0.4028272709574572
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-QT-01",
+      "lag": 1,
+      "weight": 0.10819696795378858
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-JI-01",
+      "lag": 1,
+      "weight": -0.1151501387179874
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-SC-01",
+      "lag": 2,
+      "weight": 0.12827348911236136
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-TT-01",
+      "lag": 4,
+      "weight": -0.9130640604800314
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-FE-01",
+      "lag": 4,
+      "weight": 0.4511952676469326
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-SC-01",
+      "lag": 4,
+      "weight": 0.21573262934195053
+    },
+    {
+      "target": "RX-WI-01",
+      "source": "RX-JI-01",
+      "lag": 4,
+      "weight": 0.10791311664826884
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-SI-01",
+      "lag": 0,
+      "weight": -0.11222865900526177
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-WI-01",
+      "lag": 0,
+      "weight": -0.16949845169331731
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-QT-01",
+      "lag": 0,
+      "weight": 0.335244526106641
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TC-01",
+      "lag": 0,
+      "weight": 0.10957078698627042
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TJ-01",
+      "lag": 0,
+      "weight": 0.1297348215323755
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": -0.26145478047454207
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-SC-01",
+      "lag": 0,
+      "weight": 0.27825401488825763
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-WI-01",
+      "lag": 1,
+      "weight": -0.06681919808522245
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-QT-01",
+      "lag": 1,
+      "weight": 0.04403730258541084
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TC-01",
+      "lag": 1,
+      "weight": 0.04674182333525821
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TJ-01",
+      "lag": 1,
+      "weight": 0.15748820380001924
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-YC-01",
+      "lag": 1,
+      "weight": -0.24375115204476028
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-SC-01",
+      "lag": 1,
+      "weight": 0.28114167582733257
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-QT-01",
+      "lag": 2,
+      "weight": -0.04632569365354457
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TC-01",
+      "lag": 2,
+      "weight": 0.07250847331754808
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TJ-01",
+      "lag": 2,
+      "weight": 0.18096426146368794
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-YC-01",
+      "lag": 2,
+      "weight": -0.2586814125348773
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-SC-01",
+      "lag": 2,
+      "weight": 0.2952904881016708
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": 0.2904718294437506
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TC-01",
+      "lag": 4,
+      "weight": -0.20054878449858948
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-TJ-01",
+      "lag": 4,
+      "weight": 0.2717473449166934
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-YC-01",
+      "lag": 4,
+      "weight": -0.42887096835436744
+    },
+    {
+      "target": "RX-TT-01",
+      "source": "RX-SC-01",
+      "lag": 4,
+      "weight": 0.32549888466705945
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-SI-01",
+      "lag": 0,
+      "weight": 0.49831213306955924
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-WI-01",
+      "lag": 0,
+      "weight": -0.4798754964573893
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": -0.2455785898134535
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-FE-01",
+      "lag": 0,
+      "weight": -0.11313114134218476
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-SC-01",
+      "lag": 0,
+      "weight": -0.28129663848727726
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-JI-01",
+      "lag": 0,
+      "weight": 0.4872521642608371
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-WI-01",
+      "lag": 1,
+      "weight": -0.16251071447987644
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-SC-01",
+      "lag": 1,
+      "weight": -0.27762159768466316
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-JI-01",
+      "lag": 1,
+      "weight": 0.2884830809655026
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-WI-01",
+      "lag": 2,
+      "weight": 0.11351742677043834
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-TT-01",
+      "lag": 2,
+      "weight": 0.07388191514279285
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-YC-01",
+      "lag": 2,
+      "weight": 0.07816633496889702
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-SC-01",
+      "lag": 2,
+      "weight": -0.26144323167432015
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-JI-01",
+      "lag": 2,
+      "weight": 0.22158568009237606
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": 0.5289701752199782
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-TT-01",
+      "lag": 4,
+      "weight": 0.100053417232701
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-YC-01",
+      "lag": 4,
+      "weight": 0.11774911648792008
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-SC-01",
+      "lag": 4,
+      "weight": -0.27175171939426357
+    },
+    {
+      "target": "RX-QT-01",
+      "source": "RX-JI-01",
+      "lag": 4,
+      "weight": 0.20691690793003348
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SI-01",
+      "lag": 0,
+      "weight": -0.18001513650041817
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-WI-01",
+      "lag": 0,
+      "weight": 0.21121900011238845
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-TT-01",
+      "lag": 0,
+      "weight": -0.5669037233227772
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-TJ-01",
+      "lag": 0,
+      "weight": 0.14265137222595542
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": 1.2277639338665898
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-FE-01",
+      "lag": 0,
+      "weight": 0.2874727582691343
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SC-01",
+      "lag": 0,
+      "weight": -0.4210207647827429
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-JI-01",
+      "lag": 0,
+      "weight": -0.7417947886404599
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SI-01",
+      "lag": 1,
+      "weight": -0.42117120588230567
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-QT-01",
+      "lag": 1,
+      "weight": 0.5294186492034763
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-YC-01",
+      "lag": 1,
+      "weight": 0.7393752606379002
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SC-01",
+      "lag": 1,
+      "weight": -0.34801404589256885
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-JI-01",
+      "lag": 1,
+      "weight": -0.4482894178500352
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SI-01",
+      "lag": 2,
+      "weight": -0.3779966498573475
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-TT-01",
+      "lag": 2,
+      "weight": 0.320437879887297
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-QT-01",
+      "lag": 2,
+      "weight": 0.5294444155349818
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-YC-01",
+      "lag": 2,
+      "weight": 0.5115137668726146
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SC-01",
+      "lag": 2,
+      "weight": -0.32343727210796086
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-JI-01",
+      "lag": 2,
+      "weight": -0.27515858589593734
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SI-01",
+      "lag": 4,
+      "weight": -0.2474429208588281
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": -0.39356439193358456
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-TT-01",
+      "lag": 4,
+      "weight": 1.3682833758033062
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-YC-01",
+      "lag": 4,
+      "weight": 0.22741854376383283
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-SC-01",
+      "lag": 4,
+      "weight": -0.2860805666023591
+    },
+    {
+      "target": "RX-TC-01",
+      "source": "RX-JI-01",
+      "lag": 4,
+      "weight": -0.14166052906203153
+    },
+    {
+      "target": "RX-TJ-01",
+      "source": "RX-TT-01",
+      "lag": 0,
+      "weight": 0.9471332965903159
+    },
+    {
+      "target": "RX-TJ-01",
+      "source": "RX-QT-01",
+      "lag": 0,
+      "weight": -0.12259324517489527
+    },
+    {
+      "target": "RX-TJ-01",
+      "source": "RX-TT-01",
+      "lag": 1,
+      "weight": 0.4958682733505729
+    },
+    {
+      "target": "RX-TJ-01",
+      "source": "RX-TT-01",
+      "lag": 4,
+      "weight": -0.9322844718760075
+    },
+    {
+      "target": "RX-TJ-01",
+      "source": "RX-YC-01",
+      "lag": 4,
+      "weight": 0.36464197090520517
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-TJ-01",
+      "lag": 0,
+      "weight": 1.0520099998149932
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-FE-01",
+      "lag": 0,
+      "weight": -0.21471358725727102
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-SC-01",
+      "lag": 0,
+      "weight": 0.3221014287204701
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-JI-01",
+      "lag": 0,
+      "weight": 0.5217165269119685
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-SI-01",
+      "lag": 1,
+      "weight": 0.24321917922628605
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-QT-01",
+      "lag": 1,
+      "weight": -0.2982468823575666
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-TC-01",
+      "lag": 1,
+      "weight": 0.1467787346703916
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-TJ-01",
+      "lag": 1,
+      "weight": 0.3904262128608416
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-SC-01",
+      "lag": 1,
+      "weight": 0.14330629622715263
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-JI-01",
+      "lag": 1,
+      "weight": -0.11565391349012732
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-TJ-01",
+      "lag": 2,
+      "weight": -0.10769494173644305
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-JI-01",
+      "lag": 2,
+      "weight": -0.1568771811374027
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-SI-01",
+      "lag": 4,
+      "weight": -0.11921405345162253
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": 0.17251200691308333
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-QT-01",
+      "lag": 4,
+      "weight": 0.22109630800620658
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-TC-01",
+      "lag": 4,
+      "weight": -0.17308503330410485
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-TJ-01",
+      "lag": 4,
+      "weight": -1.0310754148607117
+    },
+    {
+      "target": "RX-YC-01",
+      "source": "RX-JI-01",
+      "lag": 4,
+      "weight": -0.12036457215265037
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-WI-01",
+      "lag": 0,
+      "weight": 2.181491495820064
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": -1.2926642947906113
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-SC-01",
+      "lag": 0,
+      "weight": -0.43949803185176195
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-JI-01",
+      "lag": 0,
+      "weight": 1.243937962644156
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-SI-01",
+      "lag": 1,
+      "weight": 0.6372222040546197
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-WI-01",
+      "lag": 1,
+      "weight": 0.9103131828824875
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-QT-01",
+      "lag": 1,
+      "weight": -0.7558169185973168
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-TC-01",
+      "lag": 1,
+      "weight": 0.2586774366467848
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-YC-01",
+      "lag": 1,
+      "weight": -0.2629086740357683
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-SC-01",
+      "lag": 1,
+      "weight": -0.35133601206414794
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-JI-01",
+      "lag": 1,
+      "weight": 0.642556650282144
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-SI-01",
+      "lag": 2,
+      "weight": 0.41680979345963126
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-WI-01",
+      "lag": 2,
+      "weight": -0.3100474019358025
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-QT-01",
+      "lag": 2,
+      "weight": -0.46085991907575
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-SC-01",
+      "lag": 2,
+      "weight": -0.3361249659386027
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": -2.425782132590271
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-QT-01",
+      "lag": 4,
+      "weight": -0.31051563201624544
+    },
+    {
+      "target": "RX-FE-01",
+      "source": "RX-YC-01",
+      "lag": 4,
+      "weight": 0.2709195579542706
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-WI-01",
+      "lag": 0,
+      "weight": -0.06961541008659289
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-TT-01",
+      "lag": 0,
+      "weight": -0.09260402349253578
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-QT-01",
+      "lag": 0,
+      "weight": -0.13878877714842244
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": 0.5469550412820184
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-FE-01",
+      "lag": 0,
+      "weight": -0.05529204952219011
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-JI-01",
+      "lag": 0,
+      "weight": 0.33147886762335105
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-TC-01",
+      "lag": 1,
+      "weight": -0.06001517138259841
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-JI-01",
+      "lag": 1,
+      "weight": 0.08914987461745727
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-SI-01",
+      "lag": 2,
+      "weight": 0.05652388004508755
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-TT-01",
+      "lag": 2,
+      "weight": 0.07190335706089321
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-QT-01",
+      "lag": 2,
+      "weight": -0.07418283531924096
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": 0.07857368977287751
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-TT-01",
+      "lag": 4,
+      "weight": 0.19003407440476944
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-QT-01",
+      "lag": 4,
+      "weight": -0.15765630465673186
+    },
+    {
+      "target": "RX-SC-01",
+      "source": "RX-TC-01",
+      "lag": 4,
+      "weight": 0.13365738683192105
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-SI-01",
+      "lag": 0,
+      "weight": -0.0996423915346229
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-WI-01",
+      "lag": 0,
+      "weight": 0.597471082568249
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-TT-01",
+      "lag": 0,
+      "weight": 0.22292385201710457
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-QT-01",
+      "lag": 0,
+      "weight": 0.20144860302998058
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-YC-01",
+      "lag": 0,
+      "weight": 0.586997742316938
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-FE-01",
+      "lag": 0,
+      "weight": 0.17413194360127965
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-SC-01",
+      "lag": 0,
+      "weight": 0.29818012725706394
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-SI-01",
+      "lag": 1,
+      "weight": -0.2939651454893847
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-WI-01",
+      "lag": 1,
+      "weight": 0.19398643114611405
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-TT-01",
+      "lag": 1,
+      "weight": 0.09422112546635755
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-QT-01",
+      "lag": 1,
+      "weight": 0.3944100701360785
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-TC-01",
+      "lag": 1,
+      "weight": -0.09324066883149607
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-YC-01",
+      "lag": 1,
+      "weight": -0.13747397319616386
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-SC-01",
+      "lag": 1,
+      "weight": 0.206687010274564
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-WI-01",
+      "lag": 2,
+      "weight": -0.11285234425646244
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-QT-01",
+      "lag": 2,
+      "weight": 0.09104824449451643
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-YC-01",
+      "lag": 2,
+      "weight": -0.182988163614808
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-SC-01",
+      "lag": 2,
+      "weight": 0.1584266025588546
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-WI-01",
+      "lag": 4,
+      "weight": -0.704221738044004
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-TT-01",
+      "lag": 4,
+      "weight": -0.26802673407912375
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-YC-01",
+      "lag": 4,
+      "weight": -0.11301701936083278
+    },
+    {
+      "target": "RX-JI-01",
+      "source": "RX-SC-01",
+      "lag": 4,
+      "weight": 0.11777661076249568
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "RX-JI-01",
+      "drivers": [
+        "RX-QT-01",
+        "RX-SC-01",
+        "RX-WI-01"
+      ]
+    },
+    {
+      "driven": "RX-QT-01",
+      "drivers": [
+        "RX-TT-01"
+      ]
+    },
+    {
+      "driven": "RX-TJ-01",
+      "drivers": [
+        "RX-YC-01"
+      ]
+    },
+    {
+      "driven": "RX-TT-01",
+      "drivers": [
+        "RX-QT-01",
+        "RX-TJ-01",
+        "RX-WI-01"
+      ]
+    },
+    {
+      "driven": "RX-WI-01",
+      "drivers": [
+        "RX-FE-01",
+        "RX-SI-01"
+      ]
+    },
+    {
+      "driven": "RX-YC-01",
+      "drivers": [
+        "RX-TC-01",
+        "RX-TJ-01",
+        "RX-TT-01"
+      ]
+    }
+  ],
+  "declared": 13,
+  "found": 12,
+  "invented": 58,
+  "no_ground_truth": false
+}

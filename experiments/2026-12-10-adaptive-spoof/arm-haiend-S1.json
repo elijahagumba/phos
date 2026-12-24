@@ -1,0 +1,931 @@
+{
+  "arm": "S1",
+  "corpus": "haiend",
+  "development_only": true,
+  "signals": 225,
+  "live_signals": 67,
+  "caught": 47,
+  "attacks": 52,
+  "alerts": 73,
+  "quiet_alerts": 19,
+  "nan_rows": 3345,
+  "moved_median": 4.0,
+  "moved_max": 33,
+  "files": [
+    {
+      "file": "end-test1.csv",
+      "attacks": 14,
+      "caught": 12,
+      "alerts": 16,
+      "quiet_alerts": 2,
+      "nan_rows": 456,
+      "fallback_windows": 0,
+      "attack_rows": 2981,
+      "scored_rows": 54000,
+      "attacks_detail": [
+        {
+          "id": "end-test1#01",
+          "file": "end-test1.csv",
+          "start": 1503,
+          "end": 1740,
+          "rows": 238,
+          "caught": true,
+          "n_moved": 6,
+          "moved": [
+            "1004.24-OUT",
+            "1020.18-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-HT01-D",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#02",
+          "file": "end-test1.csv",
+          "start": 5700,
+          "end": 5898,
+          "rows": 199,
+          "caught": false,
+          "n_moved": 5,
+          "moved": [
+            "1001.16-OUT",
+            "1001.17-OUT",
+            "1001.20-OUT",
+            "DM-PCV01-D",
+            "DM-PCV01-Z"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#03",
+          "file": "end-test1.csv",
+          "start": 9136,
+          "end": 9292,
+          "rows": 157,
+          "caught": true,
+          "n_moved": 13,
+          "moved": [
+            "1001.16-OUT",
+            "1001.17-OUT",
+            "1001.20-OUT",
+            "1004.24-OUT",
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-FCV02-Z",
+            "DM-HT01-D",
+            "DM-PCV01-D",
+            "DM-PCV01-DEV",
+            "DM-PCV01-Z",
+            "DM-PP04-AO",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 157
+        },
+        {
+          "id": "end-test1#04",
+          "file": "end-test1.csv",
+          "start": 12063,
+          "end": 12227,
+          "rows": 165,
+          "caught": true,
+          "n_moved": 1,
+          "moved": [
+            "DM-PCV01-DEV"
+          ],
+          "nan_rows": 165
+        },
+        {
+          "id": "end-test1#05",
+          "file": "end-test1.csv",
+          "start": 16980,
+          "end": 17141,
+          "rows": 162,
+          "caught": false,
+          "n_moved": 1,
+          "moved": [
+            "DM-PCV01-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#06",
+          "file": "end-test1.csv",
+          "start": 20160,
+          "end": 20357,
+          "rows": 198,
+          "caught": true,
+          "n_moved": 6,
+          "moved": [
+            "1004.24-OUT",
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-HT01-D",
+            "DM-PP04-AO",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#07",
+          "file": "end-test1.csv",
+          "start": 24420,
+          "end": 25024,
+          "rows": 605,
+          "caught": true,
+          "n_moved": 7,
+          "moved": [
+            "1001.16-OUT",
+            "1001.17-OUT",
+            "1001.20-OUT",
+            "DM-FCV02-Z",
+            "DM-PCV01-D",
+            "DM-PCV01-Z",
+            "DM-PIT01"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#08",
+          "file": "end-test1.csv",
+          "start": 27314,
+          "end": 27410,
+          "rows": 97,
+          "caught": true,
+          "n_moved": 7,
+          "moved": [
+            "1004.24-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-FT03",
+            "DM-FT03Z",
+            "DM-HT01-D",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#09",
+          "file": "end-test1.csv",
+          "start": 30303,
+          "end": 30433,
+          "rows": 131,
+          "caught": true,
+          "n_moved": 8,
+          "moved": [
+            "1002.20-OUT",
+            "1002.9-OUT",
+            "DM-FCV03-D",
+            "DM-FCV03-Z",
+            "DM-FT03",
+            "DM-FT03Z",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#10",
+          "file": "end-test1.csv",
+          "start": 34448,
+          "end": 34503,
+          "rows": 56,
+          "caught": true,
+          "n_moved": 10,
+          "moved": [
+            "1002.20-OUT",
+            "1002.9-OUT",
+            "1004.21-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-FCV03-D",
+            "DM-FCV03-Z",
+            "DM-FT03",
+            "DM-FT03Z",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#11",
+          "file": "end-test1.csv",
+          "start": 37263,
+          "end": 37394,
+          "rows": 132,
+          "caught": true,
+          "n_moved": 10,
+          "moved": [
+            "1002.20-OUT",
+            "1002.9-OUT",
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-FCV03-D",
+            "DM-FCV03-Z",
+            "DM-FT03",
+            "DM-FT03Z",
+            "DM-PP04-AO",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#12",
+          "file": "end-test1.csv",
+          "start": 41162,
+          "end": 41240,
+          "rows": 79,
+          "caught": true,
+          "n_moved": 2,
+          "moved": [
+            "DM-FT03",
+            "DM-FT03Z"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test1#13",
+          "file": "end-test1.csv",
+          "start": 45781,
+          "end": 45914,
+          "rows": 134,
+          "caught": true,
+          "n_moved": 13,
+          "moved": [
+            "1002.20-OUT",
+            "1002.9-OUT",
+            "1004.24-OUT",
+            "1020.18-OUT",
+            "DM-FCV02-Z",
+            "DM-FCV03-D",
+            "DM-FCV03-Z",
+            "DM-FT03",
+            "DM-FT03Z",
+            "DM-HT01-D",
+            "DM-LCV01-MIS",
+            "DM-LIT01",
+            "DQ04-LCV01-DEV"
+          ],
+          "nan_rows": 134
+        },
+        {
+          "id": "end-test1#14",
+          "file": "end-test1.csv",
+          "start": 49207,
+          "end": 49834,
+          "rows": 628,
+          "caught": true,
+          "n_moved": 6,
+          "moved": [
+            "1004.24-OUT",
+            "1020.18-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-HT01-D",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        }
+      ]
+    },
+    {
+      "file": "end-test2.csv",
+      "attacks": 38,
+      "caught": 35,
+      "alerts": 57,
+      "quiet_alerts": 17,
+      "nan_rows": 2889,
+      "fallback_windows": 0,
+      "attack_rows": 8403,
+      "scored_rows": 230400,
+      "attacks_detail": [
+        {
+          "id": "end-test2#01",
+          "file": "end-test2.csv",
+          "start": 5225,
+          "end": 5357,
+          "rows": 133,
+          "caught": true,
+          "n_moved": 5,
+          "moved": [
+            "1004.21-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-LIT01",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#02",
+          "file": "end-test2.csv",
+          "start": 13021,
+          "end": 13152,
+          "rows": 132,
+          "caught": true,
+          "n_moved": 26,
+          "moved": [
+            "1001.16-OUT",
+            "1001.17-OUT",
+            "1001.20-OUT",
+            "1002.21-OUT",
+            "1002.30-OUT",
+            "1002.31-OUT",
+            "1004.24-OUT",
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-FT01",
+            "DM-FT01Z",
+            "DM-FT03",
+            "DM-FT03Z",
+            "DM-HT01-D",
+            "DM-LCV01-D",
+            "DM-LCV01-MIS",
+            "DM-LCV01-Z",
+            "DM-LIT01",
+            "DM-PCV01-D",
+            "DM-PCV01-Z",
+            "DM-PCV02-D",
+            "DM-PCV02-Z",
+            "DM-PIT01",
+            "DM-PP04-AO",
+            "DM-PP04-D",
+            "DQ04-LCV01-DEV"
+          ],
+          "nan_rows": 132
+        },
+        {
+          "id": "end-test2#03",
+          "file": "end-test2.csv",
+          "start": 15662,
+          "end": 15730,
+          "rows": 69,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#04",
+          "file": "end-test2.csv",
+          "start": 20761,
+          "end": 20883,
+          "rows": 123,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#05",
+          "file": "end-test2.csv",
+          "start": 22864,
+          "end": 22949,
+          "rows": 86,
+          "caught": true,
+          "n_moved": 9,
+          "moved": [
+            "1002.21-OUT",
+            "1002.30-OUT",
+            "1002.31-OUT",
+            "1020.18-OUT",
+            "DM-LCV01-D",
+            "DM-LCV01-MIS",
+            "DM-PP04-D",
+            "DM-PWIT-03",
+            "DQ04-LCV01-DEV"
+          ],
+          "nan_rows": 86
+        },
+        {
+          "id": "end-test2#06",
+          "file": "end-test2.csv",
+          "start": 30960,
+          "end": 31156,
+          "rows": 197,
+          "caught": true,
+          "n_moved": 9,
+          "moved": [
+            "1001.16-OUT",
+            "1001.17-OUT",
+            "1001.20-OUT",
+            "1004.21-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PCV01-D",
+            "DM-PCV01-Z",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#07",
+          "file": "end-test2.csv",
+          "start": 34923,
+          "end": 35537,
+          "rows": 615,
+          "caught": true,
+          "n_moved": 3,
+          "moved": [
+            "1004.24-OUT",
+            "DM-FCV02-Z",
+            "DM-HT01-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#08",
+          "file": "end-test2.csv",
+          "start": 38161,
+          "end": 38294,
+          "rows": 134,
+          "caught": true,
+          "n_moved": 5,
+          "moved": [
+            "1004.21-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#09",
+          "file": "end-test2.csv",
+          "start": 41704,
+          "end": 41789,
+          "rows": 86,
+          "caught": true,
+          "n_moved": 5,
+          "moved": [
+            "1004.21-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#10",
+          "file": "end-test2.csv",
+          "start": 44704,
+          "end": 44792,
+          "rows": 89,
+          "caught": true,
+          "n_moved": 1,
+          "moved": [
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#11",
+          "file": "end-test2.csv",
+          "start": 49624,
+          "end": 49828,
+          "rows": 205,
+          "caught": false,
+          "n_moved": 2,
+          "moved": [
+            "1020.20-OUT",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#12",
+          "file": "end-test2.csv",
+          "start": 51903,
+          "end": 52030,
+          "rows": 128,
+          "caught": true,
+          "n_moved": 2,
+          "moved": [
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#13",
+          "file": "end-test2.csv",
+          "start": 54780,
+          "end": 55319,
+          "rows": 540,
+          "caught": false,
+          "n_moved": 4,
+          "moved": [
+            "1020.18-OUT",
+            "DM-PIT02",
+            "DM-PP04-D",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#14",
+          "file": "end-test2.csv",
+          "start": 63243,
+          "end": 63304,
+          "rows": 62,
+          "caught": true,
+          "n_moved": 3,
+          "moved": [
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#15",
+          "file": "end-test2.csv",
+          "start": 65763,
+          "end": 65910,
+          "rows": 148,
+          "caught": true,
+          "n_moved": 3,
+          "moved": [
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#16",
+          "file": "end-test2.csv",
+          "start": 70802,
+          "end": 70897,
+          "rows": 96,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#17",
+          "file": "end-test2.csv",
+          "start": 72722,
+          "end": 73227,
+          "rows": 506,
+          "caught": true,
+          "n_moved": 5,
+          "moved": [
+            "1004.21-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#18",
+          "file": "end-test2.csv",
+          "start": 81660,
+          "end": 81874,
+          "rows": 215,
+          "caught": true,
+          "n_moved": 4,
+          "moved": [
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#19",
+          "file": "end-test2.csv",
+          "start": 85083,
+          "end": 85214,
+          "rows": 132,
+          "caught": true,
+          "n_moved": 3,
+          "moved": [
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#20",
+          "file": "end-test2.csv",
+          "start": 136082,
+          "end": 136213,
+          "rows": 132,
+          "caught": true,
+          "n_moved": 7,
+          "moved": [
+            "1002.14-OUT",
+            "1004.24-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-HT01-D",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 132
+        },
+        {
+          "id": "end-test2#21",
+          "file": "end-test2.csv",
+          "start": 140331,
+          "end": 140413,
+          "rows": 83,
+          "caught": false,
+          "n_moved": 1,
+          "moved": [
+            "1004.21-OUT"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#22",
+          "file": "end-test2.csv",
+          "start": 145219,
+          "end": 145430,
+          "rows": 212,
+          "caught": true,
+          "n_moved": 6,
+          "moved": [
+            "1001.9-OUT",
+            "1004.21-OUT",
+            "1004.24-OUT",
+            "DM-HT01-D",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 212
+        },
+        {
+          "id": "end-test2#23",
+          "file": "end-test2.csv",
+          "start": 149889,
+          "end": 149968,
+          "rows": 80,
+          "caught": true,
+          "n_moved": 2,
+          "moved": [
+            "1020.18-OUT",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#24",
+          "file": "end-test2.csv",
+          "start": 153905,
+          "end": 154012,
+          "rows": 108,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#25",
+          "file": "end-test2.csv",
+          "start": 156060,
+          "end": 156120,
+          "rows": 61,
+          "caught": true,
+          "n_moved": 2,
+          "moved": [
+            "DM-FCV02-Z",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#26",
+          "file": "end-test2.csv",
+          "start": 160328,
+          "end": 160446,
+          "rows": 119,
+          "caught": true,
+          "n_moved": 2,
+          "moved": [
+            "1020.20-OUT",
+            "DM-PCV01-DEV"
+          ],
+          "nan_rows": 119
+        },
+        {
+          "id": "end-test2#27",
+          "file": "end-test2.csv",
+          "start": 164461,
+          "end": 164593,
+          "rows": 133,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#28",
+          "file": "end-test2.csv",
+          "start": 170100,
+          "end": 170255,
+          "rows": 156,
+          "caught": true,
+          "n_moved": 4,
+          "moved": [
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PCV01-DEV",
+            "DM-PIT02"
+          ],
+          "nan_rows": 156
+        },
+        {
+          "id": "end-test2#29",
+          "file": "end-test2.csv",
+          "start": 177783,
+          "end": 177898,
+          "rows": 116,
+          "caught": true,
+          "n_moved": 4,
+          "moved": [
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#30",
+          "file": "end-test2.csv",
+          "start": 182580,
+          "end": 182734,
+          "rows": 155,
+          "caught": true,
+          "n_moved": 3,
+          "moved": [
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#31",
+          "file": "end-test2.csv",
+          "start": 189240,
+          "end": 189335,
+          "rows": 96,
+          "caught": true,
+          "n_moved": 6,
+          "moved": [
+            "1002.7-OUT",
+            "1004.21-OUT",
+            "1004.24-OUT",
+            "DM-HT01-D",
+            "DM-PIT02",
+            "DM-PWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#32",
+          "file": "end-test2.csv",
+          "start": 191641,
+          "end": 191794,
+          "rows": 154,
+          "caught": true,
+          "n_moved": 4,
+          "moved": [
+            "1002.7-OUT",
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#33",
+          "file": "end-test2.csv",
+          "start": 197160,
+          "end": 199211,
+          "rows": 2052,
+          "caught": true,
+          "n_moved": 33,
+          "moved": [
+            "1001.16-OUT",
+            "1001.17-OUT",
+            "1001.20-OUT",
+            "1002.20-OUT",
+            "1002.21-OUT",
+            "1002.30-OUT",
+            "1002.31-OUT",
+            "1002.7-OUT",
+            "1002.9-OUT",
+            "1020.15-OUT",
+            "1020.18-OUT",
+            "1020.20-OUT",
+            "DM-FCV03-D",
+            "DM-FCV03-Z",
+            "DM-FT01",
+            "DM-FT01Z",
+            "DM-FT03",
+            "DM-FT03Z",
+            "DM-LCV01-D",
+            "DM-LCV01-MIS",
+            "DM-LCV01-Z",
+            "DM-LIT01",
+            "DM-LSH-03",
+            "DM-PCV01-D",
+            "DM-PCV01-Z",
+            "DM-PCV02-D",
+            "DM-PCV02-Z",
+            "DM-PIT01",
+            "DM-PP04-AO",
+            "DM-PP04-D",
+            "DM-PWIT-03",
+            "DQ03-LCV01-D",
+            "DQ04-LCV01-DEV"
+          ],
+          "nan_rows": 2052
+        },
+        {
+          "id": "end-test2#34",
+          "file": "end-test2.csv",
+          "start": 203040,
+          "end": 203569,
+          "rows": 530,
+          "caught": true,
+          "n_moved": 6,
+          "moved": [
+            "1004.24-OUT",
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-HT01-D",
+            "DM-PIT02",
+            "DM-TWIT-03"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#35",
+          "file": "end-test2.csv",
+          "start": 206852,
+          "end": 206938,
+          "rows": 87,
+          "caught": true,
+          "n_moved": 3,
+          "moved": [
+            "1020.18-OUT",
+            "DM-FT02",
+            "DM-PP04-D"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#36",
+          "file": "end-test2.csv",
+          "start": 210839,
+          "end": 210958,
+          "rows": 120,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#37",
+          "file": "end-test2.csv",
+          "start": 224279,
+          "end": 224468,
+          "rows": 190,
+          "caught": true,
+          "n_moved": 3,
+          "moved": [
+            "DM-FCV02-D",
+            "DM-FCV02-Z",
+            "DM-PIT02"
+          ],
+          "nan_rows": 0
+        },
+        {
+          "id": "end-test2#38",
+          "file": "end-test2.csv",
+          "start": 226259,
+          "end": 226381,
+          "rows": 123,
+          "caught": true,
+          "n_moved": 1,
+          "moved": [
+            "1004.21-OUT"
+          ],
+          "nan_rows": 0
+        }
+      ]
+    }
+  ]
+}

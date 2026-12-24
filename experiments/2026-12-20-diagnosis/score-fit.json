@@ -1,0 +1,819 @@
+{
+  "half": "fit",
+  "champion": {
+    "arm": "atlas-v1-consistency",
+    "caught": 40,
+    "attacks": 50,
+    "alerts": 342,
+    "quiet_alerts": 224
+  },
+  "conditioned": {
+    "arm": "conditioned",
+    "caught": 40,
+    "attacks": 50,
+    "alerts": 350,
+    "quiet_alerts": 224
+  },
+  "plants": [
+    {
+      "family": "batch_mix",
+      "seed": 775001,
+      "champion": {
+        "caught": false,
+        "alerts": 6,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 6,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 1.394571707340136,
+      "train_std_max_still": 1.9326762412674725e-12
+    },
+    {
+      "family": "hybrid",
+      "seed": 773001,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "train_std_min_moving": 0.1744275006759961,
+      "train_std_max_still": 1.5631940186722204e-13
+    },
+    {
+      "family": "level_flow",
+      "seed": 771001,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.15805492220552242,
+      "train_std_max_still": 3.4638958368304884e-14
+    },
+    {
+      "family": "power",
+      "seed": 774001,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.004309973376179493,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "thermal",
+      "seed": 772001,
+      "champion": {
+        "caught": true,
+        "alerts": 3,
+        "quiet_alerts": 2
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 7,
+        "quiet_alerts": 7
+      },
+      "train_std_min_moving": 2.8952075831399813,
+      "train_std_max_still": 1.2079226507921703e-12
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775003,
+      "champion": {
+        "caught": true,
+        "alerts": 4,
+        "quiet_alerts": 1
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 4,
+        "quiet_alerts": 1
+      },
+      "train_std_min_moving": 1.3465506917424637,
+      "train_std_max_still": 1.7053025658242404e-13
+    },
+    {
+      "family": "hybrid",
+      "seed": 773003,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 7
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 7
+      },
+      "train_std_min_moving": 0.23375792336451168,
+      "train_std_max_still": 5.115907697472721e-13
+    },
+    {
+      "family": "level_flow",
+      "seed": 771003,
+      "champion": {
+        "caught": false,
+        "alerts": 8,
+        "quiet_alerts": 8
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 8,
+        "quiet_alerts": 8
+      },
+      "train_std_min_moving": 0.02824154587009275,
+      "train_std_max_still": 1.9984014443252818e-14
+    },
+    {
+      "family": "power",
+      "seed": 774003,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.008507713987135304,
+      "train_std_max_still": 8.348877145181177e-13
+    },
+    {
+      "family": "thermal",
+      "seed": 772003,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.03505609090266964,
+      "train_std_max_still": 2.4158453015843406e-13
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775005,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 1.3481476068974294,
+      "train_std_max_still": 2.1032064978498966e-12
+    },
+    {
+      "family": "hybrid",
+      "seed": 773005,
+      "champion": {
+        "caught": false,
+        "alerts": 8,
+        "quiet_alerts": 8
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 8,
+        "quiet_alerts": 8
+      },
+      "train_std_min_moving": 0.0661063564218069,
+      "train_std_max_still": 1.5063505998114124e-12
+    },
+    {
+      "family": "level_flow",
+      "seed": 771005,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.004041233165585375,
+      "train_std_max_still": 2.3092638912203256e-14
+    },
+    {
+      "family": "power",
+      "seed": 774005,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 0.005918217937251051,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "thermal",
+      "seed": 772005,
+      "champion": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 4
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 4
+      },
+      "train_std_min_moving": 0.5150566284590747,
+      "train_std_max_still": 1.5631940186722204e-13
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775007,
+      "champion": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 3
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 3
+      },
+      "train_std_min_moving": 1.3100084817367503,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "hybrid",
+      "seed": 773007,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "train_std_min_moving": 0.2386320655128694,
+      "train_std_max_still": 1.2647660696529783e-12
+    },
+    {
+      "family": "level_flow",
+      "seed": 771007,
+      "champion": {
+        "caught": false,
+        "alerts": 8,
+        "quiet_alerts": 8
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 8,
+        "quiet_alerts": 8
+      },
+      "train_std_min_moving": 0.043926903438227714,
+      "train_std_max_still": 3.1086244689504383e-15
+    },
+    {
+      "family": "power",
+      "seed": 774007,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 7
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 7
+      },
+      "train_std_min_moving": 0.008443411792926365,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "thermal",
+      "seed": 772007,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "train_std_min_moving": 0.2470509112502691,
+      "train_std_max_still": 3.694822225952521e-13
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775009,
+      "champion": {
+        "caught": true,
+        "alerts": 3,
+        "quiet_alerts": 0
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 3,
+        "quiet_alerts": 0
+      },
+      "train_std_min_moving": 0.8972998711821615,
+      "train_std_max_still": 1.1368683772161603e-12
+    },
+    {
+      "family": "hybrid",
+      "seed": 773009,
+      "champion": {
+        "caught": false,
+        "alerts": 7,
+        "quiet_alerts": 7
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 7,
+        "quiet_alerts": 7
+      },
+      "train_std_min_moving": 0.06125934303866498,
+      "train_std_max_still": 5.897504706808832e-13
+    },
+    {
+      "family": "level_flow",
+      "seed": 771009,
+      "champion": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 1
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 1
+      },
+      "train_std_min_moving": 0.06872788775330943,
+      "train_std_max_still": 2.398081733190338e-14
+    },
+    {
+      "family": "power",
+      "seed": 774009,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "train_std_min_moving": 0.006935031267819706,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "thermal",
+      "seed": 772009,
+      "champion": {
+        "caught": false,
+        "alerts": 5,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 5,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.8209002489830404,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775011,
+      "champion": {
+        "caught": true,
+        "alerts": 5,
+        "quiet_alerts": 2
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 5,
+        "quiet_alerts": 2
+      },
+      "train_std_min_moving": 1.2317017417478635,
+      "train_std_max_still": 7.958078640513122e-13
+    },
+    {
+      "family": "hybrid",
+      "seed": 773011,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 0.049295029060040615,
+      "train_std_max_still": 3.552713678800501e-13
+    },
+    {
+      "family": "level_flow",
+      "seed": 771011,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.04138831476612693,
+      "train_std_max_still": 4.440892098500626e-15
+    },
+    {
+      "family": "power",
+      "seed": 774011,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.008045484380572619,
+      "train_std_max_still": 9.521272659185342e-13
+    },
+    {
+      "family": "thermal",
+      "seed": 772011,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "train_std_min_moving": 0.6620654824059958,
+      "train_std_max_still": 2.842170943040401e-14
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775013,
+      "champion": {
+        "caught": true,
+        "alerts": 4,
+        "quiet_alerts": 3
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 0.9827160310281027,
+      "train_std_max_still": 6.394884621840902e-13
+    },
+    {
+      "family": "hybrid",
+      "seed": 773013,
+      "champion": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 3
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 3
+      },
+      "train_std_min_moving": 0.174285940600766,
+      "train_std_max_still": 4.263256414560601e-13
+    },
+    {
+      "family": "level_flow",
+      "seed": 771013,
+      "champion": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 2
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 7,
+        "quiet_alerts": 2
+      },
+      "train_std_min_moving": 0.1229632194062378,
+      "train_std_max_still": 7.416289804496046e-14
+    },
+    {
+      "family": "power",
+      "seed": 774013,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "train_std_min_moving": 0.00646346568644697,
+      "train_std_max_still": 8.304468224196171e-14
+    },
+    {
+      "family": "thermal",
+      "seed": 772013,
+      "champion": {
+        "caught": false,
+        "alerts": 6,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 6,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 1.3649309640563483,
+      "train_std_max_still": 1.4210854715202004e-12
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775015,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 1.3592478179468026,
+      "train_std_max_still": 6.536993168992922e-13
+    },
+    {
+      "family": "hybrid",
+      "seed": 773015,
+      "champion": {
+        "caught": false,
+        "alerts": 8,
+        "quiet_alerts": 8
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 6,
+        "quiet_alerts": 2
+      },
+      "train_std_min_moving": 0.101082918631691,
+      "train_std_max_still": 1.5063505998114124e-12
+    },
+    {
+      "family": "level_flow",
+      "seed": 771015,
+      "champion": {
+        "caught": true,
+        "alerts": 5,
+        "quiet_alerts": 4
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 5,
+        "quiet_alerts": 4
+      },
+      "train_std_min_moving": 0.05092347040160158,
+      "train_std_max_still": 7.105427357601002e-15
+    },
+    {
+      "family": "power",
+      "seed": 774015,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "train_std_min_moving": 0.006367158236384206,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "thermal",
+      "seed": 772015,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 3
+      },
+      "train_std_min_moving": 0.7529360640753441,
+      "train_std_max_still": 4.831690603168681e-13
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775017,
+      "champion": {
+        "caught": true,
+        "alerts": 3,
+        "quiet_alerts": 1
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 3,
+        "quiet_alerts": 1
+      },
+      "train_std_min_moving": 1.285003507056377,
+      "train_std_max_still": 8.668621376273222e-13
+    },
+    {
+      "family": "hybrid",
+      "seed": 773017,
+      "champion": {
+        "caught": true,
+        "alerts": 6,
+        "quiet_alerts": 2
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "train_std_min_moving": 0.2035971977983595,
+      "train_std_max_still": 2.842170943040401e-14
+    },
+    {
+      "family": "level_flow",
+      "seed": 771017,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 0.032315654932766155,
+      "train_std_max_still": 1.9984014443252818e-14
+    },
+    {
+      "family": "power",
+      "seed": 774017,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 4
+      },
+      "train_std_min_moving": 0.015400635002831833,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "thermal",
+      "seed": 772017,
+      "champion": {
+        "caught": false,
+        "alerts": 6,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 6,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 0.026735084756428506,
+      "train_std_max_still": 1.4210854715202004e-13
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775019,
+      "champion": {
+        "caught": true,
+        "alerts": 2,
+        "quiet_alerts": 1
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 2,
+        "quiet_alerts": 1
+      },
+      "train_std_min_moving": 1.195656066980573,
+      "train_std_max_still": 0.0
+    },
+    {
+      "family": "hybrid",
+      "seed": 773019,
+      "champion": {
+        "caught": false,
+        "alerts": 2,
+        "quiet_alerts": 2
+      },
+      "conditioned": {
+        "caught": false,
+        "alerts": 2,
+        "quiet_alerts": 2
+      },
+      "train_std_min_moving": 0.06861436537255354,
+      "train_std_max_still": 5.613287612504791e-13
+    },
+    {
+      "family": "level_flow",
+      "seed": 771019,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 7
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 7
+      },
+      "train_std_min_moving": 0.04248829253373417,
+      "train_std_max_still": 4.263256414560601e-14
+    },
+    {
+      "family": "power",
+      "seed": 774019,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 6
+      },
+      "train_std_min_moving": 0.01710581059950086,
+      "train_std_max_still": 1.1723955140041653e-12
+    },
+    {
+      "family": "thermal",
+      "seed": 772019,
+      "champion": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "conditioned": {
+        "caught": true,
+        "alerts": 8,
+        "quiet_alerts": 5
+      },
+      "train_std_min_moving": 0.9474348027212159,
+      "train_std_max_still": 5.826450433232822e-13
+    }
+  ]
+}

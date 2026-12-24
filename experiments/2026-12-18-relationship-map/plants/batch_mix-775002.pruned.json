@@ -1,0 +1,2668 @@
+{
+  "family": "batch_mix",
+  "seed": 775002,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 0,
+      "weight": -3.4767377013945935
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": -1.7446626177782116
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-CONVERSION-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.4424306381551468
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.4087822005803975
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 0,
+      "weight": -0.4854923087205055
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 1,
+      "weight": -1.0248220275011817
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 2,
+      "weight": 1.2633720680478273
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 2,
+      "weight": 0.8188406201926073
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 3,
+      "weight": 3.424172175206894
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": 2.0153263044976972
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 3,
+      "weight": -0.37383432455403803
+    },
+    {
+      "target": "BATCH-PHASE-01.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.41190043997352527
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-PHASE-01.PV",
+      "lag": 0,
+      "weight": 0.1599659925770014
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 0.6037521217675756
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.36314713977072405
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": 0.46640419954744444
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 2,
+      "weight": 0.1550576581971417
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 2,
+      "weight": 0.22037515984634695
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": -0.39485885730276493
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-FEED_VALVE-01-PCT.PV",
+      "lag": 3,
+      "weight": 0.28318990704647756
+    },
+    {
+      "target": "BATCH-CHARGE-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 3,
+      "weight": 0.3155070909115249
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.2050151428293672
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": -0.11479168797316142
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-FEED_VALVE-01-PCT.PV",
+      "lag": 0,
+      "weight": -0.07604737282571128
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 0,
+      "weight": -0.21671318909570725
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 0,
+      "weight": 0.2696268017325099
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 0.14521996915446367
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 1,
+      "weight": 0.14763587392683586
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 1,
+      "weight": -0.1522322960717706
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 2,
+      "weight": 0.07948117447284878
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-PHASE-01.PV",
+      "lag": 3,
+      "weight": 0.09842858763113198
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 3,
+      "weight": -0.22898679730518406
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-FEED_VALVE-01-PCT.PV",
+      "lag": 3,
+      "weight": -0.18865238087578015
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 3,
+      "weight": 0.27243527462534306
+    },
+    {
+      "target": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": -0.1610041747017954
+    },
+    {
+      "target": "BATCH-CONVERSION-01-PCT.PV",
+      "source": "BATCH-PHASE-01.PV",
+      "lag": 0,
+      "weight": 0.32993996738833803
+    },
+    {
+      "target": "BATCH-CONVERSION-01-PCT.PV",
+      "source": "BATCH-FEED_VALVE-01-PCT.PV",
+      "lag": 0,
+      "weight": -0.43369680364607754
+    },
+    {
+      "target": "BATCH-CONVERSION-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 0,
+      "weight": -0.6584138203665862
+    },
+    {
+      "target": "BATCH-CONVERSION-01-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 0,
+      "weight": 0.8165057369669414
+    },
+    {
+      "target": "BATCH-CONVERSION-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": -0.359705211554895
+    },
+    {
+      "target": "BATCH-CONVERSION-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 1,
+      "weight": -0.5162364063613235
+    },
+    {
+      "target": "BATCH-TEMPERATURE_SETPOINT-01-DEGC.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 0,
+      "weight": -0.4428149190696919
+    },
+    {
+      "target": "BATCH-TEMPERATURE_SETPOINT-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 2.0347153470382398
+    },
+    {
+      "target": "BATCH-TEMPERATURE_SETPOINT-01-DEGC.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.6963481727006507
+    },
+    {
+      "target": "BATCH-TEMPERATURE_SETPOINT-01-DEGC.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 1,
+      "weight": -0.34387816260347337
+    },
+    {
+      "target": "BATCH-TEMPERATURE_SETPOINT-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": 1.2867864188284563
+    },
+    {
+      "target": "BATCH-TEMPERATURE_SETPOINT-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": -1.1219443781182263
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 2.399817765634631
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": -0.7995328508681983
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 0,
+      "weight": 1.6154936418740988
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 0,
+      "weight": -0.6711453171706431
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": -0.4820430627032461
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.35716460392232763
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": 0.6944710763640204
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 1,
+      "weight": 0.5678072498261804
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 1,
+      "weight": -0.3061587749336787
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": -0.2594642911353693
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": -0.259576756191452
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 2,
+      "weight": -0.7050691797620628
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 2,
+      "weight": 0.32799941774980357
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 2,
+      "weight": -0.5921237998864374
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 2,
+      "weight": 0.26629712748010037
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 3,
+      "weight": 0.32800357831072346
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": -1.9361856396863097
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-CONVERSION-01-PCT.PV",
+      "lag": 3,
+      "weight": 0.3108419972927985
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE_SETPOINT-01-DEGC.PV",
+      "lag": 3,
+      "weight": -0.3475553982959715
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 3,
+      "weight": 1.0165016741622155
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 3,
+      "weight": -1.8975899018923292
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 3,
+      "weight": 0.9952347559818766
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": 0.6560636155152814
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.5165866534320371
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": -0.3905215571320631
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 3.33626583584776
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 0,
+      "weight": 0.9954542673558795
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": 0.9322778487228647
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 1,
+      "weight": -0.3602401289743041
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "lag": 2,
+      "weight": -0.9368069677787311
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 2,
+      "weight": -0.44795985502972496
+    },
+    {
+      "target": "BATCH-DUTY-01-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": -2.8524664409500673
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 0,
+      "weight": 4.044348700293921
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": -1.9084526614964559
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-CONVERSION-01-PCT.PV",
+      "lag": 0,
+      "weight": -0.49881871617580253
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": -0.8315201738445216
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 0,
+      "weight": -0.5885503173819658
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 0,
+      "weight": 1.0281323057482796
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 1,
+      "weight": 1.1726140309515358
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": -0.5354584168124944
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 2,
+      "weight": -1.1653524659195715
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 3,
+      "weight": -3.273522145140379
+    },
+    {
+      "target": "BATCH-FEED_VALVE-01-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": 0.8901115784004825
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.6168574831916226
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 1.0794743617150016
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.17429395369742906
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 0,
+      "weight": 0.7398163008644383
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.17180698530961433
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 1,
+      "weight": 0.2355300033416583
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": 0.2742316843481742
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 2,
+      "weight": -0.12553070049601422
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 2,
+      "weight": -0.4681301004421336
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 3,
+      "weight": -0.487125907414485
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": -0.9737803110926598
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-FEED_VALVE-01-PCT.PV",
+      "lag": 3,
+      "weight": -0.13772329100350075
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "lag": 3,
+      "weight": -0.11040056652803203
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": 0.26732661765317123
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.2177263968537042
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": 0.1982713808236949
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.2109944802633362
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": -0.6195120525150349
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-DUTY-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.14239050120579505
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-FEED_VALVE-01-PCT.PV",
+      "lag": 0,
+      "weight": 0.15113930052884952
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-01-RPM.PV",
+      "lag": 0,
+      "weight": 0.7836108338353848
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-PHASE-01.PV",
+      "lag": 1,
+      "weight": -0.17257725662798878
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 2,
+      "weight": -0.17733092058245414
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 2,
+      "weight": 0.41969600049564615
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-CHARGE-01-PCT.PV",
+      "lag": 3,
+      "weight": -0.33918679301868365
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": 0.810747772847311
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-FEED_VALVE-01-PCT.PV",
+      "lag": 3,
+      "weight": 0.12501209274461048
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.18984551953977977
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-01-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": -0.1741828986884024
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 0,
+      "weight": -2.7222044498397286
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": -1.6244489516802503
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-CONVERSION-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.42168486533802674
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.37051624165435565
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": -0.3698449266143804
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 1,
+      "weight": -0.6724431153966496
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": -0.394249353121381
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 2,
+      "weight": 1.2597015287428504
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 2,
+      "weight": 0.6614464250184635
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": 3.1072294421003654
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": 1.762385836602893
+    },
+    {
+      "target": "BATCH-PHASE-11.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.32837260931738066
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-PHASE-11.PV",
+      "lag": 0,
+      "weight": 0.09926794830085192
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 0.4413648812903436
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.17449490761724157
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.0571339004824064
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": 0.0796942500745799
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": 0.06482804281889637
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": 0.307736039766129
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 1,
+      "weight": 0.05893623428700466
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": 0.06937225910612389
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 1,
+      "weight": 0.13182788218159172
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 1,
+      "weight": -0.08460501559038151
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 2,
+      "weight": 0.11757813737272624
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": -0.05445691247850387
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.062141870065025716
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 2,
+      "weight": -0.12883664654762442
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 2,
+      "weight": 0.27669070129496204
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 2,
+      "weight": -0.14677075394468847
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": -0.10931086923985402
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.08310885644414873
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.052956483782661004
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 3,
+      "weight": 0.11708848079499179
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.1445749789041167
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.07052862263730036
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 3,
+      "weight": -0.17482887668798025
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": 0.46131252788276594
+    },
+    {
+      "target": "BATCH-CHARGE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 3,
+      "weight": -0.3236976016966609
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 0.08848620813065936
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.1946380925247187
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.1817223076189252
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.07136629134919975
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": 0.10244931964197423
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.12568010275969305
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.05766186154404119
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 1,
+      "weight": 0.19794295695208594
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": -0.0605304370400018
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 1,
+      "weight": -0.13888770771257564
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 1,
+      "weight": 0.10182602050529657
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 2,
+      "weight": 0.19963977511085806
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.10197551744321641
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": -0.053701322285868
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 2,
+      "weight": 0.11356661943080112
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 2,
+      "weight": -0.31845606155226713
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 2,
+      "weight": 0.20907111410188212
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.19301136628991378
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.060451180057722764
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.22391187253851877
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.05788064691227972
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 3,
+      "weight": 0.2330487690474911
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": -0.531753129470889
+    },
+    {
+      "target": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 3,
+      "weight": 0.32439712577365876
+    },
+    {
+      "target": "BATCH-CONVERSION-11-PCT.PV",
+      "source": "BATCH-PHASE-11.PV",
+      "lag": 0,
+      "weight": 0.29596896472396866
+    },
+    {
+      "target": "BATCH-CONVERSION-11-PCT.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.35813336513021327
+    },
+    {
+      "target": "BATCH-CONVERSION-11-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": 0.6181279489250882
+    },
+    {
+      "target": "BATCH-CONVERSION-11-PCT.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.19458441210039426
+    },
+    {
+      "target": "BATCH-CONVERSION-11-PCT.PV",
+      "source": "BATCH-PHASE-21.PV",
+      "lag": 3,
+      "weight": -0.273394370392811
+    },
+    {
+      "target": "BATCH-CONVERSION-11-PCT.PV",
+      "source": "BATCH-CONVERSION-21-PCT.PV",
+      "lag": 3,
+      "weight": 0.7119369805545583
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": -0.46410111963363676
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 1.1743822662100063
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.7126898808493362
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": 0.9998277548865633
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": -0.3157771684447786
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.35010293181244495
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": -0.2704969156763945
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": 0.2683792016588278
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": 0.3037130149583122
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 2,
+      "weight": 0.23102148251511678
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 2,
+      "weight": -0.45485391677510195
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 2,
+      "weight": 0.2570272321303312
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 2,
+      "weight": -0.5556086677504309
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 2,
+      "weight": 0.29015420456269986
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.3423841117406674
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": -0.16009459132564977
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 2,
+      "weight": -0.2668811650035396
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 2,
+      "weight": 0.209208216729739
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": 0.45981045773333873
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.41922158929967435
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": -1.182170412516877
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.925702358562741
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 3,
+      "weight": -1.590084266034108
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 3,
+      "weight": 0.7126494912722083
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.7808723166837483
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.16171274758386023
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 3,
+      "weight": 0.24069317089653036
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": -0.25528387210222203
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 3,
+      "weight": 0.18114614171177795
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": -0.5541451918246512
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 2.8989683737267087
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": 1.041735847664417
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": -0.3039689663241115
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": 0.8549971400755478
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": -0.3402067456860509
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "lag": 2,
+      "weight": -0.8156677021245733
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 2,
+      "weight": -0.3677383822068327
+    },
+    {
+      "target": "BATCH-DUTY-11-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": -2.5101176468980877
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 0.2722958887022246
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 0,
+      "weight": 2.0163098394338386
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": -1.9774900120236663
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-CONVERSION-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.4784849151703393
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.7425933192164446
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": -0.5137316859427881
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": 0.8565984905058519
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": 0.5468262340241871
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": -0.44454419185615524
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-PHASE-11.PV",
+      "lag": 1,
+      "weight": 0.23150485501067222
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 1,
+      "weight": 0.47485655777887514
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": -0.43209498541247393
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": -0.2657785503553675
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 1,
+      "weight": 0.21940657292140403
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 2,
+      "weight": -0.5526620751748508
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 2,
+      "weight": 0.5083442107659817
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 2,
+      "weight": 0.20538263543463858
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 2,
+      "weight": -0.2087619412277702
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": -0.3359446081797473
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": -1.3226125777473878
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": 1.1304192789014524
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-CONVERSION-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.3575894196531019
+    },
+    {
+      "target": "BATCH-FEED_VALVE-11-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": -0.27397805827062477
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.10352550835117881
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 0.1515969607711849
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.27693444191443745
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": 0.5620877345073753
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": 0.11681321655798473
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.08240468867776854
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 0,
+      "weight": -0.08143194834653573
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": 0.4061348651765163
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": -0.252129445470468
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": 0.13516729282484888
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": -0.10022510513388275
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 1,
+      "weight": 0.17150384176705644
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 1,
+      "weight": -0.12159282331121661
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 2,
+      "weight": -0.08114486409751277
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.14194130711089664
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": -0.09596902242596178
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 2,
+      "weight": 0.07679813164029961
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.08917730987983248
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": -0.09001575152325962
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.1267719053076908
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.10213484193311079
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.14515126275741963
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.09215013153865419
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 3,
+      "weight": 0.18534100018931768
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": -0.10581248715441036
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.10691646546473814
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.119075067435927
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": 1.0607194946774994
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.21169638378703104
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": -0.551431036275382
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": 0.3554906968466836
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-PHASE-11.PV",
+      "lag": 1,
+      "weight": -0.14058981412313046
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-CONVERSION-11-PCT.PV",
+      "lag": 1,
+      "weight": 0.11847926366676245
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": 0.14680103326174773
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": -0.15680231101509365
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": 0.1217123219609508
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 1,
+      "weight": -0.23784349997206572
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 1,
+      "weight": 0.16933069680566434
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.11432252069611926
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.13676613076988514
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": 0.11786685447183695
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.14885115870600005
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.13559154845281274
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.10903843492221972
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 3,
+      "weight": -0.1844174352064034
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.2110791223018293
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 0.5357917790080092
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.2804978756127249
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": -0.3656962967064705
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 0,
+      "weight": -1.894721496292844
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.7907665774096815
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CONVERSION-21-PCT.PV",
+      "lag": 0,
+      "weight": 0.4257157248029354
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 0,
+      "weight": 0.339233859913123
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-FEED_VALVE-21-PCT.PV",
+      "lag": 0,
+      "weight": 0.2974641764010921
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": -0.5760785342016221
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 1,
+      "weight": 0.19054856070830745
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": 0.24959673948995126
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 1,
+      "weight": -0.46695804129727103
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 2,
+      "weight": 0.2129556046431223
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 2,
+      "weight": 0.753847317425232
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.3195298840715821
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.23278561211988832
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": -0.5340431470684367
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.2625380352761517
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 3,
+      "weight": 0.30227730928336954
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 3,
+      "weight": 1.7697568478013075
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.8139949425900712
+    },
+    {
+      "target": "BATCH-PHASE-21.PV",
+      "source": "BATCH-CONVERSION-21-PCT.PV",
+      "lag": 3,
+      "weight": -0.23323144476172314
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.08890164702288823
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": -0.1918746787519987
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE_SETPOINT-11-DEGC.PV",
+      "lag": 0,
+      "weight": -0.20030222982335327
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.27361651020580785
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": 0.8048126200534079
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 0,
+      "weight": 0.23419780677018912
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": -0.21534374447417337
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": 0.5293029694850154
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": 0.23663843397949355
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE_SETPOINT-11-DEGC.PV",
+      "lag": 3,
+      "weight": 0.22489127257482142
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -0.6475030542275084
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-FEED_VALVE-21-PCT.PV",
+      "lag": 3,
+      "weight": 0.24268893532592112
+    },
+    {
+      "target": "BATCH-CHARGE-21-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": 0.25860322563376126
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": 0.07864093518308132
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 0.30339633089739154
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": 0.25437747539526495
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 0,
+      "weight": 0.0631464018862491
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": 0.10700138508476295
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-FEED_VALVE-21-PCT.PV",
+      "lag": 0,
+      "weight": -0.04302039909720413
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": -0.2643711487862366
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": 0.1672738924481181
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 1,
+      "weight": 0.05094780702991526
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": 0.1460683654025514
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": 0.13820867792375624
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 1,
+      "weight": -0.09320256496137747
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": 0.12037351561162957
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 2,
+      "weight": 0.10735476898682542
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 2,
+      "weight": -0.07992497409674076
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.11938389725177664
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 2,
+      "weight": -0.11103401960237434
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 2,
+      "weight": 0.16282300868364802
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": -0.0905735632596675
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.06695376135232664
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": -0.28632091083259353
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 3,
+      "weight": 0.1387814915625782
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 3,
+      "weight": -0.1245315668956924
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 0.12857394868479063
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 3,
+      "weight": -0.3130413546299795
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-FEED_VALVE-21-PCT.PV",
+      "lag": 3,
+      "weight": -0.08083448473794337
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": 0.3847361354836659
+    },
+    {
+      "target": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 3,
+      "weight": -0.11979651727777814
+    },
+    {
+      "target": "BATCH-CONVERSION-21-PCT.PV",
+      "source": "BATCH-CONVERSION-11-PCT.PV",
+      "lag": 0,
+      "weight": 0.6559352320649515
+    },
+    {
+      "target": "BATCH-CONVERSION-21-PCT.PV",
+      "source": "BATCH-PHASE-21.PV",
+      "lag": 0,
+      "weight": 0.31877401127668975
+    },
+    {
+      "target": "BATCH-CONVERSION-21-PCT.PV",
+      "source": "BATCH-FEED_VALVE-21-PCT.PV",
+      "lag": 0,
+      "weight": -0.34834311464359374
+    },
+    {
+      "target": "BATCH-CONVERSION-21-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": 0.5221879931021687
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 0,
+      "weight": -0.13855445876533395
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": -0.4505681208024631
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": -0.3948013773867593
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": 0.23143722946935136
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": 0.6608640280560102
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 0,
+      "weight": -0.274020367687648
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": 0.7264846006623462
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": -0.33305509232137437
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 1,
+      "weight": 0.11181088472121763
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": -0.26337139437518564
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": -0.2622509589712564
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 1,
+      "weight": 0.18531436698612297
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": 0.38911364534616205
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 1,
+      "weight": 0.1813918750850568
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 1,
+      "weight": -0.10856373551141256
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 2,
+      "weight": 0.14696133105666495
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 2,
+      "weight": -0.1970075239610679
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 2,
+      "weight": 0.1566593285567005
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.15623740743088355
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 2,
+      "weight": 0.2753511871992951
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 2,
+      "weight": -0.39191934184876026
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 2,
+      "weight": 0.17138696381720275
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-01-DEGC.PV",
+      "lag": 3,
+      "weight": 0.14459126298279046
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.1814497928123578
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 3,
+      "weight": 0.31158561706944865
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 3,
+      "weight": -0.22343647460907473
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 3,
+      "weight": 0.17583511885232875
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 3,
+      "weight": 0.6413247598895055
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": -0.8898359771118791
+    },
+    {
+      "target": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 3,
+      "weight": 0.43732163827755
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 0.396920999049842
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -0.2898093628726225
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": 2.4197610982632725
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": 1.1700096055295095
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": -0.339164742322689
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": 0.6220159063341141
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": -0.6821265907676366
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 2,
+      "weight": -0.25326457460099494
+    },
+    {
+      "target": "BATCH-DUTY-21-PCT.PV",
+      "source": "BATCH-JACKET_TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": -1.856593155558014
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 0,
+      "weight": 3.8602785663163504
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 0,
+      "weight": -2.5195300998778776
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-CONVERSION-21-PCT.PV",
+      "lag": 0,
+      "weight": -0.4417651348256914
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 0,
+      "weight": -0.5975607880976855
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": -0.7516777592654227
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": 0.9716549435519563
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 1,
+      "weight": 1.0546829409805907
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 1,
+      "weight": -0.7480330911071811
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 2,
+      "weight": -1.165577877023805
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 2,
+      "weight": 0.42010585781952847
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 3,
+      "weight": -3.0800689692947976
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-TEMPERATURE-21-DEGC.PV",
+      "lag": 3,
+      "weight": 1.2401659688130693
+    },
+    {
+      "target": "BATCH-FEED_VALVE-21-PCT.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 3,
+      "weight": 0.4850122700807041
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": -0.16423230584642212
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 0,
+      "weight": -0.08491728375714168
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": 0.13847467149086715
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 0,
+      "weight": -0.08619908327014775
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-DUTY-21-PCT.PV",
+      "lag": 0,
+      "weight": 0.23818068308885773
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "lag": 0,
+      "weight": 0.6544909557718928
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 1,
+      "weight": 0.06588954601058274
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": -0.10220883930085385
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": 0.11484006584925414
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 1,
+      "weight": -0.07595999107549962
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 2,
+      "weight": 0.08163463486371747
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 2,
+      "weight": 0.07686051955931383
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.10475673658960441
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.11073865849426481
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 3,
+      "weight": 0.10038058842334069
+    },
+    {
+      "target": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 3,
+      "weight": -0.1356512032297848
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 0,
+      "weight": 0.1688414236943937
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 0,
+      "weight": -0.15578970247832333
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-CHARGE-21-PCT.PV",
+      "lag": 0,
+      "weight": 0.11538789262976164
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 0,
+      "weight": 1.0821833809992967
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-TEMPERATURE-11-DEGC.PV",
+      "lag": 1,
+      "weight": 0.1119812873408052
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 1,
+      "weight": -0.13853605026207674
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-PHASE-21.PV",
+      "lag": 1,
+      "weight": -0.10871182098929463
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-21-RPM.PV",
+      "lag": 1,
+      "weight": 0.14271801824620825
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 2,
+      "weight": -0.13064201919204183
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-CHARGE-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.1140757779440772
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-DUTY-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.132254207981047
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-FEED_VALVE-11-PCT.PV",
+      "lag": 3,
+      "weight": -0.1505104808676389
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-AGITATOR_SPEED-11-RPM.PV",
+      "lag": 3,
+      "weight": -0.1198572680093171
+    },
+    {
+      "target": "BATCH-AGITATOR_POWER-21-KW.PV",
+      "source": "BATCH-AGITATOR_POWER-11-KW.PV",
+      "lag": 3,
+      "weight": 0.2096151430603298
+    }
+  ],
+  "found": 26,
+  "declared": 39,
+  "invented": 183
+}

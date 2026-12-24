@@ -1,0 +1,511 @@
+{
+  "family": "batch_mix",
+  "seed": 775015,
+  "plant_id": "batch-mix-775015",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "R.SI.101",
+      "source": "R.WI.101",
+      "lag": 0,
+      "weight": -0.21721582274418832
+    },
+    {
+      "target": "R.SI.101",
+      "source": "R.QT.101",
+      "lag": 0,
+      "weight": 0.9748532273402581
+    },
+    {
+      "target": "R.SI.101",
+      "source": "R.FE.101",
+      "lag": 0,
+      "weight": 0.23038174188674668
+    },
+    {
+      "target": "R.SI.101",
+      "source": "R.SC.101",
+      "lag": 0,
+      "weight": 0.6571127909114584
+    },
+    {
+      "target": "R.SI.101",
+      "source": "R.JI.101",
+      "lag": 0,
+      "weight": -0.5628956808949062
+    },
+    {
+      "target": "R.SI.101",
+      "source": "R.WI.101",
+      "lag": 1,
+      "weight": 0.40483915849805446
+    },
+    {
+      "target": "R.SI.101",
+      "source": "R.TT.101",
+      "lag": 1,
+      "weight": -0.10757495340178444
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.SI.101",
+      "lag": 0,
+      "weight": 0.3609502289510899
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.TT.101",
+      "lag": 0,
+      "weight": 0.2027349502016005
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.QT.101",
+      "lag": 0,
+      "weight": -0.2147539821743787
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.TJ.101",
+      "lag": 0,
+      "weight": 0.05224588824883531
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.SC.101",
+      "lag": 0,
+      "weight": 0.32043063013721895
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.JI.101",
+      "lag": 0,
+      "weight": -0.19293072012345638
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.SI.101",
+      "lag": 1,
+      "weight": -0.11340828737799914
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.TT.101",
+      "lag": 1,
+      "weight": 0.16627252979950757
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.QT.101",
+      "lag": 1,
+      "weight": 0.11461248931055835
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.TJ.101",
+      "lag": 1,
+      "weight": 0.1056347403086426
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.FE.101",
+      "lag": 1,
+      "weight": 0.3932670695674293
+    },
+    {
+      "target": "R.WI.101",
+      "source": "R.SC.101",
+      "lag": 1,
+      "weight": 0.23737215382109492
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.SI.101",
+      "lag": 0,
+      "weight": -0.17706819397997314
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.WI.101",
+      "lag": 0,
+      "weight": 0.049635224837190475
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.QT.101",
+      "lag": 0,
+      "weight": 0.41556834956973604
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.TJ.101",
+      "lag": 0,
+      "weight": 0.1040962498593054
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.YC.101",
+      "lag": 0,
+      "weight": -0.18969088975346457
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.SC.101",
+      "lag": 0,
+      "weight": -0.15103832753992322
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.JI.101",
+      "lag": 0,
+      "weight": 0.47181338172940984
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.SI.101",
+      "lag": 1,
+      "weight": 0.27410869167558616
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.WI.101",
+      "lag": 1,
+      "weight": 0.17273334495929776
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.QT.101",
+      "lag": 1,
+      "weight": -0.3266783516418534
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.TJ.101",
+      "lag": 1,
+      "weight": 0.2610079995592442
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.YC.101",
+      "lag": 1,
+      "weight": -0.34092504828868203
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.FE.101",
+      "lag": 1,
+      "weight": -0.06290235481486553
+    },
+    {
+      "target": "R.TT.101",
+      "source": "R.SC.101",
+      "lag": 1,
+      "weight": 0.2973122607396199
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.SI.101",
+      "lag": 0,
+      "weight": 0.7170907912862943
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.TT.101",
+      "lag": 0,
+      "weight": -0.10970384994369424
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.FE.101",
+      "lag": 0,
+      "weight": -0.1719280572032701
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.SC.101",
+      "lag": 0,
+      "weight": -0.6439164152526522
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.JI.101",
+      "lag": 0,
+      "weight": 0.5268643679204186
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.SI.101",
+      "lag": 1,
+      "weight": 0.1128064199184974
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.TT.101",
+      "lag": 1,
+      "weight": 0.38432399367257325
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.TJ.101",
+      "lag": 1,
+      "weight": -0.11397596585436
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.SC.101",
+      "lag": 1,
+      "weight": -0.15023673768647888
+    },
+    {
+      "target": "R.QT.101",
+      "source": "R.JI.101",
+      "lag": 1,
+      "weight": 0.12620343318967414
+    },
+    {
+      "target": "R.TJ.101",
+      "source": "R.YC.101",
+      "lag": 0,
+      "weight": 0.7808136019333233
+    },
+    {
+      "target": "R.TJ.101",
+      "source": "R.TT.101",
+      "lag": 1,
+      "weight": 0.12893428233325266
+    },
+    {
+      "target": "R.TJ.101",
+      "source": "R.YC.101",
+      "lag": 1,
+      "weight": 0.2139558248270607
+    },
+    {
+      "target": "R.TJ.101",
+      "source": "R.SC.101",
+      "lag": 1,
+      "weight": 0.16952023272640857
+    },
+    {
+      "target": "R.YC.101",
+      "source": "R.TJ.101",
+      "lag": 0,
+      "weight": 1.22415559796285
+    },
+    {
+      "target": "R.YC.101",
+      "source": "R.TJ.101",
+      "lag": 1,
+      "weight": -0.5219771321524174
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.SI.101",
+      "lag": 0,
+      "weight": 0.5486421223160931
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.WI.101",
+      "lag": 0,
+      "weight": 2.543453136932124
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.QT.101",
+      "lag": 0,
+      "weight": -0.5696908370643733
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.SC.101",
+      "lag": 0,
+      "weight": -2.243811988309121
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.JI.101",
+      "lag": 0,
+      "weight": 1.6248914766955196
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.SI.101",
+      "lag": 1,
+      "weight": 1.504396664737138
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.WI.101",
+      "lag": 1,
+      "weight": -2.1174716822835786
+    },
+    {
+      "target": "R.FE.101",
+      "source": "R.QT.101",
+      "lag": 1,
+      "weight": -1.3380755766321544
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.SI.101",
+      "lag": 0,
+      "weight": 0.12399647718161884
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.QT.101",
+      "lag": 0,
+      "weight": -0.1675058781598768
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.FE.101",
+      "lag": 0,
+      "weight": -0.19512633612438138
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.JI.101",
+      "lag": 0,
+      "weight": 0.7486576931357918
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.SI.101",
+      "lag": 1,
+      "weight": 0.45935566327130356
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.QT.101",
+      "lag": 1,
+      "weight": -0.4692761013081808
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.TJ.101",
+      "lag": 1,
+      "weight": 0.11819198005867448
+    },
+    {
+      "target": "R.SC.101",
+      "source": "R.JI.101",
+      "lag": 1,
+      "weight": -0.07836669062287765
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.SI.101",
+      "lag": 0,
+      "weight": -0.16238926263474465
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.WI.101",
+      "lag": 0,
+      "weight": 0.28709345800865294
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.TT.101",
+      "lag": 0,
+      "weight": 0.19756699823070661
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.QT.101",
+      "lag": 0,
+      "weight": 0.1914306208010417
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.FE.101",
+      "lag": 0,
+      "weight": 0.19613576149602474
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.SC.101",
+      "lag": 0,
+      "weight": 1.0548182115194058
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.SI.101",
+      "lag": 1,
+      "weight": -0.6472237185117375
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.WI.101",
+      "lag": 1,
+      "weight": -0.3426716214823495
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.QT.101",
+      "lag": 1,
+      "weight": 0.6892107094227898
+    },
+    {
+      "target": "R.JI.101",
+      "source": "R.TJ.101",
+      "lag": 1,
+      "weight": -0.11688641842702516
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "R.JI.101",
+      "drivers": [
+        "R.QT.101",
+        "R.SC.101",
+        "R.WI.101"
+      ]
+    },
+    {
+      "driven": "R.QT.101",
+      "drivers": [
+        "R.TT.101"
+      ]
+    },
+    {
+      "driven": "R.TJ.101",
+      "drivers": [
+        "R.YC.101"
+      ]
+    },
+    {
+      "driven": "R.TT.101",
+      "drivers": [
+        "R.QT.101",
+        "R.TJ.101",
+        "R.WI.101"
+      ]
+    },
+    {
+      "driven": "R.WI.101",
+      "drivers": [
+        "R.FE.101",
+        "R.SI.101"
+      ]
+    },
+    {
+      "driven": "R.YC.101",
+      "drivers": [
+        "R.TC.101",
+        "R.TJ.101",
+        "R.TT.101"
+      ]
+    }
+  ],
+  "declared": 13,
+  "found": 11,
+  "invented": 37,
+  "no_ground_truth": false
+}

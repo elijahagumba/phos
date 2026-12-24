@@ -285,7 +285,7 @@ def self_test(workspace: Path) -> int:
 
 
 def render(reports: Sequence[EvaluationReport]) -> str:
-    """Render reports as a markdown table, in the shape PROGRESS.md uses."""
+    """Render reports as a markdown table."""
     header = (
         "| Corpus | Detector | Alerts | Recall | FPs | FP/normal-hr | Precision | ECE |\n"
         "| --- | --- | --- | --- | --- | --- | --- | --- |"

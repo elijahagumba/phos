@@ -1,0 +1,754 @@
+{
+  "family": "batch_mix",
+  "seed": 775005,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "phase_101.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 0,
+      "weight": 1.099884035236503
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 0,
+      "weight": 0.13100877553408685
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "feed_valve_101_pct.PV",
+      "lag": 0,
+      "weight": 0.18584647086391487
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 0,
+      "weight": 0.7157481394656658
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 0,
+      "weight": -0.8593145628475917
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 1,
+      "weight": -0.25357400233807903
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 1,
+      "weight": 0.5740106574456919
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 1,
+      "weight": -0.30468275250599974
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 2,
+      "weight": -0.19937701148436784
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 2,
+      "weight": 0.4981158479663116
+    },
+    {
+      "target": "phase_101.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 2,
+      "weight": -0.2452514184002056
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 0,
+      "weight": 0.27729938506392765
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 0,
+      "weight": 0.43845829086004917
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 0,
+      "weight": 0.6445227252728768
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 0,
+      "weight": -0.3464274167939626
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 1,
+      "weight": 0.31215625213583553
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 1,
+      "weight": -0.14091976347105756
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 1,
+      "weight": 0.4379613118585102
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 1,
+      "weight": -0.36186312346820204
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 2,
+      "weight": 0.17568516702932474
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 2,
+      "weight": -0.28752499226532413
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 2,
+      "weight": 0.2708249704211288
+    },
+    {
+      "target": "charge_101_pct.PV",
+      "source": "feed_valve_101_pct.PV",
+      "lag": 2,
+      "weight": 0.3099098426389739
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 0,
+      "weight": 0.10488104963332166
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 0,
+      "weight": 0.18490753292402462
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 0,
+      "weight": 0.12903009459966627
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 0,
+      "weight": -0.5055535545119666
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 0,
+      "weight": 0.3383378212383645
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 0,
+      "weight": 0.13533260531564054
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "phase_101.PV",
+      "lag": 1,
+      "weight": 0.16022957407373886
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 1,
+      "weight": 0.07413448912343341
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 1,
+      "weight": -0.17938057870528887
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 1,
+      "weight": 0.25563226627635105
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 1,
+      "weight": -0.45589406462997945
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 1,
+      "weight": 0.3154479647491195
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "phase_101.PV",
+      "lag": 2,
+      "weight": 0.13996398010026853
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 2,
+      "weight": 0.08825985085380572
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 2,
+      "weight": -0.16912922637621697
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 2,
+      "weight": 0.4223531011602841
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 2,
+      "weight": -0.31175317444159334
+    },
+    {
+      "target": "temperature_101_degC.PV",
+      "source": "feed_valve_101_pct.PV",
+      "lag": 2,
+      "weight": -0.058452536544205236
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 0,
+      "weight": 0.6286128514401658
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 0,
+      "weight": -0.08857168075351324
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 0,
+      "weight": -0.11866542387094652
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "feed_valve_101_pct.PV",
+      "lag": 0,
+      "weight": -0.13574305588619207
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 0,
+      "weight": -0.6621860433806708
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 0,
+      "weight": 0.6988876577323239
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 1,
+      "weight": 0.1167035713319068
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 1,
+      "weight": 0.26569904426610474
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 1,
+      "weight": -0.5658619144207477
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 1,
+      "weight": 0.29994765114628674
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 2,
+      "weight": 0.08033581156139327
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 2,
+      "weight": 0.13010437304679273
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 2,
+      "weight": 0.20515382493043566
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 2,
+      "weight": -0.46975975475862725
+    },
+    {
+      "target": "conversion_101_pct.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 2,
+      "weight": 0.23400212157941525
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 0,
+      "weight": 0.610752746343082
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 0,
+      "weight": 0.37331703944974
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 0,
+      "weight": -0.12062346071928454
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "phase_101.PV",
+      "lag": 1,
+      "weight": -0.10971346626644016
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 1,
+      "weight": 0.23304949887136087
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 1,
+      "weight": 0.12336976188532615
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 1,
+      "weight": 0.3878697537787679
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 1,
+      "weight": -0.12143045500796225
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 1,
+      "weight": -0.13287910955559296
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "phase_101.PV",
+      "lag": 2,
+      "weight": -0.14569192069489229
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 2,
+      "weight": -0.19674383571479034
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 2,
+      "weight": 0.17406043862992476
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 2,
+      "weight": 0.31162256254153853
+    },
+    {
+      "target": "jacket_temperature_101_degC.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 2,
+      "weight": -0.09370144896635209
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 0,
+      "weight": 1.0043175399031439
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 0,
+      "weight": 0.7755763419464473
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 1,
+      "weight": 0.12986791820314836
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 1,
+      "weight": -0.16304915045158938
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 1,
+      "weight": -0.13626401299594193
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 1,
+      "weight": -0.2312103097494307
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 2,
+      "weight": -0.18176353706870182
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 2,
+      "weight": -0.17055755062720965
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 2,
+      "weight": 0.22563188798374645
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 2,
+      "weight": -0.48389718431500095
+    },
+    {
+      "target": "duty_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 2,
+      "weight": -0.11678454861785112
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 0,
+      "weight": 0.5107387718246126
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 0,
+      "weight": 2.923348618815811
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 0,
+      "weight": -0.599484123088395
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 0,
+      "weight": -0.9210378119460555
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 0,
+      "weight": -1.7039181526968992
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 0,
+      "weight": 2.2273022276674395
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 1,
+      "weight": 1.2981775298124685
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 1,
+      "weight": -0.3774108592400279
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 1,
+      "weight": -1.3862035239193844
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 1,
+      "weight": 0.3853825556852279
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 1,
+      "weight": -1.195628676897515
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 1,
+      "weight": 0.8100822441177945
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "phase_101.PV",
+      "lag": 2,
+      "weight": 0.5453396392582861
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 2,
+      "weight": -2.353431900641875
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 2,
+      "weight": -0.46511897559939214
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 2,
+      "weight": -0.6822277698856659
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "jacket_temperature_101_degC.PV",
+      "lag": 2,
+      "weight": 0.3531413155627496
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 2,
+      "weight": 0.4617332505052517
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 2,
+      "weight": -1.1693987135162558
+    },
+    {
+      "target": "feed_valve_101_pct.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 2,
+      "weight": 0.3785393527479079
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "phase_101.PV",
+      "lag": 0,
+      "weight": 0.08525482634409526
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 0,
+      "weight": -0.1309689976404103
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 0,
+      "weight": 0.38575161933761204
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "feed_valve_101_pct.PV",
+      "lag": 0,
+      "weight": -0.08254666584036713
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "agitator_power_101_kW.PV",
+      "lag": 0,
+      "weight": 0.564466063462784
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "phase_101.PV",
+      "lag": 1,
+      "weight": 0.16949427228968653
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 1,
+      "weight": -0.18610148748729874
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "phase_101.PV",
+      "lag": 2,
+      "weight": 0.08032941327032565
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "temperature_101_degC.PV",
+      "lag": 2,
+      "weight": 0.05718778835543168
+    },
+    {
+      "target": "agitator_speed_101_rpm.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 2,
+      "weight": -0.12347608858743184
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "phase_101.PV",
+      "lag": 0,
+      "weight": -0.1622375828548853
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 0,
+      "weight": 0.12878596853156066
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 0,
+      "weight": 0.20810957802148367
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "feed_valve_101_pct.PV",
+      "lag": 0,
+      "weight": 0.16461754000598303
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 0,
+      "weight": 0.848265118745453
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "phase_101.PV",
+      "lag": 1,
+      "weight": -0.4120925346341409
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 1,
+      "weight": 0.45795751637756393
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 1,
+      "weight": -0.23649833265381565
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 1,
+      "weight": 0.2998426432827822
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "charge_101_pct.PV",
+      "lag": 2,
+      "weight": -0.12668914323804933
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "conversion_101_pct.PV",
+      "lag": 2,
+      "weight": 0.08631821167464422
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "duty_101_pct.PV",
+      "lag": 2,
+      "weight": -0.13467195505775253
+    },
+    {
+      "target": "agitator_power_101_kW.PV",
+      "source": "agitator_speed_101_rpm.PV",
+      "lag": 2,
+      "weight": 0.21374313195024502
+    }
+  ],
+  "found": 12,
+  "declared": 13,
+  "invented": 46
+}

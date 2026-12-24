@@ -55,6 +55,7 @@ from phos.synth.process import (
     first_order,
     square_law_flow,
 )
+from phos.synth.process_fault import ProcessFault
 from phos.synth.realism import RealismProfile
 from phos.synth.templates import register_template
 
@@ -133,6 +134,7 @@ class HeatedChainPlant(Plant):
         commands: CommandSource | None = None,
         realism: RealismProfile | None = None,
         plant_spec: PlantSpec | None = None,
+        process_faults: Sequence[ProcessFault] | None = None,
     ) -> None:
         """Build the chain and both sets of loops for one run.
 
@@ -141,6 +143,7 @@ class HeatedChainPlant(Plant):
             commands: Who writes over the control network, or ``None``.
             realism: Ordinary trouble to apply, or ``None`` for a quiet profile.
             plant_spec: The plant to build. Required: this is a process, not a plant.
+            process_faults: Process faults that change the physics, or ``None`` for none.
 
         Raises:
             ValueError: If no spec is given.
@@ -190,7 +193,7 @@ class HeatedChainPlant(Plant):
                 self._duty_bias[here] = plant_spec.controller(
                     temperature_loop_id(train, stage)
                 ).bias
-        super().__init__(spec, commands=commands, realism=realism)
+        super().__init__(spec, commands=commands, realism=realism, process_faults=process_faults)
 
     @property
     def description(self) -> PlantDescription:
@@ -289,9 +292,10 @@ class HeatedChainPlant(Plant):
             inlet = feed
             for stage in range(self._stages):
                 out = flows[stage + 1] if stage + 1 < self._stages else share
+                leak = self.leak_share(self._tag(LEVEL, train, stage)) * self._max_pump_flow_m3ph
                 level = accumulate(
                     state[self._tag(LEVEL, train, stage)],
-                    rate_per_second=(flows[stage] - out) / self._tank_area_m2 / 3600.0,
+                    rate_per_second=(flows[stage] - out - leak) / self._tank_area_m2 / 3600.0,
                     dt_seconds=dt_seconds,
                     low=0.0,
                     high=self._level_span_m,
@@ -302,6 +306,7 @@ class HeatedChainPlant(Plant):
                     inlet=inlet,
                     flow=flows[stage],
                     duty=actuators[self._tag(DUTY, train, stage)],
+                    duty_tag=self._tag(DUTY, train, stage),
                     ambient=ambient,
                     dt_seconds=dt_seconds,
                 )
@@ -384,6 +389,7 @@ class HeatedChainPlant(Plant):
         inlet: float,
         flow: float,
         duty: float,
+        duty_tag: str,
         ambient: float,
         dt_seconds: float,
     ) -> float:
@@ -401,7 +407,9 @@ class HeatedChainPlant(Plant):
             dt_seconds=dt_seconds,
             tau_seconds=capacity / flow_capacity,
         )
-        heater_kw = clamp(duty, 0.0, 100.0) / 100.0 * self._heater_rated_kw
+        heater_kw = (
+            clamp(duty, 0.0, 100.0) / 100.0 * self._heater_rated_kw * self.heat_factor(duty_tag)
+        )
         loss_kw = self._ua_kw_per_k * (previous - ambient)
         return clamp(
             after_flow + (heater_kw - loss_kw) * dt_seconds / capacity,
@@ -421,7 +429,7 @@ class HeatedChainPlant(Plant):
         commanded = square_law_flow(
             clamp(actuators[self._tag(PUMP_SPEED, train, stage)], 0.0, 100.0),
             self._max_pump_flow_m3ph,
-        )
+        ) * self.wear_factor(self._tag(PUMP_SPEED, train, stage))
         previous = state[flow_state_key(train, stage)]
         reached: float = previous + (commanded - previous) * min(1.0, dt_seconds / self._flow_tau_s)
         return reached

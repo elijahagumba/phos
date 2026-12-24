@@ -1,0 +1,1441 @@
+{
+  "family": "level_flow",
+  "seed": 771016,
+  "plant_id": "level-flow-8256675722910478280",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2
+  ],
+  "edges": [
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.16503478051100823
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": -0.29021447005030343
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.09755744752923567
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": -0.29888988752866547
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": 0.07662592200046726
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.13644345622648998
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": -0.09512732555340214
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": -0.36240451692305026
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": 0.06493535103253346
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.11148392834420294
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.0552628881271193
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": 0.10497255997328246
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.1383367547661272
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": -0.37327736359520897
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": 0.06664234478938567
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.07312169871672766
+    },
+    {
+      "target": "WTW.LEVEL.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 2,
+      "weight": -0.08101322760750976
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": 0.274038498088178
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": -0.13962407858891235
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": -0.10626203564506964
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 1,
+      "weight": -0.09160532790714437
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": 0.3448504287168909
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 1,
+      "weight": 0.09422102409133067
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": 0.11978922423601368
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": -0.12565705229306953
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": -0.09088198164491938
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 2,
+      "weight": -0.07738269055661598
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": 0.6330259073165969
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": -0.07344248869747638
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": -0.1397059456124864
+    },
+    {
+      "target": "WTW.INFLOW.01.M3PH_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.08577621300523786
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 0,
+      "weight": -0.038370502261716906
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.335344254041483
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 0,
+      "weight": -0.06731095385785114
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 0,
+      "weight": 0.0613942832040004
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.1052505873317919
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": -0.2677216506838308
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": 0.197097044887554
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": 0.16583343355894378
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 1,
+      "weight": -0.09453090885063813
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.1737285785167204
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 1,
+      "weight": 0.06535679932924954
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": -0.21319894261613295
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": 0.2211543347411528
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": 0.17177211998445902
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 2,
+      "weight": -0.0690507711244608
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.04607943451061376
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.07837282414272917
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": -0.1409429044453322
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": 0.21959612817699772
+    },
+    {
+      "target": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.09839693215577287
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.31780038559329116
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": 0.7124608681195932
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 0,
+      "weight": -0.28588695900863725
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.4315925402437549
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": 0.4606127013739161
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.3780669946138767
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": -0.23388646485903175
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": -0.14364491328805779
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 1,
+      "weight": -0.31911617224169186
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 1,
+      "weight": -0.3999968596847518
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": 0.42908483729786195
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.12822659960499616
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": -0.25646145263270853
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.19330678689902286
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": -1.0360526310196512
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 2,
+      "weight": -0.19786402334679737
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.40001291547989404
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": 0.11153674311499587
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": 0.38623961492364456
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 2,
+      "weight": -0.5080569362548886
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.11492925707332997
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": 0.2937320275320347
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.6184923078113974
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.1497159465872288
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": -0.11638698044578924
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.13713645798963467
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": 0.1473245008573923
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 1,
+      "weight": -0.36946788389369156
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": 0.288413233282545
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": -0.10572841581211549
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": -0.15500516789786026
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.2813622701945604
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": -0.09629329561375755
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 2,
+      "weight": -0.11634153585655296
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.09194330401990189
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": 0.5782503192715813
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": -0.1163821328460803
+    },
+    {
+      "target": "WTW.LEVEL.02.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 2,
+      "weight": -0.09358103011579375
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 0,
+      "weight": -0.06610925977499484
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.08179270553613388
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": 0.1108634391673693
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 0,
+      "weight": -0.06731213899535991
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": 0.06237933996199624
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": 0.07108573076139572
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.16171346565573766
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": 0.05534299449281194
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 1,
+      "weight": -0.20667425450622323
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": 0.22813548963721916
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": 0.07188736612159095
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 1,
+      "weight": -0.09234772986550698
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 2,
+      "weight": 0.05877571825207279
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.07354976477362972
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": -0.060268470183585325
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 2,
+      "weight": -0.043136828033794185
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 2,
+      "weight": -0.177752332235901
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": 0.42851598786609685
+    },
+    {
+      "target": "WTW.INFLOW.02.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": 0.05490235428699793
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 0,
+      "weight": -0.1531598329196444
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.09809496131947913
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": -0.24630907039558478
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 0,
+      "weight": -0.0357085190161337
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 0,
+      "weight": 0.08057843314869645
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.2803392654166556
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": 0.08690924245264435
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.16881975269081012
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": 0.03587526353954943
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 1,
+      "weight": -0.16874439683838352
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.0659109926502198
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": -0.1734811737114452
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 1,
+      "weight": -0.045624596953916075
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.12394858547322359
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": 0.09288338244519856
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.07967742749588629
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": 0.04458070952504778
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 2,
+      "weight": -0.18932942038555567
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": -0.07721787765758986
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 2,
+      "weight": 0.12664357317286604
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.056312578582980916
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": 0.10560282493119183
+    },
+    {
+      "target": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 2,
+      "weight": -0.03041731687141147
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.02.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.03.M_VAL",
+      "lag": 0,
+      "weight": 0.24992450861371296
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.02.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.03.M_VAL",
+      "lag": 1,
+      "weight": 0.2499245086137278
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.02.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.03.M_VAL",
+      "lag": 2,
+      "weight": 0.24992450861382057
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 0,
+      "weight": 0.05552803709119395
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.28216635439765836
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": 0.299329760673991
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 0,
+      "weight": 0.09540089076087536
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": 0.22627143085535184
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": -0.2043184387574034
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 1,
+      "weight": 0.0758065865292856
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 1,
+      "weight": -0.12814037178300264
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": 0.34500690011184526
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.06382973126826848
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": 0.19472172456572936
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.08465628739426555
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": -0.18007518410623424
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 2,
+      "weight": 0.08497254979772545
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.09653033783209751
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": 0.4041278306887349
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.22148211917826174
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": 0.14429454423843258
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.15082340146113693
+    },
+    {
+      "target": "WTW.LEVEL.03.M_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 2,
+      "weight": -0.14046782899140212
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 0,
+      "weight": 0.17609505405974596
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.04085923832116142
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": 0.11461216929821985
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 0,
+      "weight": -0.053829818322482126
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.2754527156315337
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": 0.21824741447057583
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": 0.141745634627945
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 0,
+      "weight": 0.2130693909891962
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 1,
+      "weight": 0.16548403540376444
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": -0.10463557311802517
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 1,
+      "weight": 0.05115486702122201
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 1,
+      "weight": -0.04667269364336167
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 1,
+      "weight": -0.20798213477518737
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": 0.326680342410871
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": 0.10940011650472208
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": 0.2785704088160479
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 2,
+      "weight": 0.19076513655742558
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.07062813257342082
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": -0.27792065110091685
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 2,
+      "weight": -0.04598544066972524
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.04597752799792377
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": 0.3475392295124868
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": 0.057669763018726415
+    },
+    {
+      "target": "WTW.INFLOW.03.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 2,
+      "weight": 0.3262594141694074
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 0,
+      "weight": -0.07085051195307607
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.1479094404574656
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": 0.21388954191811343
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 0,
+      "weight": 0.049887054713155146
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 0,
+      "weight": -0.10406311033530405
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": 0.07840528176593028
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": -0.18314493203610088
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 0,
+      "weight": 0.2701243739456884
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 1,
+      "weight": -0.06441652717956448
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": 0.30361362954861415
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 1,
+      "weight": -0.06923722223738613
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": -0.4128198540783469
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.2380883294342668
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": 0.3172778969417484
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 2,
+      "weight": -0.11147638190279453
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 2,
+      "weight": -0.051222278669084374
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.0833278999252636
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": -0.1622175537622155
+    },
+    {
+      "target": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.18340002093164065
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.03.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.02.M_VAL",
+      "lag": 0,
+      "weight": 0.24992450861373514
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.03.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.02.M_VAL",
+      "lag": 1,
+      "weight": 0.24992450861366947
+    },
+    {
+      "target": "WTW.LEVEL_SETPOINT.03.M_VAL",
+      "source": "WTW.LEVEL_SETPOINT.02.M_VAL",
+      "lag": 2,
+      "weight": 0.24992450861381885
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 0,
+      "weight": -0.43252110648925485
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 0,
+      "weight": -0.4032624437306812
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 0,
+      "weight": -0.1405418177180304
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 0,
+      "weight": 0.1585511028924014
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.09955193303056305
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 0,
+      "weight": -0.4191540007948443
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 0,
+      "weight": -0.09669101076899186
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 0,
+      "weight": -0.10344798920717621
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 1,
+      "weight": -0.16108543509808138
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.5385393279473581
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 1,
+      "weight": -0.44164920111551953
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 1,
+      "weight": 0.383667426276346
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 1,
+      "weight": 0.08050532674201709
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 1,
+      "weight": -0.11374841158169653
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 1,
+      "weight": -0.213882814150268
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 1,
+      "weight": -0.2986488389183745
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 1,
+      "weight": 0.18868295223202824
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "lag": 1,
+      "weight": -0.24373808142354092
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.01.M_VAL",
+      "lag": 2,
+      "weight": -0.462518037259689
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.01.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.2854976563326206
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "lag": 2,
+      "weight": -0.11350208433734937
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "lag": 2,
+      "weight": -0.1325301078463221
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.02.M_VAL",
+      "lag": 2,
+      "weight": -0.7141573116142553
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.02.M3PH_VAL",
+      "lag": 2,
+      "weight": 0.339663735551599
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "lag": 2,
+      "weight": -0.112278097233872
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.LEVEL.03.M_VAL",
+      "lag": 2,
+      "weight": 0.17989887980450459
+    },
+    {
+      "target": "WTW.OUTFLOW.04.M3PH_VAL",
+      "source": "WTW.INFLOW.03.M3PH_VAL",
+      "lag": 2,
+      "weight": -0.12089885123594227
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "WTW.INFLOW.01.M3PH_VAL",
+      "drivers": [
+        "WTW.PUMP_SPEED.01.PCT_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.INFLOW.02.M3PH_VAL",
+      "drivers": [
+        "WTW.PUMP_SPEED.02.PCT_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.INFLOW.03.M3PH_VAL",
+      "drivers": [
+        "WTW.PUMP_SPEED.03.PCT_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.LEVEL.01.M_VAL",
+      "drivers": [
+        "WTW.INFLOW.01.M3PH_VAL",
+        "WTW.INFLOW.02.M3PH_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.LEVEL.02.M_VAL",
+      "drivers": [
+        "WTW.INFLOW.02.M3PH_VAL",
+        "WTW.INFLOW.03.M3PH_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.LEVEL.03.M_VAL",
+      "drivers": [
+        "WTW.INFLOW.03.M3PH_VAL",
+        "WTW.OUTFLOW.04.M3PH_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.PUMP_SPEED.01.PCT_VAL",
+      "drivers": [
+        "WTW.LEVEL.01.M_VAL",
+        "WTW.LEVEL_SETPOINT.01.M_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.PUMP_SPEED.02.PCT_VAL",
+      "drivers": [
+        "WTW.LEVEL.02.M_VAL",
+        "WTW.LEVEL_SETPOINT.02.M_VAL"
+      ]
+    },
+    {
+      "driven": "WTW.PUMP_SPEED.03.PCT_VAL",
+      "drivers": [
+        "WTW.LEVEL.03.M_VAL",
+        "WTW.LEVEL_SETPOINT.03.M_VAL"
+      ]
+    }
+  ],
+  "declared": 15,
+  "found": 12,
+  "invented": 83,
+  "no_ground_truth": false
+}

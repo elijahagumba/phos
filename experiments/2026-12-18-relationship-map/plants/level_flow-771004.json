@@ -1,0 +1,4138 @@
+{
+  "family": "level_flow",
+  "seed": 771004,
+  "plant_id": "level-flow-771004",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": -0.1017814657952555
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": 0.08886712716996023
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.3308345393149008
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_level_301_m",
+      "lag": 0,
+      "weight": 0.05172321595186857
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 0,
+      "weight": -0.050846698602272825
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.15318635009335285
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 0,
+      "weight": -0.05730840766081042
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": -0.38394160833303304
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_level_102_m",
+      "lag": 0,
+      "weight": 0.2031025957605542
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": 0.04502781790173635
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.28210206056429205
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 0,
+      "weight": -0.040712398045146835
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.05078171586703647
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.15778196225174587
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 0,
+      "weight": 0.1524012499663773
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.07803226644010519
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": 0.04573332594749216
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.20987828352062665
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.08005804660696093
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": -0.16453358670685664
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.29467006943204055
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.05736325316044725
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.27163877129500047
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": -0.07431619353421896
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.09088819480547025
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_inflow_302_m3ph",
+      "lag": 1,
+      "weight": 0.06339551100988212
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.05829516694477385
+    },
+    {
+      "target": "SITE_level_101_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 1,
+      "weight": 0.13525188313557182
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.573200724295314
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.10080458728887381
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.21790683327985344
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.07763088532993197
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": -0.13454648902602734
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": -0.11127457360999327
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.17638160598686944
+    },
+    {
+      "target": "SITE_inflow_101_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.0839343835617767
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": 0.06027990992466785
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.1782519637045078
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.09796072426369293
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.06264388584714552
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": -0.05197063562885018
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.3676575591592659
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.10762645376901699
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.039454133148147316
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": -0.08740708500987396
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": -0.20650053465188953
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.12098143748667901
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": 0.08493505601698427
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.052490532851711104
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.14667040060236278
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.05539872904426063
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.061169369932525544
+    },
+    {
+      "target": "SITE_pump_speed_101_pct",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": -0.040600586636517784
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": -0.27562523313740694
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.41274532417985993
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 2.0156824942959797
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.29970281409092236
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": -0.3255595992854767
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": -1.9115193326824729
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": -0.3535860961418066
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.525610023461831
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.6823224143212501
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": -0.6473570595694493
+    },
+    {
+      "target": "SITE_level_setpoint_101_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.6667863048414361
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": 0.14382132968825043
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.06795109147526905
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.33593241951439684
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.10077942667828486
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_301_m",
+      "lag": 0,
+      "weight": 0.0501050530190489
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 0,
+      "weight": 0.06946616738336153
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": -0.48995179549572826
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.30863587470431775
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.15119490544584904
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_202_m",
+      "lag": 0,
+      "weight": 0.10047776480645934
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 0,
+      "weight": 0.15507129749842724
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": -0.25364239332677296
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": -0.39957137082344757
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.27109699286823274
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.25713907709447775
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.07546678764681881
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": -0.12808034203102214
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": 0.11262370576546876
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": -0.13598096691720973
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": 0.15300235155243166
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 1,
+      "weight": 0.06633961915271079
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 1,
+      "weight": -0.1289735465914355
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.05836380296678031
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": 0.28070262993849016
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.10394027507538162
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.13679311190369586
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": -0.14465771683413176
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.09965158111657743
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_inflow_402_m3ph",
+      "lag": 1,
+      "weight": 0.10562425746257742
+    },
+    {
+      "target": "SITE_level_201_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": -0.13710294565468534
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.20963933284858063
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.5014442686082836
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 0,
+      "weight": 0.05232426661113298
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": -0.19521927933541838
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": -0.1455105457006508
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.40445612206814197
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": -0.062122810160195246
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.05376886721295149
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.09619965327048209
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.06332094906670802
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": -0.0682861889624969
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": -0.20931133356974657
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": -0.10248224782370952
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 1,
+      "weight": 0.06979115889487363
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": -0.14376219111459354
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.066907643280073
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.20335360015703063
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.13495196634608272
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 1,
+      "weight": -0.051323694721757615
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_inflow_402_m3ph",
+      "lag": 1,
+      "weight": -0.05458015230066458
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": 0.06215375128354085
+    },
+    {
+      "target": "SITE_inflow_201_m3ph",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 1,
+      "weight": 0.053381446440696895
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": -0.044064358386065185
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.0576310054378989
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": 0.048568065226659386
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": -0.09154670891906323
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.4354139209757109
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.11481557557038889
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.09014584895697487
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": -0.343520978295789
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.15568187247080986
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.08230975902100506
+    },
+    {
+      "target": "SITE_pump_speed_201_pct",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.05327403380808932
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 0,
+      "weight": 0.07690600046805322
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 0,
+      "weight": 0.07690600046799023
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 0,
+      "weight": 0.07690600046795157
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 0,
+      "weight": 0.0769060004679533
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 0,
+      "weight": 0.07690600046794906
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 0,
+      "weight": 0.07690600046796928
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 1,
+      "weight": 0.07690600046804107
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 1,
+      "weight": 0.07690600046804108
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 1,
+      "weight": 0.07690600046804107
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 1,
+      "weight": 0.07690600046804107
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 1,
+      "weight": 0.07690600046804108
+    },
+    {
+      "target": "SITE_level_setpoint_201_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 1,
+      "weight": 0.07690600046804105
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": 0.12851798885890117
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": -0.09521583057838412
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.3638097715655658
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": -0.1365621647354323
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": 0.08085873736003375
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": -0.16344105300948938
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.750783860898375
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 0,
+      "weight": -0.09004313964172261
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": -0.39577685880325364
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.3770425049463272
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.6994977631222702
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.34863249725400713
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": -0.29562714958155806
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.3786793748884688
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": -0.2493145822404826
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.49918715204275915
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": 0.1522769428857108
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.19177162211139306
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": -0.0787852213012533
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": 0.2790195190712636
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 1,
+      "weight": 0.21091813468364212
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 1,
+      "weight": -0.14898641995642176
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": -0.1569612498714238
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 1,
+      "weight": 0.15225018605639937
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.14325435034864697
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.3678807408749916
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 1,
+      "weight": -0.1496717106613801
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.28967220852768727
+    },
+    {
+      "target": "SITE_level_301_m",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": -0.1531059209416139
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": -0.09535436469032366
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.11071040188818954
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": 0.060100336251647186
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": 0.09610307614080206
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.1355684344352746
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.5338326624077626
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.15634069877566956
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": 0.12525140865392373
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": -0.08370539660540376
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 0,
+      "weight": -0.08990259748462612
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": -0.10210832129164028
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.2706687129181835
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_inflow_402_m3ph",
+      "lag": 0,
+      "weight": 0.07148643321808221
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": -0.06733018156580715
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.12183665048018151
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.07818705940762866
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": 0.100441144266854
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": -0.08904407854243969
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 1,
+      "weight": -0.06993916315129957
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.05613771712953941
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.11764219563750031
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": -0.079611051346611
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": -0.09180936656540785
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.07426480218220227
+    },
+    {
+      "target": "SITE_inflow_301_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.06315444183905632
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.09087665144339421
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": -0.23057373289371375
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.10740898101799969
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.702861189054477
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.07369979709739698
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": -0.3877927381872893
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": -0.08541909841414728
+    },
+    {
+      "target": "SITE_pump_speed_301_pct",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.269389934196897
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 0,
+      "weight": 0.07690600046800544
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 0,
+      "weight": 0.07690600046796962
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 0,
+      "weight": 0.07690600046796854
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 0,
+      "weight": 0.07690600046799209
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 0,
+      "weight": 0.07690600046800256
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 0,
+      "weight": 0.07690600046803403
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 1,
+      "weight": 0.07690600046802683
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 1,
+      "weight": 0.07690600046802681
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 1,
+      "weight": 0.0769060004680268
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 1,
+      "weight": 0.07690600046802684
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 1,
+      "weight": 0.07690600046802683
+    },
+    {
+      "target": "SITE_level_setpoint_301_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 1,
+      "weight": 0.07690600046802683
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": -0.21981712825717847
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.38947093196676147
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": 0.11117637983237665
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": 0.1054531173094762
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.3562686050731213
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.5106560127514712
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 0,
+      "weight": -0.0968044882874326
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.2162634008654993
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": -0.23969291785020716
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.38811706063178897
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_202_m",
+      "lag": 0,
+      "weight": -0.07953464161272049
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": -0.28376035840423053
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.5949783479779519
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": -0.6668415060109418
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 0,
+      "weight": -0.20004505182903012
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.4244092636851708
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.5135569944622458
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": -0.16376989126444283
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.0952413175600507
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": 0.18468105911363414
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.17962955247589704
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.1591995329480264
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 1,
+      "weight": -0.13972710622977633
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 1,
+      "weight": 0.26697037524407036
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.09619634091349653
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": 0.12063147521588218
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.5708001010748488
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": -0.17245585866456437
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 1,
+      "weight": -0.07613455907471439
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.1943359588589495
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.25909460182833594
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": 0.270983856856834
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": -0.2540844763408065
+    },
+    {
+      "target": "SITE_level_401_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": -0.1134950824630601
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": -0.21272697330512644
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.05515112021287733
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": 0.0485874152486924
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": -0.11109180650163218
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.054363292396751986
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_301_m",
+      "lag": 0,
+      "weight": -0.06808760716805627
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": -0.2519232861931675
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.4542037379249241
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 0,
+      "weight": 0.06302418451627334
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": -0.09436500726932692
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.26790798384889397
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": -0.09216870634395909
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 0,
+      "weight": -0.06290079451122736
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.2691134119951222
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.31699246296748856
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.13674642991050062
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.17755154785776103
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": -0.10240864260714191
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": -0.10414197186751299
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": -0.08986504148921484
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.12443493091259819
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 1,
+      "weight": 0.05567288989574245
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": -0.11453051712705603
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": 0.049545002960616584
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.23428968055295935
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 1,
+      "weight": -0.15693619451333504
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.05196442947286546
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.07603624572200376
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.11679142487886902
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": -0.06214888832130676
+    },
+    {
+      "target": "SITE_inflow_401_m3ph",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 1,
+      "weight": 0.10282922696901778
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": -0.09027864487968515
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.1252157128486835
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.09039576851680262
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.17286026720518993
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.6887780083474453
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": -0.07113173149918842
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": -0.3308218037691124
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.09156442808004255
+    },
+    {
+      "target": "SITE_pump_speed_401_pct",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.23638019428989915
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 0,
+      "weight": 0.07690600046800808
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 0,
+      "weight": 0.07690600046800894
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 0,
+      "weight": 0.0769060004679987
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 0,
+      "weight": 0.07690600046801609
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 0,
+      "weight": 0.07690600046802422
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 0,
+      "weight": 0.07690600046805461
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 1,
+      "weight": 0.07690600046799435
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 1,
+      "weight": 0.07690600046799434
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 1,
+      "weight": 0.07690600046799437
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 1,
+      "weight": 0.07690600046799438
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 1,
+      "weight": 0.07690600046799437
+    },
+    {
+      "target": "SITE_level_setpoint_401_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 1,
+      "weight": 0.07690600046799437
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": 0.27821532581558217
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.1452538305079619
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.3758675031387282
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.2937693045620854
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.07638604767001769
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.47992904599840863
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": -0.2752284347978655
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.2050428744214724
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.38619893071435163
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": -0.18730353863679652
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.1105531138116407
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": -0.09545910433304108
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.10482878634472978
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.11147592796807944
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 1,
+      "weight": -0.10264892759134334
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": 0.2243942609671931
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.155436167343876
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_inflow_302_m3ph",
+      "lag": 1,
+      "weight": -0.05128644711689981
+    },
+    {
+      "target": "SITE_level_102_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.08805242343689106
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.057057125677543764
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.1562924951983533
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": 0.050121270832818345
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.070900600165101
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": -0.11872420520431644
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.2090757299982241
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.4975679125066803
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.08690388228632054
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.06715261223734005
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.10249781971671146
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": -0.09009144120939261
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": 0.060990402495156554
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.12366380189492752
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": 0.07569066723661734
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": -0.25220602395686115
+    },
+    {
+      "target": "SITE_inflow_102_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.1636059193179228
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.07498203277245317
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.3869458063571339
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.06667101861613403
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": -0.19255431111526122
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.05012550312074902
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": 0.099089871894746
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.1289683258742633
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": -0.08373737450817188
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.18751146949233416
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.14177959137396556
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.04778296242711873
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.1943614074615996
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": -0.10139318593629054
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.04208604936738323
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": -0.07764671504828301
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": -0.27188947727874085
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": 0.04899866397763431
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.04264752432432909
+    },
+    {
+      "target": "SITE_pump_speed_102_pct",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.07010293603511282
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 0,
+      "weight": 0.07690600046801337
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 0,
+      "weight": 0.0769060004680147
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 0,
+      "weight": 0.07690600046798672
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 0,
+      "weight": 0.07690600046801298
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 0,
+      "weight": 0.07690600046802332
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 0,
+      "weight": 0.07690600046805479
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 1,
+      "weight": 0.07690600046799513
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 1,
+      "weight": 0.07690600046799513
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 1,
+      "weight": 0.07690600046799513
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 1,
+      "weight": 0.0769060004679951
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 1,
+      "weight": 0.07690600046799513
+    },
+    {
+      "target": "SITE_level_setpoint_102_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 1,
+      "weight": 0.07690600046799513
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": -0.0614837337073425
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.047231150535948244
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.34293789823907356
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": -0.11671311920749332
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": 0.12158701640115917
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 0,
+      "weight": -0.12317459632706933
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": -0.14292509300492226
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.16533841590955323
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_102_m",
+      "lag": 0,
+      "weight": 0.061030362708151965
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": 0.13843910437288243
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.059755974371566344
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.25817210738833357
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_302_m3ph",
+      "lag": 0,
+      "weight": -0.0825618465844726
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.036552562717953284
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.20482856323533513
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 0,
+      "weight": -0.062263250782940906
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.3105007354997249
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": -0.13519285919605278
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.2919521528190847
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": 0.08203682792780902
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.14061648183518602
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.18902840141252308
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": -0.07204013891688657
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 1,
+      "weight": -0.11348884429392993
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": 0.08021208563377069
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 1,
+      "weight": -0.04915057695670526
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.12509880115291994
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.14526052276448054
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.045887675652788035
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 1,
+      "weight": -0.07286271020857599
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.18230963383544022
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.05455350647377846
+    },
+    {
+      "target": "SITE_level_202_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 1,
+      "weight": 0.04893089475849184
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": -0.10809899446757151
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.2241144457029827
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": 0.08693138959321343
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.24390456183049428
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.22044528360172294
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": -0.10272522472767574
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.03808457147524733
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.36541055297790886
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 0,
+      "weight": -0.047117988411748746
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.05822864492174412
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.21671222499456866
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": -0.102555333735013
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": -0.12214663228291113
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.1082979485968025
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.12541007540755555
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": 0.11991101965966912
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.07693872064889863
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 1,
+      "weight": -0.06530178636142575
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": -0.04513530629826624
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 1,
+      "weight": -0.05846882927039598
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.06197192376369084
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.12104931008136356
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.0517777543016826
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": -0.1747381453590183
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.08423951845511221
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.08128505225833503
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.04518725929792594
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": 0.04125713146846813
+    },
+    {
+      "target": "SITE_inflow_202_m3ph",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 1,
+      "weight": -0.044553100679449835
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.07025153815297948
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.41797295472220913
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.09737625996017985
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.08979235472861617
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.09557385873340234
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.06003614570497897
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.15628419674109592
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": 0.07537470197951811
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.05134947140190864
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.04989983890284854
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": -0.336051901308425
+    },
+    {
+      "target": "SITE_pump_speed_202_pct",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.048483067792810634
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 0,
+      "weight": 0.0769060004679911
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 0,
+      "weight": 0.07690600046799233
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 0,
+      "weight": 0.07690600046796446
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 0,
+      "weight": 0.07690600046797487
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 0,
+      "weight": 0.07690600046799709
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 0,
+      "weight": 0.07690600046802856
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 1,
+      "weight": 0.07690600046802137
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 1,
+      "weight": 0.07690600046802139
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 1,
+      "weight": 0.07690600046802137
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 1,
+      "weight": 0.07690600046802139
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 1,
+      "weight": 0.07690600046802137
+    },
+    {
+      "target": "SITE_level_setpoint_202_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 1,
+      "weight": 0.07690600046802136
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": -0.3395913954248695
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.3886444533587327
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": -0.3354998337621719
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.26261124090775584
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 0,
+      "weight": -0.1126617420613442
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": -0.5454286033715475
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": -0.08363484906715997
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 0,
+      "weight": -0.20691099279737235
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.4813660728821881
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.207132029108915
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 0,
+      "weight": 0.10978286475023658
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.0580695974356288
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.05936730359521637
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.2675855956779763
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": 0.2838820631194027
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.2325539218734592
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": -0.1565207376225395
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.08344819715952274
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": -0.15767028423096174
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": 0.06112978420431023
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.11469489961864533
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.23134504453481572
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.19603446368628336
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": 0.08336215558173307
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_inflow_402_m3ph",
+      "lag": 1,
+      "weight": 0.0935233376238261
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": -0.21819100231874053
+    },
+    {
+      "target": "SITE_level_302_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 1,
+      "weight": 0.2003050246586894
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": 0.080721402717777
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": -0.10933916325367896
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": -0.04822937605306554
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": 0.09845167595735752
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.2273576282720125
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.16167605401438528
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 0,
+      "weight": -0.048464217560338994
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": 0.04891040301506089
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.07435107526988177
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 0,
+      "weight": -0.07707367994049014
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.3409580395709483
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.19742927411254024
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.11145538610158107
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": -0.08860718616331172
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.046051555450672244
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": 0.10686074059900794
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.07297501198252994
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": 0.05089551371915354
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.04822610873234604
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.06807778801225185
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 1,
+      "weight": -0.13121403727739694
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.0887612022890451
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.047503784627067606
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.17288471339049358
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": -0.0473109967038783
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.12317042751823334
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": -0.31631302118672655
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": 0.10353395003665208
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.08236088598661419
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_inflow_402_m3ph",
+      "lag": 1,
+      "weight": 0.0515776710430676
+    },
+    {
+      "target": "SITE_inflow_302_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": 0.04539887820650347
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.09691251157143195
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.4914425252298969
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.14070461959311303
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": -0.06683716519999021
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.08695117900984847
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.15735868339882944
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": 0.05162492749232829
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.20064200608260307
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": 0.061263818982190285
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": -0.3598965604138292
+    },
+    {
+      "target": "SITE_pump_speed_302_pct",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.05287563276191328
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 0,
+      "weight": 0.07690600046803346
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 0,
+      "weight": 0.0769060004680346
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 0,
+      "weight": 0.07690600046800672
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 0,
+      "weight": 0.07690600046801715
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 0,
+      "weight": 0.07690600046800106
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 0,
+      "weight": 0.07690600046801073
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 1,
+      "weight": 0.07690600046799481
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 1,
+      "weight": 0.07690600046799478
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 1,
+      "weight": 0.07690600046799483
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 1,
+      "weight": 0.07690600046799483
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 1,
+      "weight": 0.0769060004679948
+    },
+    {
+      "target": "SITE_level_setpoint_302_m",
+      "source": "SITE_level_setpoint_402_m",
+      "lag": 1,
+      "weight": 0.07690600046799481
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": 0.15543566404743409
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": 0.23160706155281627
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": -0.09817599437245476
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": -0.19837609047885724
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 0,
+      "weight": 0.12599176235304735
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.47259749168349
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": -0.13956568014836107
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_102_m",
+      "lag": 0,
+      "weight": 0.19171039243798263
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": 0.24553014969959666
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.47845120113024364
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_202_m",
+      "lag": 0,
+      "weight": -0.0835329625689732
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": -0.3819961315015188
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": -0.21131139302490073
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_402_m3ph",
+      "lag": 0,
+      "weight": 0.11258293181799432
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": -0.2102105799700724
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 0,
+      "weight": -0.0906001713392632
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.38922296072739776
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": -0.19383960690161253
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": -0.24928596921820503
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": 0.7579870031645886
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.08380758646855027
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 1,
+      "weight": -0.086476762899872
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 1,
+      "weight": 0.15482600771739524
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 1,
+      "weight": 0.07646712671791543
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.3207158129406429
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.3663914712256168
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": -0.31206136552770003
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 1,
+      "weight": -0.1314117980861183
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.19798533463270945
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": -0.14650333225283305
+    },
+    {
+      "target": "SITE_level_402_m",
+      "source": "SITE_inflow_302_m3ph",
+      "lag": 1,
+      "weight": -0.1660823458576626
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": -0.05573886100344068
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": 0.08959030029959908
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": 0.05059733229420748
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": -0.04509580843146075
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.3284038391890629
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 0,
+      "weight": 0.11435446296348502
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_301_pct",
+      "lag": 0,
+      "weight": 0.08017306844493322
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.1348530161390525
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": -0.09317880186704197
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.15997979811298413
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 0,
+      "weight": -0.08481678468151753
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.3796457238719607
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": -0.11882111688868817
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_402_m",
+      "lag": 0,
+      "weight": 0.039643136335143735
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.289405204859726
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_outflow_501_m3ph",
+      "lag": 0,
+      "weight": 0.10223428213984026
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": -0.11799131338435839
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": 0.05790000950242757
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.20184273469151534
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 1,
+      "weight": -0.15708210947367673
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.17465043581580192
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": 0.1956756800943704
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": -0.26446213879465974
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 1,
+      "weight": 0.10988548939131826
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": -0.058982041363515446
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": 0.07502038105325108
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.11853446984791752
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.057485077146195
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.10231201352676703
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_202_m3ph",
+      "lag": 1,
+      "weight": -0.10254921836114275
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": 0.04546821035559834
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": -0.06969623401025112
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_inflow_302_m3ph",
+      "lag": 1,
+      "weight": 0.13978030754241658
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.040545187768294216
+    },
+    {
+      "target": "SITE_inflow_402_m3ph",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": -0.22884245637733525
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": -0.063742138871195
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": -0.10175201185867207
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.6001597951006694
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": 0.20360162430797346
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.2214625435801137
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": -0.07699542200068381
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": 0.1937851461384431
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 1,
+      "weight": 0.06025043727244058
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": 0.06584023403000558
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.08187686569189713
+    },
+    {
+      "target": "SITE_pump_speed_402_pct",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": -0.34055821249879215
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 0,
+      "weight": 0.07690600046804011
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 0,
+      "weight": 0.07690600046804108
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 0,
+      "weight": 0.07690600046801323
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 0,
+      "weight": 0.07690600046802366
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 0,
+      "weight": 0.07690600046800758
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 0,
+      "weight": 0.07690600046800246
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_201_m",
+      "lag": 1,
+      "weight": 0.07690600046799884
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_301_m",
+      "lag": 1,
+      "weight": 0.07690600046799881
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_401_m",
+      "lag": 1,
+      "weight": 0.07690600046799885
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_102_m",
+      "lag": 1,
+      "weight": 0.07690600046799885
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_202_m",
+      "lag": 1,
+      "weight": 0.07690600046799882
+    },
+    {
+      "target": "SITE_level_setpoint_402_m",
+      "source": "SITE_level_setpoint_302_m",
+      "lag": 1,
+      "weight": 0.07690600046799885
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 0,
+      "weight": 0.34630548093374225
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 0,
+      "weight": -0.1586778751757248
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 0,
+      "weight": 0.24444146304611652
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_setpoint_101_m",
+      "lag": 0,
+      "weight": 0.08191138999666318
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 0,
+      "weight": 0.03969346026822742
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 0,
+      "weight": 0.046210337991428777
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 0,
+      "weight": 0.3639239247814784
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_301_m3ph",
+      "lag": 0,
+      "weight": 0.04186774160229332
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_401_m",
+      "lag": 0,
+      "weight": -0.04892354104611859
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 0,
+      "weight": 0.17331100336843835
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 0,
+      "weight": -0.06203721351608202
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 0,
+      "weight": -0.14217532544710132
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 0,
+      "weight": -0.30440095914820847
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 0,
+      "weight": -0.04700716033699151
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 0,
+      "weight": 0.20106176141844337
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 0,
+      "weight": 0.0491142452407755
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 0,
+      "weight": 0.3478496216961292
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_402_m3ph",
+      "lag": 0,
+      "weight": 0.07093885478301645
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 0,
+      "weight": 0.31532270276111424
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_101_m",
+      "lag": 1,
+      "weight": 0.285945886891536
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_101_m3ph",
+      "lag": 1,
+      "weight": -0.16772666491858976
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_101_pct",
+      "lag": 1,
+      "weight": 0.23280802169730413
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_201_m",
+      "lag": 1,
+      "weight": 0.21392054608472494
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_201_m3ph",
+      "lag": 1,
+      "weight": 0.04188746749340195
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_201_pct",
+      "lag": 1,
+      "weight": 0.08032193330175107
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_301_m",
+      "lag": 1,
+      "weight": 0.08508049242398177
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_401_m",
+      "lag": 1,
+      "weight": 0.062252339948968026
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_401_m3ph",
+      "lag": 1,
+      "weight": 0.0742503127869365
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_401_pct",
+      "lag": 1,
+      "weight": -0.042073111219337024
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_102_m",
+      "lag": 1,
+      "weight": -0.07756339654059206
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_102_m3ph",
+      "lag": 1,
+      "weight": -0.04714040073204668
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_102_pct",
+      "lag": 1,
+      "weight": -0.2287870444463371
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_202_m",
+      "lag": 1,
+      "weight": 0.2133609030166578
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_202_pct",
+      "lag": 1,
+      "weight": -0.1556029644719176
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_302_m",
+      "lag": 1,
+      "weight": 0.16872475463331865
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_inflow_302_m3ph",
+      "lag": 1,
+      "weight": -0.12422298059809905
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_302_pct",
+      "lag": 1,
+      "weight": -0.040933075799580526
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_level_402_m",
+      "lag": 1,
+      "weight": 0.13087934511562882
+    },
+    {
+      "target": "SITE_outflow_501_m3ph",
+      "source": "SITE_pump_speed_402_pct",
+      "lag": 1,
+      "weight": 0.07138599362231446
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "SITE_inflow_101_m3ph",
+      "drivers": [
+        "SITE_pump_speed_101_pct"
+      ]
+    },
+    {
+      "driven": "SITE_inflow_102_m3ph",
+      "drivers": [
+        "SITE_pump_speed_102_pct"
+      ]
+    },
+    {
+      "driven": "SITE_inflow_201_m3ph",
+      "drivers": [
+        "SITE_pump_speed_201_pct"
+      ]
+    },
+    {
+      "driven": "SITE_inflow_202_m3ph",
+      "drivers": [
+        "SITE_pump_speed_202_pct"
+      ]
+    },
+    {
+      "driven": "SITE_inflow_301_m3ph",
+      "drivers": [
+        "SITE_pump_speed_301_pct"
+      ]
+    },
+    {
+      "driven": "SITE_inflow_302_m3ph",
+      "drivers": [
+        "SITE_pump_speed_302_pct"
+      ]
+    },
+    {
+      "driven": "SITE_inflow_401_m3ph",
+      "drivers": [
+        "SITE_pump_speed_401_pct"
+      ]
+    },
+    {
+      "driven": "SITE_inflow_402_m3ph",
+      "drivers": [
+        "SITE_pump_speed_402_pct"
+      ]
+    },
+    {
+      "driven": "SITE_level_101_m",
+      "drivers": [
+        "SITE_inflow_101_m3ph",
+        "SITE_inflow_201_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_level_102_m",
+      "drivers": [
+        "SITE_inflow_102_m3ph",
+        "SITE_inflow_202_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_level_201_m",
+      "drivers": [
+        "SITE_inflow_201_m3ph",
+        "SITE_inflow_301_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_level_202_m",
+      "drivers": [
+        "SITE_inflow_202_m3ph",
+        "SITE_inflow_302_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_level_301_m",
+      "drivers": [
+        "SITE_inflow_301_m3ph",
+        "SITE_inflow_401_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_level_302_m",
+      "drivers": [
+        "SITE_inflow_302_m3ph",
+        "SITE_inflow_402_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_level_401_m",
+      "drivers": [
+        "SITE_inflow_401_m3ph",
+        "SITE_outflow_501_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_level_402_m",
+      "drivers": [
+        "SITE_inflow_402_m3ph",
+        "SITE_outflow_501_m3ph"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_101_pct",
+      "drivers": [
+        "SITE_level_101_m",
+        "SITE_level_setpoint_101_m"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_102_pct",
+      "drivers": [
+        "SITE_level_102_m",
+        "SITE_level_setpoint_102_m"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_201_pct",
+      "drivers": [
+        "SITE_level_201_m",
+        "SITE_level_setpoint_201_m"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_202_pct",
+      "drivers": [
+        "SITE_level_202_m",
+        "SITE_level_setpoint_202_m"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_301_pct",
+      "drivers": [
+        "SITE_level_301_m",
+        "SITE_level_setpoint_301_m"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_302_pct",
+      "drivers": [
+        "SITE_level_302_m",
+        "SITE_level_setpoint_302_m"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_401_pct",
+      "drivers": [
+        "SITE_level_401_m",
+        "SITE_level_setpoint_401_m"
+      ]
+    },
+    {
+      "driven": "SITE_pump_speed_402_pct",
+      "drivers": [
+        "SITE_level_402_m",
+        "SITE_level_setpoint_402_m"
+      ]
+    }
+  ],
+  "declared": 40,
+  "found": 30,
+  "invented": 426,
+  "no_ground_truth": false
+}

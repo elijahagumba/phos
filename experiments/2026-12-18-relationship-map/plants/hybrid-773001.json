@@ -1,0 +1,3716 @@
+{
+  "family": "hybrid",
+  "seed": 773001,
+  "plant_id": "heated-chain-773001",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "edges": [
+    {
+      "target": "T.level.1.m",
+      "source": "T.level.11.m",
+      "lag": 0,
+      "weight": 0.2634577222120956
+    },
+    {
+      "target": "T.level.1.m",
+      "source": "T.level.11.m",
+      "lag": 1,
+      "weight": 0.2525408681541956
+    },
+    {
+      "target": "T.level.1.m",
+      "source": "T.level.11.m",
+      "lag": 3,
+      "weight": 0.24793579538106456
+    },
+    {
+      "target": "T.level.1.m",
+      "source": "T.level.11.m",
+      "lag": 5,
+      "weight": 0.23246401083125648
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.duty.1.pct",
+      "lag": 0,
+      "weight": -0.10827127769943336
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 0,
+      "weight": 0.48502788998821517
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.duty.1.pct",
+      "lag": 1,
+      "weight": -0.07111518793044658
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 1,
+      "weight": 0.3738045350253253
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.duty.11.pct",
+      "lag": 1,
+      "weight": -0.07002409167197815
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.duty.1.pct",
+      "lag": 3,
+      "weight": 0.04907627552926039
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 3,
+      "weight": 0.17278318395936867
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.duty.1.pct",
+      "lag": 5,
+      "weight": 0.14344477604417905
+    },
+    {
+      "target": "T.temperature.1.degC",
+      "source": "T.duty.11.pct",
+      "lag": 5,
+      "weight": 0.09256505090145299
+    },
+    {
+      "target": "T.pump_speed.1.pct",
+      "source": "T.pump_speed.11.pct",
+      "lag": 0,
+      "weight": 0.24810623924417927
+    },
+    {
+      "target": "T.pump_speed.1.pct",
+      "source": "T.level.1.m",
+      "lag": 1,
+      "weight": -0.11808154302827681
+    },
+    {
+      "target": "T.pump_speed.1.pct",
+      "source": "T.level.11.m",
+      "lag": 1,
+      "weight": 0.04183534333439224
+    },
+    {
+      "target": "T.pump_speed.1.pct",
+      "source": "T.pump_speed.11.pct",
+      "lag": 1,
+      "weight": 0.24388626367108796
+    },
+    {
+      "target": "T.pump_speed.1.pct",
+      "source": "T.pump_speed.11.pct",
+      "lag": 3,
+      "weight": 0.23967757159628314
+    },
+    {
+      "target": "T.pump_speed.1.pct",
+      "source": "T.pump_speed.11.pct",
+      "lag": 5,
+      "weight": 0.2578300437889039
+    },
+    {
+      "target": "T.duty.1.pct",
+      "source": "T.duty.11.pct",
+      "lag": 0,
+      "weight": 0.2541351199263117
+    },
+    {
+      "target": "T.duty.1.pct",
+      "source": "T.temperature.1.degC",
+      "lag": 1,
+      "weight": -0.10493703279842204
+    },
+    {
+      "target": "T.duty.1.pct",
+      "source": "T.duty.11.pct",
+      "lag": 1,
+      "weight": 0.24905203940901885
+    },
+    {
+      "target": "T.duty.1.pct",
+      "source": "T.duty.11.pct",
+      "lag": 3,
+      "weight": 0.2475690048141761
+    },
+    {
+      "target": "T.duty.1.pct",
+      "source": "T.duty.11.pct",
+      "lag": 5,
+      "weight": 0.2417780531566563
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": -0.03448212719755684
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 0,
+      "weight": 0.034482127197854824
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": -0.034482127197854734
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 0,
+      "weight": 0.03448212719776736
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 0,
+      "weight": -0.034482127197767214
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 0,
+      "weight": 0.03448212719808188
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 0,
+      "weight": -0.03448212719842048
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": -0.03448212719848275
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 1,
+      "weight": 0.03448212719850758
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": -0.034482127198507594
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 1,
+      "weight": 0.034482127198507545
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 1,
+      "weight": -0.03448212719850754
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 1,
+      "weight": 0.034482127198507545
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 1,
+      "weight": -0.034482127198507524
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 3,
+      "weight": -0.034482127198507524
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 3,
+      "weight": 0.03448212719790349
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 3,
+      "weight": -0.034482127197903494
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 3,
+      "weight": 0.0344821271979035
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 3,
+      "weight": -0.03448212719790349
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 3,
+      "weight": 0.03448212719790349
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 3,
+      "weight": -0.034482127197903494
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 5,
+      "weight": -0.03448212719790349
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 5,
+      "weight": 0.034482127197903494
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 5,
+      "weight": -0.03448212719790348
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 5,
+      "weight": 0.034482127197903494
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 5,
+      "weight": -0.034482127197903494
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 5,
+      "weight": 0.03448212719841241
+    },
+    {
+      "target": "T.level_setpoint.1.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 5,
+      "weight": -0.03448212719841243
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 0,
+      "weight": -0.03448212719755684
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 0,
+      "weight": -0.034482127197854824
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": 0.034482127197854734
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 0,
+      "weight": -0.03448212719776736
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 0,
+      "weight": 0.034482127197767214
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 0,
+      "weight": -0.03448212719808188
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 0,
+      "weight": 0.03448212719842048
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 1,
+      "weight": -0.03448212719848275
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 1,
+      "weight": -0.03448212719850758
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": 0.034482127198507594
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 1,
+      "weight": -0.034482127198507545
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 1,
+      "weight": 0.03448212719850754
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 1,
+      "weight": -0.034482127198507545
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 1,
+      "weight": 0.034482127198507524
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 3,
+      "weight": -0.034482127198507524
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 3,
+      "weight": -0.03448212719790349
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 3,
+      "weight": 0.034482127197903494
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 3,
+      "weight": -0.0344821271979035
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 3,
+      "weight": 0.03448212719790349
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 3,
+      "weight": -0.03448212719790349
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 3,
+      "weight": 0.034482127197903494
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 5,
+      "weight": -0.03448212719790349
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 5,
+      "weight": -0.034482127197903494
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 5,
+      "weight": 0.03448212719790348
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 5,
+      "weight": -0.034482127197903494
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 5,
+      "weight": 0.034482127197903494
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 5,
+      "weight": -0.03448212719841241
+    },
+    {
+      "target": "T.temperature_setpoint.1.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 5,
+      "weight": 0.03448212719841243
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.pump_speed.2.pct",
+      "lag": 0,
+      "weight": -0.035451106060337585
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.level.12.m",
+      "lag": 0,
+      "weight": 0.2692913825530606
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.pump_speed.12.pct",
+      "lag": 0,
+      "weight": 0.0890498734454083
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.temperature.2.degC",
+      "lag": 1,
+      "weight": -0.028602081659319864
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.level.12.m",
+      "lag": 1,
+      "weight": 0.2543441340677623
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.temperature.12.degC",
+      "lag": 1,
+      "weight": -0.028111288107287632
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.level.12.m",
+      "lag": 3,
+      "weight": 0.22848879806907071
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.level.1.m",
+      "lag": 5,
+      "weight": -0.04212469156788217
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.pump_speed.2.pct",
+      "lag": 5,
+      "weight": 0.027516349918198527
+    },
+    {
+      "target": "T.level.2.m",
+      "source": "T.level.12.m",
+      "lag": 5,
+      "weight": 0.2470408586877427
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.level.1.m",
+      "lag": 0,
+      "weight": -0.036611879184468496
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.duty.1.pct",
+      "lag": 0,
+      "weight": 0.03754523464369671
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.level.2.m",
+      "lag": 0,
+      "weight": 0.03464426007799218
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.temperature.12.degC",
+      "lag": 0,
+      "weight": 0.2679906169046536
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.duty.12.pct",
+      "lag": 0,
+      "weight": 0.05454774940302937
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.duty.2.pct",
+      "lag": 1,
+      "weight": 0.031108204586560946
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.temperature.12.degC",
+      "lag": 1,
+      "weight": 0.25816872200233204
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.duty.2.pct",
+      "lag": 3,
+      "weight": 0.02970248653268719
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 3,
+      "weight": 0.03052170387904108
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.temperature.12.degC",
+      "lag": 3,
+      "weight": 0.22384736830418342
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.pump_speed.12.pct",
+      "lag": 3,
+      "weight": -0.04922326727004515
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.duty.12.pct",
+      "lag": 3,
+      "weight": -0.042799256936481386
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.duty.1.pct",
+      "lag": 5,
+      "weight": -0.03047768942579777
+    },
+    {
+      "target": "T.temperature.2.degC",
+      "source": "T.temperature.12.degC",
+      "lag": 5,
+      "weight": 0.21921637381772538
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 0,
+      "weight": -0.05079608040918674
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.2.m",
+      "lag": 0,
+      "weight": 0.09963681233281223
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 0,
+      "weight": 0.10424969721116709
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.25683283647360916
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 0,
+      "weight": -0.13087627448115793
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.11.m",
+      "lag": 0,
+      "weight": 0.057063914008261205
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 0,
+      "weight": -0.1272789673278294
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 0,
+      "weight": -0.17125299109387276
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 0,
+      "weight": 0.14622830392310604
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.12.m",
+      "lag": 0,
+      "weight": 0.046014952824582386
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.inflow.12.m3ph",
+      "lag": 0,
+      "weight": 0.05905943664916999
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 0,
+      "weight": 0.34317909549084247
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 0,
+      "weight": -0.08263510044078966
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.03832486095319898
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 0,
+      "weight": -0.11611516909613495
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.1.degC",
+      "lag": 1,
+      "weight": 0.06802689329498163
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 1,
+      "weight": 0.04363277689237975
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": 0.09464449253688975
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 1,
+      "weight": 0.18923528791655597
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 1,
+      "weight": -0.0700090046734779
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 1,
+      "weight": -0.1420950513776769
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 1,
+      "weight": 0.07469819080919353
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 1,
+      "weight": -0.04097526790172673
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.12.m",
+      "lag": 1,
+      "weight": 0.13568594080640073
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.inflow.12.m3ph",
+      "lag": 1,
+      "weight": 0.0652283743114834
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 1,
+      "weight": -0.11919385636913891
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 1,
+      "weight": -0.08720546179628587
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 1,
+      "weight": -0.12805418492235052
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.1.degC",
+      "lag": 3,
+      "weight": 0.14610737820104616
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.1.pct",
+      "lag": 3,
+      "weight": 0.04535013222371306
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 3,
+      "weight": 0.058412987968592275
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.2.m",
+      "lag": 3,
+      "weight": -0.21568175227691005
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 3,
+      "weight": -0.05477749189799712
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.11.m",
+      "lag": 3,
+      "weight": 0.0622452448642701
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 3,
+      "weight": 0.048660823260405314
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 3,
+      "weight": 0.0863542324266919
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 3,
+      "weight": -0.06327131890840927
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.12.m",
+      "lag": 3,
+      "weight": -0.08361962930487185
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 3,
+      "weight": 0.04777334298081663
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.inflow.12.m3ph",
+      "lag": 3,
+      "weight": 0.042702216690689944
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 3,
+      "weight": -0.057538158563124095
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.outflow.3.m3ph",
+      "lag": 3,
+      "weight": -0.06043409034042086
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 3,
+      "weight": -0.1224554716554164
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.1.m",
+      "lag": 5,
+      "weight": -0.17986281467197968
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 5,
+      "weight": -0.04255447231956762
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.2.m",
+      "lag": 5,
+      "weight": 0.04279284386171259
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 5,
+      "weight": -0.11206233883779261
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 5,
+      "weight": 0.16705323058477028
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 5,
+      "weight": 0.23336864513539982
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.11.m",
+      "lag": 5,
+      "weight": 0.07609059888646123
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 5,
+      "weight": -0.08071016901817005
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.level.12.m",
+      "lag": 5,
+      "weight": -0.06648892791116334
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 5,
+      "weight": -0.1822724723529227
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.inflow.12.m3ph",
+      "lag": 5,
+      "weight": 0.041247959870015505
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 5,
+      "weight": 0.2029522873632161
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 5,
+      "weight": -0.044636030221117985
+    },
+    {
+      "target": "T.inflow.2.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 5,
+      "weight": 0.19147130614892433
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.pump_speed.12.pct",
+      "lag": 0,
+      "weight": 0.25777975861753105
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": -0.19079352067601676
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.level.12.m",
+      "lag": 1,
+      "weight": 0.06795917591752776
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.pump_speed.12.pct",
+      "lag": 1,
+      "weight": 0.2367111920071661
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.duty.11.pct",
+      "lag": 3,
+      "weight": -0.030532011254260753
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.pump_speed.12.pct",
+      "lag": 3,
+      "weight": 0.2390901163949913
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.level.2.m",
+      "lag": 5,
+      "weight": 0.027884752855101207
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.duty.11.pct",
+      "lag": 5,
+      "weight": 0.03390295243765757
+    },
+    {
+      "target": "T.pump_speed.2.pct",
+      "source": "T.pump_speed.12.pct",
+      "lag": 5,
+      "weight": 0.25120719570034966
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.temperature.2.degC",
+      "lag": 0,
+      "weight": 0.07909269825924961
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.temperature.12.degC",
+      "lag": 0,
+      "weight": 0.040643909112178266
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.duty.12.pct",
+      "lag": 0,
+      "weight": 0.37285835769754255
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": -0.04325235341603195
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.temperature.2.degC",
+      "lag": 1,
+      "weight": -0.2736503782917032
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.temperature.11.degC",
+      "lag": 1,
+      "weight": 0.04699934858156098
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.temperature.12.degC",
+      "lag": 1,
+      "weight": 0.10789943569773189
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.duty.12.pct",
+      "lag": 1,
+      "weight": 0.26548561088363964
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.duty.12.pct",
+      "lag": 3,
+      "weight": 0.19746634660023307
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.temperature.1.degC",
+      "lag": 5,
+      "weight": -0.04599538016922735
+    },
+    {
+      "target": "T.duty.2.pct",
+      "source": "T.duty.12.pct",
+      "lag": 5,
+      "weight": 0.1283985104077766
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 0,
+      "weight": 0.03448212719749202
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": -0.034482127197490275
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": -0.03448212719774612
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 0,
+      "weight": 0.03448212719757107
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 0,
+      "weight": -0.03448212719757095
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 0,
+      "weight": 0.03448212719792004
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 0,
+      "weight": -0.03448212719826576
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 1,
+      "weight": 0.03448212719833251
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": -0.034482127198728195
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": -0.03448212719872821
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 1,
+      "weight": 0.03448212719872821
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 1,
+      "weight": -0.034482127198728195
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 1,
+      "weight": 0.03448212719872822
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 1,
+      "weight": -0.0344821271987282
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 3,
+      "weight": 0.03448212719872816
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 3,
+      "weight": -0.034482127198728174
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 3,
+      "weight": -0.034482127197850994
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 3,
+      "weight": 0.034482127197851
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 3,
+      "weight": -0.034482127197850994
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 3,
+      "weight": 0.03448212719785102
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 3,
+      "weight": -0.03448212719785102
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 5,
+      "weight": 0.03448212719785102
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 5,
+      "weight": -0.03448212719785103
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 5,
+      "weight": -0.034482127197851
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 5,
+      "weight": 0.03448212719785101
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 5,
+      "weight": -0.03448212719785101
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 5,
+      "weight": 0.03448212719826334
+    },
+    {
+      "target": "T.level_setpoint.2.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 5,
+      "weight": -0.03448212719826334
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 0,
+      "weight": -0.03448212719749202
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": 0.034482127197490275
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 0,
+      "weight": -0.03448212719774612
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 0,
+      "weight": -0.03448212719757107
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 0,
+      "weight": 0.03448212719757095
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 0,
+      "weight": -0.03448212719792004
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 0,
+      "weight": 0.03448212719826576
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 1,
+      "weight": -0.03448212719833251
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": 0.034482127198728195
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 1,
+      "weight": -0.03448212719872821
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 1,
+      "weight": -0.03448212719872821
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 1,
+      "weight": 0.034482127198728195
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 1,
+      "weight": -0.03448212719872822
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 1,
+      "weight": 0.0344821271987282
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 3,
+      "weight": -0.03448212719872816
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 3,
+      "weight": 0.034482127198728174
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 3,
+      "weight": -0.034482127197850994
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 3,
+      "weight": -0.034482127197851
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 3,
+      "weight": 0.034482127197850994
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 3,
+      "weight": -0.03448212719785102
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 3,
+      "weight": 0.03448212719785102
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 5,
+      "weight": -0.03448212719785102
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 5,
+      "weight": 0.03448212719785103
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 5,
+      "weight": -0.034482127197851
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 5,
+      "weight": -0.03448212719785101
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 5,
+      "weight": 0.03448212719785101
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 5,
+      "weight": -0.03448212719826334
+    },
+    {
+      "target": "T.temperature_setpoint.2.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 5,
+      "weight": 0.03448212719826334
+    },
+    {
+      "target": "T.level.11.m",
+      "source": "T.level.1.m",
+      "lag": 0,
+      "weight": 0.2516917299231965
+    },
+    {
+      "target": "T.level.11.m",
+      "source": "T.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.03566138722245233
+    },
+    {
+      "target": "T.level.11.m",
+      "source": "T.level.1.m",
+      "lag": 1,
+      "weight": 0.25789349414432045
+    },
+    {
+      "target": "T.level.11.m",
+      "source": "T.level.1.m",
+      "lag": 3,
+      "weight": 0.24949433049313122
+    },
+    {
+      "target": "T.level.11.m",
+      "source": "T.level.1.m",
+      "lag": 5,
+      "weight": 0.2438738030344523
+    },
+    {
+      "target": "T.temperature.11.degC",
+      "source": "T.temperature.1.degC",
+      "lag": 0,
+      "weight": 0.4759039802285973
+    },
+    {
+      "target": "T.temperature.11.degC",
+      "source": "T.duty.11.pct",
+      "lag": 0,
+      "weight": -0.07887329900116512
+    },
+    {
+      "target": "T.temperature.11.degC",
+      "source": "T.temperature.1.degC",
+      "lag": 1,
+      "weight": 0.3469192277882333
+    },
+    {
+      "target": "T.temperature.11.degC",
+      "source": "T.duty.1.pct",
+      "lag": 1,
+      "weight": -0.05266699564571461
+    },
+    {
+      "target": "T.temperature.11.degC",
+      "source": "T.temperature.1.degC",
+      "lag": 3,
+      "weight": 0.18985700274469303
+    },
+    {
+      "target": "T.temperature.11.degC",
+      "source": "T.duty.1.pct",
+      "lag": 5,
+      "weight": 0.05912448316204471
+    },
+    {
+      "target": "T.temperature.11.degC",
+      "source": "T.duty.11.pct",
+      "lag": 5,
+      "weight": 0.0868690481831466
+    },
+    {
+      "target": "T.pump_speed.11.pct",
+      "source": "T.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.2591345460926807
+    },
+    {
+      "target": "T.pump_speed.11.pct",
+      "source": "T.level.1.m",
+      "lag": 1,
+      "weight": 0.044026877985520844
+    },
+    {
+      "target": "T.pump_speed.11.pct",
+      "source": "T.pump_speed.1.pct",
+      "lag": 1,
+      "weight": 0.2428215430887113
+    },
+    {
+      "target": "T.pump_speed.11.pct",
+      "source": "T.level.11.m",
+      "lag": 1,
+      "weight": -0.11300619195631187
+    },
+    {
+      "target": "T.pump_speed.11.pct",
+      "source": "T.pump_speed.1.pct",
+      "lag": 3,
+      "weight": 0.25221517459960385
+    },
+    {
+      "target": "T.pump_speed.11.pct",
+      "source": "T.pump_speed.1.pct",
+      "lag": 5,
+      "weight": 0.24509722428261818
+    },
+    {
+      "target": "T.duty.11.pct",
+      "source": "T.duty.1.pct",
+      "lag": 0,
+      "weight": 0.26047001543753984
+    },
+    {
+      "target": "T.duty.11.pct",
+      "source": "T.temperature.1.degC",
+      "lag": 1,
+      "weight": 0.029113039606034143
+    },
+    {
+      "target": "T.duty.11.pct",
+      "source": "T.duty.1.pct",
+      "lag": 1,
+      "weight": 0.25512595943137995
+    },
+    {
+      "target": "T.duty.11.pct",
+      "source": "T.temperature.11.degC",
+      "lag": 1,
+      "weight": -0.09557060569067907
+    },
+    {
+      "target": "T.duty.11.pct",
+      "source": "T.duty.1.pct",
+      "lag": 3,
+      "weight": 0.24468964743947788
+    },
+    {
+      "target": "T.duty.11.pct",
+      "source": "T.temperature.1.degC",
+      "lag": 5,
+      "weight": 0.029018494294588127
+    },
+    {
+      "target": "T.duty.11.pct",
+      "source": "T.duty.1.pct",
+      "lag": 5,
+      "weight": 0.24002590859754733
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 0,
+      "weight": 0.03448212719777095
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": -0.03448212719776895
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 0,
+      "weight": 0.03448212719802035
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": -0.03448212719801059
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 0,
+      "weight": -0.03448212719770625
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 0,
+      "weight": 0.03448212719774413
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 0,
+      "weight": -0.0344821271980179
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 1,
+      "weight": 0.03448212719802191
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": -0.03448212719835051
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 1,
+      "weight": 0.034482127198350615
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": -0.03448212719835065
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 1,
+      "weight": -0.03448212719835056
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 1,
+      "weight": 0.03448212719835057
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 1,
+      "weight": -0.03448212719835052
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 3,
+      "weight": 0.03448212719835054
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 3,
+      "weight": -0.03448212719835056
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 3,
+      "weight": 0.03448212719812969
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 3,
+      "weight": -0.034482127198129695
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 3,
+      "weight": -0.03448212719812969
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 3,
+      "weight": 0.03448212719812971
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 3,
+      "weight": -0.03448212719812971
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 5,
+      "weight": 0.03448212719812972
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 5,
+      "weight": -0.03448212719812971
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 5,
+      "weight": 0.0344821271981297
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 5,
+      "weight": -0.03448212719812971
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 5,
+      "weight": -0.03448212719812969
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.level_setpoint.12.m",
+      "lag": 5,
+      "weight": 0.03448212719811726
+    },
+    {
+      "target": "T.level_setpoint.11.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 5,
+      "weight": -0.03448212719811727
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 0,
+      "weight": -0.03448212719777095
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": 0.03448212719776895
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 0,
+      "weight": -0.03448212719802035
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": 0.03448212719801059
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 0,
+      "weight": -0.03448212719770625
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 0,
+      "weight": -0.03448212719774413
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 0,
+      "weight": 0.0344821271980179
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 1,
+      "weight": -0.03448212719802191
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": 0.03448212719835051
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 1,
+      "weight": -0.034482127198350615
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": 0.03448212719835065
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 1,
+      "weight": -0.03448212719835056
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 1,
+      "weight": -0.03448212719835057
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 1,
+      "weight": 0.03448212719835052
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 3,
+      "weight": -0.03448212719835054
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 3,
+      "weight": 0.03448212719835056
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 3,
+      "weight": -0.03448212719812969
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 3,
+      "weight": 0.034482127198129695
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 3,
+      "weight": -0.03448212719812969
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 3,
+      "weight": -0.03448212719812971
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 3,
+      "weight": 0.03448212719812971
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 5,
+      "weight": -0.03448212719812972
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 5,
+      "weight": 0.03448212719812971
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 5,
+      "weight": -0.0344821271981297
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 5,
+      "weight": 0.03448212719812971
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 5,
+      "weight": -0.03448212719812969
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 5,
+      "weight": -0.03448212719811726
+    },
+    {
+      "target": "T.temperature_setpoint.11.degC",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 5,
+      "weight": 0.03448212719811727
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.level.2.m",
+      "lag": 0,
+      "weight": 0.23789433588445838
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.06705067226947871
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.duty.2.pct",
+      "lag": 0,
+      "weight": 0.035274936554124676
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.temperature.1.degC",
+      "lag": 1,
+      "weight": -0.032771062262778095
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": 0.2618265518498049
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.level.2.m",
+      "lag": 3,
+      "weight": 0.23333539934467729
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.temperature.11.degC",
+      "lag": 3,
+      "weight": 0.047667091410277605
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.pump_speed.12.pct",
+      "lag": 3,
+      "weight": -0.03187883686575768
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.level.1.m",
+      "lag": 5,
+      "weight": 0.02822307808550445
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.pump_speed.1.pct",
+      "lag": 5,
+      "weight": -0.03725176053637102
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.level.2.m",
+      "lag": 5,
+      "weight": 0.2589906172005056
+    },
+    {
+      "target": "T.level.12.m",
+      "source": "T.duty.12.pct",
+      "lag": 5,
+      "weight": -0.027495082396603296
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.030788041541888026
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.temperature.2.degC",
+      "lag": 0,
+      "weight": 0.25427748064957145
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.duty.2.pct",
+      "lag": 0,
+      "weight": 0.08663197903144529
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 0,
+      "weight": 0.028706964148079467
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.temperature.2.degC",
+      "lag": 1,
+      "weight": 0.2576193381199177
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.duty.2.pct",
+      "lag": 1,
+      "weight": -0.037523352958622705
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.pump_speed.11.pct",
+      "lag": 1,
+      "weight": -0.037493750570924696
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.duty.11.pct",
+      "lag": 1,
+      "weight": 0.027591106777646347
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.temperature.2.degC",
+      "lag": 3,
+      "weight": 0.21928618002853836
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.duty.2.pct",
+      "lag": 3,
+      "weight": -0.034416098785626605
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.pump_speed.12.pct",
+      "lag": 3,
+      "weight": 0.03869517096469573
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.duty.12.pct",
+      "lag": 3,
+      "weight": 0.029028779746809116
+    },
+    {
+      "target": "T.temperature.12.degC",
+      "source": "T.temperature.2.degC",
+      "lag": 5,
+      "weight": 0.25046419818252263
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.1.m",
+      "lag": 0,
+      "weight": 0.2521210528754386
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.1.degC",
+      "lag": 0,
+      "weight": -0.08151729958681622
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.0695933388360387
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 0,
+      "weight": -0.08447299286298307
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.2.m",
+      "lag": 0,
+      "weight": -0.05484604354141582
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 0,
+      "weight": 0.07411235035952903
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.inflow.2.m3ph",
+      "lag": 0,
+      "weight": 0.06613862759198046
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.08360703432985055
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 0,
+      "weight": 0.03905041811085697
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 0,
+      "weight": -0.06084751023171389
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 0,
+      "weight": -0.1500559728941402
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.12.m",
+      "lag": 0,
+      "weight": 0.03637885976435813
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 0,
+      "weight": 0.07792078668557055
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 0,
+      "weight": 0.2603651610826531
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.046332760434558924
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 0,
+      "weight": 0.03352601793303686
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.1.pct",
+      "lag": 1,
+      "weight": 0.04926993473134028
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": 0.1528189731118779
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 1,
+      "weight": 0.06176834035165169
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 1,
+      "weight": -0.10056714499656595
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.11.m",
+      "lag": 1,
+      "weight": -0.08122893369709089
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 1,
+      "weight": 0.09800131518615413
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 1,
+      "weight": 0.043036634566722666
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 1,
+      "weight": -0.10017398003383346
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.12.m",
+      "lag": 1,
+      "weight": -0.10921605862063913
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 1,
+      "weight": -0.10821841413409908
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 1,
+      "weight": -0.12383362914584756
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.outflow.3.m3ph",
+      "lag": 1,
+      "weight": -0.04865826534145012
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 1,
+      "weight": 0.04726066794393099
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.1.m",
+      "lag": 3,
+      "weight": -0.20873306344636006
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.1.pct",
+      "lag": 3,
+      "weight": -0.0992488972566363
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 3,
+      "weight": 0.06357134924769749
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.2.m",
+      "lag": 3,
+      "weight": 0.1901163590145123
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 3,
+      "weight": 0.11235785236949136
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.inflow.2.m3ph",
+      "lag": 3,
+      "weight": 0.060607425523892706
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 3,
+      "weight": 0.3115360778173912
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 3,
+      "weight": 0.09703313680512872
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.11.m",
+      "lag": 3,
+      "weight": 0.040851012742108846
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 3,
+      "weight": -0.14762843276665702
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 3,
+      "weight": -0.10192113150647032
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 3,
+      "weight": 0.05927586076445959
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.12.m",
+      "lag": 3,
+      "weight": -0.04746238198920285
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 3,
+      "weight": -0.16319407293029495
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 3,
+      "weight": -0.136856753051167
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.1.m",
+      "lag": 5,
+      "weight": -0.08732417599472989
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.1.degC",
+      "lag": 5,
+      "weight": 0.03329334618774263
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.1.pct",
+      "lag": 5,
+      "weight": 0.039599526324577715
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 5,
+      "weight": 0.05968314177595257
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.2.m",
+      "lag": 5,
+      "weight": -0.07867843527189086
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 5,
+      "weight": -0.032795374912756727
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 5,
+      "weight": 0.07495096668842355
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 5,
+      "weight": 0.11900350424468666
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 5,
+      "weight": 0.047556502765008876
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 5,
+      "weight": 0.15151858840558444
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.level.12.m",
+      "lag": 5,
+      "weight": -0.038970018004193724
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 5,
+      "weight": 0.04981046532736285
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 5,
+      "weight": -0.05501494153061852
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 5,
+      "weight": -0.03648350222254742
+    },
+    {
+      "target": "T.inflow.12.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 5,
+      "weight": -0.13407681438204913
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.level.2.m",
+      "lag": 0,
+      "weight": 0.025426998053173482
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.24379397538837655
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": 0.08961291049046806
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.pump_speed.2.pct",
+      "lag": 1,
+      "weight": 0.24155117310996863
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.temperature.11.degC",
+      "lag": 1,
+      "weight": 0.027951513010652233
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.level.12.m",
+      "lag": 1,
+      "weight": -0.16985692356612475
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.pump_speed.2.pct",
+      "lag": 3,
+      "weight": 0.24393473487137834
+    },
+    {
+      "target": "T.pump_speed.12.pct",
+      "source": "T.pump_speed.2.pct",
+      "lag": 5,
+      "weight": 0.23776874782374988
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.temperature.1.degC",
+      "lag": 0,
+      "weight": 0.03838019129669777
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.duty.2.pct",
+      "lag": 0,
+      "weight": 0.3601204346325154
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.temperature.12.degC",
+      "lag": 0,
+      "weight": 0.046458689877535576
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.temperature.2.degC",
+      "lag": 1,
+      "weight": 0.1292346591105702
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.duty.2.pct",
+      "lag": 1,
+      "weight": 0.25646591274222313
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.temperature.12.degC",
+      "lag": 1,
+      "weight": -0.2349834873230483
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.duty.2.pct",
+      "lag": 3,
+      "weight": 0.18947942781692856
+    },
+    {
+      "target": "T.duty.12.pct",
+      "source": "T.duty.2.pct",
+      "lag": 5,
+      "weight": 0.16019557031046364
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 0,
+      "weight": 0.03448212719784991
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": -0.03448212719784764
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 0,
+      "weight": 0.03448212719809904
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": -0.03448212719808914
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 0,
+      "weight": 0.034482127197785054
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 0,
+      "weight": -0.03448212719778505
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 0,
+      "weight": -0.03448212719763543
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 1,
+      "weight": 0.03448212719757455
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": -0.03448212719830253
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 1,
+      "weight": 0.03448212719830251
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": -0.03448212719830256
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 1,
+      "weight": 0.034482127198302515
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 1,
+      "weight": -0.0344821271983025
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 1,
+      "weight": -0.03448212719830248
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 3,
+      "weight": 0.034482127198302535
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 3,
+      "weight": -0.03448212719830252
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 3,
+      "weight": 0.03448212719820835
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 3,
+      "weight": -0.03448212719820834
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 3,
+      "weight": 0.03448212719820836
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 3,
+      "weight": -0.03448212719820835
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 3,
+      "weight": -0.034482127198208354
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.1.m",
+      "lag": 5,
+      "weight": 0.03448212719820836
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 5,
+      "weight": -0.034482127198208354
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.2.m",
+      "lag": 5,
+      "weight": 0.03448212719820835
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 5,
+      "weight": -0.03448212719820835
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.level_setpoint.11.m",
+      "lag": 5,
+      "weight": 0.03448212719820834
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 5,
+      "weight": -0.03448212719820834
+    },
+    {
+      "target": "T.level_setpoint.12.m",
+      "source": "T.temperature_setpoint.12.degC",
+      "lag": 5,
+      "weight": -0.0344821271980685
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 0,
+      "weight": -0.03448212719784991
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 0,
+      "weight": 0.03448212719784764
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 0,
+      "weight": -0.03448212719809904
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 0,
+      "weight": 0.03448212719808914
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 0,
+      "weight": -0.034482127197785054
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 0,
+      "weight": 0.03448212719778505
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 0,
+      "weight": -0.03448212719763543
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 1,
+      "weight": -0.03448212719757455
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 1,
+      "weight": 0.03448212719830253
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 1,
+      "weight": -0.03448212719830251
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 1,
+      "weight": 0.03448212719830256
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 1,
+      "weight": -0.034482127198302515
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 1,
+      "weight": 0.0344821271983025
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 1,
+      "weight": -0.03448212719830248
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 3,
+      "weight": -0.034482127198302535
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 3,
+      "weight": 0.03448212719830252
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 3,
+      "weight": -0.03448212719820835
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 3,
+      "weight": 0.03448212719820834
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 3,
+      "weight": -0.03448212719820836
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 3,
+      "weight": 0.03448212719820835
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 3,
+      "weight": -0.034482127198208354
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.1.m",
+      "lag": 5,
+      "weight": -0.03448212719820836
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.1.degC",
+      "lag": 5,
+      "weight": 0.034482127198208354
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.2.m",
+      "lag": 5,
+      "weight": -0.03448212719820835
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.2.degC",
+      "lag": 5,
+      "weight": 0.03448212719820835
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.11.m",
+      "lag": 5,
+      "weight": -0.03448212719820834
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.temperature_setpoint.11.degC",
+      "lag": 5,
+      "weight": 0.03448212719820834
+    },
+    {
+      "target": "T.temperature_setpoint.12.degC",
+      "source": "T.level_setpoint.12.m",
+      "lag": 5,
+      "weight": -0.0344821271980685
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.1.m",
+      "lag": 0,
+      "weight": 0.5783540852077
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.1.degC",
+      "lag": 0,
+      "weight": 0.32747414629443
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 0,
+      "weight": -0.09256182951694776
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.2.m",
+      "lag": 0,
+      "weight": -0.6058760992500986
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 0,
+      "weight": 0.08986799030832963
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.inflow.2.m3ph",
+      "lag": 0,
+      "weight": -0.10532299895178182
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 0,
+      "weight": 0.32938818383184615
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 0,
+      "weight": -0.8062419549827277
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.11.m",
+      "lag": 0,
+      "weight": 0.3786858767289973
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 0,
+      "weight": 0.29412061608628765
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 0,
+      "weight": -0.20591157953257427
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 0,
+      "weight": -0.20621435603234722
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.12.m",
+      "lag": 0,
+      "weight": -0.5401904418424968
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 0,
+      "weight": -0.16042881784642365
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.inflow.12.m3ph",
+      "lag": 0,
+      "weight": -0.1078606381360541
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 0,
+      "weight": 0.288499242033907
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 0,
+      "weight": 0.11953438373608385
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 0,
+      "weight": -0.2314927296532945
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.1.m",
+      "lag": 1,
+      "weight": 0.39480384536223634
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.1.degC",
+      "lag": 1,
+      "weight": 0.2802703846313751
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.1.pct",
+      "lag": 1,
+      "weight": -0.12458963037324765
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": -0.24242909597472068
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 1,
+      "weight": -0.1610792733201847
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.inflow.2.m3ph",
+      "lag": 1,
+      "weight": -0.12546648558511148
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 1,
+      "weight": 0.4167362980575634
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 1,
+      "weight": -0.47317664014228134
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 1,
+      "weight": -0.14137038761343432
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.12.m",
+      "lag": 1,
+      "weight": -0.23646953367833978
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.12.degC",
+      "lag": 1,
+      "weight": -0.18306022169493327
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.inflow.12.m3ph",
+      "lag": 1,
+      "weight": -0.09431657179512111
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 1,
+      "weight": 0.34535332877969965
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 1,
+      "weight": -0.26912965112985515
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.1.m",
+      "lag": 3,
+      "weight": -0.09913990329705988
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.2.m",
+      "lag": 3,
+      "weight": 0.36978156885515323
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.inflow.2.m3ph",
+      "lag": 3,
+      "weight": -0.11845487808917395
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 3,
+      "weight": 0.18469567938988057
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 3,
+      "weight": -0.3450262499073753
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.11.m",
+      "lag": 3,
+      "weight": -0.20148439315767055
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 3,
+      "weight": -0.29237513750376665
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.12.m",
+      "lag": 3,
+      "weight": 0.1497299081856827
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 3,
+      "weight": 0.4655270788634982
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 3,
+      "weight": -0.2338857716937572
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.1.m",
+      "lag": 5,
+      "weight": -0.5637455637066516
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.1.degC",
+      "lag": 5,
+      "weight": -0.25465436316708157
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.1.pct",
+      "lag": 5,
+      "weight": 0.18261107408808958
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.2.m",
+      "lag": 5,
+      "weight": 0.8376005405015721
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.2.degC",
+      "lag": 5,
+      "weight": 0.17073462226394673
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.inflow.2.m3ph",
+      "lag": 5,
+      "weight": -0.1065818762918599
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.2.pct",
+      "lag": 5,
+      "weight": -0.17463464760737388
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.2.pct",
+      "lag": 5,
+      "weight": -0.09704617258525469
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.11.m",
+      "lag": 5,
+      "weight": -0.5010294049081799
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.temperature.11.degC",
+      "lag": 5,
+      "weight": -0.4262990542161902
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.11.pct",
+      "lag": 5,
+      "weight": 0.2116517502781164
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.11.pct",
+      "lag": 5,
+      "weight": 0.12421194005027206
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.level.12.m",
+      "lag": 5,
+      "weight": 0.7497091174087653
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.inflow.12.m3ph",
+      "lag": 5,
+      "weight": -0.08535229138455999
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.pump_speed.12.pct",
+      "lag": 5,
+      "weight": -0.163930313510567
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.duty.12.pct",
+      "lag": 5,
+      "weight": 0.7658266270774629
+    },
+    {
+      "target": "T.outflow.3.m3ph",
+      "source": "T.ambient.13.degC",
+      "lag": 5,
+      "weight": -0.32266272734958834
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.1.m",
+      "lag": 0,
+      "weight": 0.1201538404463479
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.1.degC",
+      "lag": 0,
+      "weight": 0.2315727601772311
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.1.pct",
+      "lag": 0,
+      "weight": 0.05982761170689361
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.1.pct",
+      "lag": 0,
+      "weight": -0.21173036112304314
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.2.m3ph",
+      "lag": 0,
+      "weight": -0.049172614023307935
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.2.pct",
+      "lag": 0,
+      "weight": 0.13111189773115664
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.11.m",
+      "lag": 0,
+      "weight": 0.21573442283396105
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 0,
+      "weight": 0.2199450242806455
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.11.pct",
+      "lag": 0,
+      "weight": -0.12989132414676222
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.12.m",
+      "lag": 0,
+      "weight": 0.048639568276086745
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.12.degC",
+      "lag": 0,
+      "weight": 0.11322139286704654
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.12.m3ph",
+      "lag": 0,
+      "weight": -0.04850466783062657
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.12.pct",
+      "lag": 0,
+      "weight": -0.04787466658669912
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.12.pct",
+      "lag": 0,
+      "weight": 0.17679507727945767
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.outflow.3.m3ph",
+      "lag": 0,
+      "weight": -0.11003735134184506
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.1.m",
+      "lag": 1,
+      "weight": 0.04025022975861677
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.1.degC",
+      "lag": 1,
+      "weight": 0.14031228080803648
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.1.pct",
+      "lag": 1,
+      "weight": 0.05782892738880032
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.1.pct",
+      "lag": 1,
+      "weight": -0.19639003254134615
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.2.m",
+      "lag": 1,
+      "weight": 0.04602997881813387
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.2.degC",
+      "lag": 1,
+      "weight": 0.06951113285657827
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.2.m3ph",
+      "lag": 1,
+      "weight": -0.05869220439688774
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.2.pct",
+      "lag": 1,
+      "weight": 0.07697733303492546
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.2.pct",
+      "lag": 1,
+      "weight": 0.07499179035260749
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.11.m",
+      "lag": 1,
+      "weight": 0.07784683813396627
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 1,
+      "weight": 0.0692467024452824
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.11.pct",
+      "lag": 1,
+      "weight": -0.12310858770872489
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.12.degC",
+      "lag": 1,
+      "weight": 0.12596614743995682
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.12.m3ph",
+      "lag": 1,
+      "weight": -0.049579421975326894
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.12.pct",
+      "lag": 1,
+      "weight": -0.08301750242135542
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.12.pct",
+      "lag": 1,
+      "weight": 0.11664727671701172
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.outflow.3.m3ph",
+      "lag": 1,
+      "weight": -0.09528646775736585
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.1.m",
+      "lag": 3,
+      "weight": -0.10659035806511509
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.1.degC",
+      "lag": 3,
+      "weight": -0.04415759672788943
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.1.pct",
+      "lag": 3,
+      "weight": 0.10125017196790552
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.1.pct",
+      "lag": 3,
+      "weight": -0.1347902786513614
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.2.m",
+      "lag": 3,
+      "weight": 0.08106765006934974
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.2.m3ph",
+      "lag": 3,
+      "weight": -0.05255265367149524
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.2.pct",
+      "lag": 3,
+      "weight": 0.07386646933130045
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.2.pct",
+      "lag": 3,
+      "weight": -0.03861686637526851
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.11.m",
+      "lag": 3,
+      "weight": -0.054991885589468895
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 3,
+      "weight": -0.1250541692843127
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.11.pct",
+      "lag": 3,
+      "weight": -0.04890223515833592
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.11.pct",
+      "lag": 3,
+      "weight": 0.10712301621645424
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.12.m3ph",
+      "lag": 3,
+      "weight": -0.05337554081156711
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.12.pct",
+      "lag": 3,
+      "weight": -0.07680358413848772
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.12.pct",
+      "lag": 3,
+      "weight": -0.047951395422060714
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.outflow.3.m3ph",
+      "lag": 3,
+      "weight": -0.09430977744633637
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.1.m",
+      "lag": 5,
+      "weight": -0.2628588548590119
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.1.degC",
+      "lag": 5,
+      "weight": -0.28076814993546934
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.1.pct",
+      "lag": 5,
+      "weight": 0.18081239618100375
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.1.pct",
+      "lag": 5,
+      "weight": -0.06424066211682951
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.2.m",
+      "lag": 5,
+      "weight": 0.1062473283193459
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.2.degC",
+      "lag": 5,
+      "weight": -0.05468463210841946
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.2.m3ph",
+      "lag": 5,
+      "weight": -0.058446418211190704
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.2.pct",
+      "lag": 5,
+      "weight": -0.1607863838524763
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.level.11.m",
+      "lag": 5,
+      "weight": -0.19095022261451114
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.temperature.11.degC",
+      "lag": 5,
+      "weight": -0.3307414485850204
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.11.pct",
+      "lag": 5,
+      "weight": 0.1753245754038958
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.inflow.12.m3ph",
+      "lag": 5,
+      "weight": -0.06139707961360429
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.pump_speed.12.pct",
+      "lag": 5,
+      "weight": -0.05188104513706341
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.duty.12.pct",
+      "lag": 5,
+      "weight": -0.1563930638916494
+    },
+    {
+      "target": "T.ambient.13.degC",
+      "source": "T.outflow.3.m3ph",
+      "lag": 5,
+      "weight": -0.08069824432185843
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "T.duty.1.pct",
+      "drivers": [
+        "T.temperature.1.degC",
+        "T.temperature_setpoint.1.degC"
+      ]
+    },
+    {
+      "driven": "T.duty.11.pct",
+      "drivers": [
+        "T.temperature.11.degC",
+        "T.temperature_setpoint.11.degC"
+      ]
+    },
+    {
+      "driven": "T.duty.12.pct",
+      "drivers": [
+        "T.temperature.12.degC",
+        "T.temperature_setpoint.12.degC"
+      ]
+    },
+    {
+      "driven": "T.duty.2.pct",
+      "drivers": [
+        "T.temperature.2.degC",
+        "T.temperature_setpoint.2.degC"
+      ]
+    },
+    {
+      "driven": "T.level.1.m",
+      "drivers": [
+        "T.pump_speed.1.pct",
+        "T.pump_speed.2.pct"
+      ]
+    },
+    {
+      "driven": "T.level.11.m",
+      "drivers": [
+        "T.pump_speed.11.pct",
+        "T.pump_speed.12.pct"
+      ]
+    },
+    {
+      "driven": "T.level.12.m",
+      "drivers": [
+        "T.inflow.12.m3ph",
+        "T.outflow.3.m3ph"
+      ]
+    },
+    {
+      "driven": "T.level.2.m",
+      "drivers": [
+        "T.inflow.2.m3ph",
+        "T.outflow.3.m3ph"
+      ]
+    },
+    {
+      "driven": "T.pump_speed.1.pct",
+      "drivers": [
+        "T.level.1.m",
+        "T.level_setpoint.1.m"
+      ]
+    },
+    {
+      "driven": "T.pump_speed.11.pct",
+      "drivers": [
+        "T.level.11.m",
+        "T.level_setpoint.11.m"
+      ]
+    },
+    {
+      "driven": "T.pump_speed.12.pct",
+      "drivers": [
+        "T.level.12.m",
+        "T.level_setpoint.12.m"
+      ]
+    },
+    {
+      "driven": "T.pump_speed.2.pct",
+      "drivers": [
+        "T.level.2.m",
+        "T.level_setpoint.2.m"
+      ]
+    },
+    {
+      "driven": "T.temperature.1.degC",
+      "drivers": [
+        "T.ambient.13.degC",
+        "T.duty.1.pct",
+        "T.level.1.m",
+        "T.pump_speed.1.pct"
+      ]
+    },
+    {
+      "driven": "T.temperature.11.degC",
+      "drivers": [
+        "T.ambient.13.degC",
+        "T.duty.11.pct",
+        "T.level.11.m",
+        "T.pump_speed.11.pct"
+      ]
+    },
+    {
+      "driven": "T.temperature.12.degC",
+      "drivers": [
+        "T.ambient.13.degC",
+        "T.duty.12.pct",
+        "T.level.12.m",
+        "T.temperature.11.degC"
+      ]
+    },
+    {
+      "driven": "T.temperature.2.degC",
+      "drivers": [
+        "T.ambient.13.degC",
+        "T.duty.2.pct",
+        "T.level.2.m",
+        "T.temperature.1.degC"
+      ]
+    }
+  ],
+  "declared": 40,
+  "found": 14,
+  "invented": 187,
+  "no_ground_truth": false
+}

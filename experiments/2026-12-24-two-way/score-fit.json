@@ -1,0 +1,72 @@
+{
+  "half": "fit",
+  "control": {
+    "plants": 50,
+    "counts": {
+      "process_fault": 13,
+      "instrument_fault": 13,
+      "tampering": 12,
+      "normal": 12
+    },
+    "plants_caught": {
+      "process_fault": 10,
+      "instrument_fault": 10,
+      "tampering": 10,
+      "normal": 0
+    },
+    "plants_of": {
+      "process_fault": 13,
+      "instrument_fault": 13,
+      "tampering": 12,
+      "normal": 12
+    },
+    "caught_events": 126
+  },
+  "caught_events": 126,
+  "choice": {
+    "slack": 0,
+    "fit_accuracy": 0.6587301587301587
+  },
+  "arm": {
+    "arm": "propagation-two-way",
+    "accuracy": 0.6587301587301587,
+    "low": 0.5793650793650794,
+    "high": 0.7380952380952381,
+    "n": 126,
+    "correct": 83,
+    "wrong_reading_called_plant_change": 25,
+    "wrong_reading_of": 100,
+    "wrong_reading_called_plant_change_rate": 0.25,
+    "confusion": {
+      "plant_changed": {
+        "plant_changed": 8,
+        "reading_wrong": 18
+      },
+      "reading_wrong": {
+        "plant_changed": 25,
+        "reading_wrong": 75
+      }
+    }
+  },
+  "baseline": {
+    "arm": "one-signal-baseline",
+    "accuracy": 0.38095238095238093,
+    "low": 0.30158730158730157,
+    "high": 0.46825396825396826,
+    "n": 126,
+    "correct": 48,
+    "wrong_reading_called_plant_change": 72,
+    "wrong_reading_of": 100,
+    "wrong_reading_called_plant_change_rate": 0.72,
+    "confusion": {
+      "plant_changed": {
+        "plant_changed": 20,
+        "reading_wrong": 6
+      },
+      "reading_wrong": {
+        "plant_changed": 72,
+        "reading_wrong": 28
+      }
+    }
+  }
+}

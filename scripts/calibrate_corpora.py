@@ -161,7 +161,7 @@ def calibrate(name: str, corpus: Dataset, policy: CalibrationSplitPolicy) -> lis
 
 
 def render(reports: Sequence[EvaluationReport]) -> str:
-    """Render a before/after table, grouped by corpus, in the shape PROGRESS.md uses."""
+    """Render a before/after table, grouped by corpus."""
     header = (
         "| Corpus | Detector | ECE | Brier | Recall | FP/normal-hr | Alerts |\n"
         "| --- | --- | --- | --- | --- | --- | --- |"

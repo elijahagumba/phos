@@ -1,81 +1,81 @@
-# PHOS
+<img src=".github/assets/cover.png" width="100%" alt="Broken, or tampered with? A dotted line, what the gauge says, stays flat. A red line, what is really happening, climbs away from it.">
+
+# Phos
+
+It is three in the morning at a water works. The pressure drops. The screen says something unusual has happened.
+
+It does not say the one thing you need to know. **Is it broken, or is someone doing this?**
+
+Get it wrong one way and you shut down a plant for nothing. Get it wrong the other way and an attack is waved through as a bad valve.
+
+Phos is research into answering that question.
 
 ## The bet
 
-Most security tools try to catch more things that look wrong.
+Most security tools try to notice more things. I am betting that noticing more is not the answer. **Understanding how everything is connected is.**
 
-PHOS is betting on something different: **the stronger system is not the one that notices more. It is the one that understands how everything is connected, and why things move together.**
+A plant is one connected machine. When a pump slows, the pressure falls, and then the flow. That order is physics, and physics does not lie. A person can change what one gauge says. It is much harder to change what everything around it says as well.
 
-Understand that, and you can answer the question that matters most when something goes wrong:
+<img src=".github/assets/how.png" width="100%" alt="Two pictures side by side. Broken: the pump slows, then the pressure falls, then the flow falls. Tampered with: the pump slows and the flow falls, and the pressure really fell too, in red, but its gauge stays flat, as a dotted line. That gauge has stopped agreeing.">
 
-> **Is this broken, or has someone tampered with it?**
+So I do not ask whether a reading looks odd. I ask whether the readings still agree with each other.
 
----
+## What it can do
 
-## What that means in a real plant
+**Atlas** is the system I am building. It reads what a plant records, learns how its parts move together, and points to where they have stopped agreeing. It shows at most eight alerts a shift, because that is about what a person can read.
 
-Picture a water treatment works at three in the morning. A pump's pressure drops.
+<img src=".github/assets/result.png" width="100%" alt="52 attacks on a real test rig. Atlas caught 36. The best of four older methods, which were allowed more alerts, caught 20. The best of four newer AI models, with the same alert limit, caught 13. This is a practice score. Atlas had already seen this data, and nobody outside has checked it.">
 
-Most tools today say *"something unusual happened."* That leaves the person on shift with the hard part. Is it a worn-out valve? A planned maintenance job? Or someone interfering with the system? Get it wrong one way and a plant shuts down for nothing. Get it wrong the other way and an attack gets waved through as a fault.
+- **It catches more than the systems I tried it against.** 36 of 52 attacks, against 20 and 13.
+- **It is hard to fool.** I went into every one of those attacks and replaced the readings that had moved with ones that looked normal. It still caught 33.
+- **On simulated plants it named the lying reading** in 146 of 150 tests, and never blamed the wrong one. A later, harder set was less clean: 5 of its 11 catches pointed at a different reading.
 
-Everything in a plant is connected. When a pump slows, the flow after it slows too. When a tank fills, its level rises. These connections follow physics, and physics does not lie.
+## What it cannot do yet
 
-- **When something breaks,** the connections bend the way physics says they should. A failing valve shows up downstream, in the order you would expect.
-- **When someone tampers,** the connections stop adding up. A reading says the flow went up, but the pump never changed. Nature cannot produce that. A person can.
+The question at the top of this page.
 
-That difference is what PHOS is built to see.
+<img src=".github/assets/not-yet.png" width="100%" alt="Has the plant changed, or is a reading wrong? Atlas was right 58% of the time. Always saying a reading is wrong scores 70%. So it cannot tell yet. December 2026, 137 events, all on simulated plants.">
 
-```mermaid
-flowchart TD
-    A["Something changes in the plant"] --> B{"Do the connections<br/>still add up?"}
-    B -->|"Yes. They bent the way<br/>physics says they should"| C["Something broke or is being serviced.<br/>Send maintenance."]
-    B -->|"No. They contradict<br/>each other"| D["Nature cannot do this.<br/>Someone may be tampering."]
+Atlas can tell that something is wrong. It cannot yet tell you which kind of wrong. When the plant really had changed, it still blamed a reading 37 times out of 41. And a gauge that has simply broken disagrees with its neighbours just as a tampered one does. So I am starting with the part that can be solved first: naming which reading is false, even while the plant really is breaking down.
+
+You should also know that:
+
+- Atlas has **never run in a working plant.** Everything here comes from test rigs, public recordings and simulations.
+- It still raises **too many alarms** for a real control room.
+- **Nobody outside has checked** these results. I would like someone to.
+
+## Why I publish the failures
+
+Because you would find them anyway, and because a system that people's water and power might one day depend on should not have secrets about where it breaks. Every number on this page can be run again from the code here and public data. The tests that failed sit next to the ones that passed.
+
+## Try it
+
+It takes about twenty seconds. A simulated water plant, one incident, and Atlas tells you what it saw. Then it tells you what really happened. You need [uv](https://docs.astral.sh/uv/).
+
+```bash
+git clone https://github.com/elijahagumba/phos
+cd phos
+uv run phos demo
 ```
 
-## The same idea, for people
+## Talk to me
 
-Organisations are connected too: people, their accounts, their computers, the systems they use, and the colleagues who work like them.
-
-When someone gets promoted, the way they work changes, and it changes in a way that makes sense. When an account is stolen, it changes in a way that does not fit anyone's real working life.
-
-## Two engines, one idea
-
-| | What it watches | The question it answers |
-| --- | --- | --- |
-| **Atlas** | Industrial plants: water, energy, manufacturing | Is this machine broken, or has it been tampered with? |
-| **Sentiel** | Organisations: people and their accounts | Is this person's work changing naturally, or has their account been taken over? |
-| **PHOS Intelligence** *(planned, not built)* | Both together | Is one story unfolding across the office and the plant at the same time? |
-
----
-
-## Where it honestly stands
-
-PHOS is an independent research project, built by one researcher using AI tools. There is no company, no product and no customer yet.
-
-**What has been shown so far**
-
-- On computer-simulated plants, when one reading was being faked, Atlas pointed to the right one in 146 of 150 tests, and never blamed the wrong one.
-- Of 80 simulated attacks, including 40 disguised as routine maintenance, not one was waved through as maintenance.
-
-**What has not been shown yet**
-
-- Atlas has never run on a real, working plant. Everything above comes from simulations and public test data.
-- On real test data, it still raises far too many alarms for a control room to live with.
-- Sentiel finds one of the two insiders in the public test data it is checked against. It is not ready yet.
-- Nobody outside the project has checked these results.
-
-## How the work is done
-
-PHOS publishes what failed, not just what worked. Every number here can be rerun from this repository, and the experiments that did not work stay on the record next to the ones that did. A project that shows its failures is easier to trust than one that hides them.
-
-## Talk to us
-
-**If you have ever stood in a control room wondering whether something was broken or tampered with,** I would like to hear how you decided. That conversation matters more to PHOS than anything else right now.
+If you have ever stood in a control room wondering which it was, I would like to hear how you decided. That conversation is worth more to me than anything else right now.
 
 [elijahagumba.research@proton.me](mailto:elijahagumba.research@proton.me)
 
+## Look closer
+
+| Page | What is in it |
+| --- | --- |
+| [How it works, in detail](TECHNICAL.md) | The method, every main result, and how to run it |
+| [What I know](FINDINGS.md) | Everything measured so far, including what failed |
+| [What I don't know](RESEARCH.md) | The open questions, most important first |
+| [The experiments](experiments/) | Each one, with the prediction written down before it ran |
+| [Notes in plain English](notes/README.md) | The whole story, told without the maths |
+
 ---
 
-**For researchers:** the full technical record, every measurement, the methods and how to run the code are in [TECHNICAL.md](TECHNICAL.md), with the findings in [FINDINGS.md](FINDINGS.md) and the open questions in [RESEARCH.md](RESEARCH.md).
+Phos is independent research by [Elijah Agumba Edoigiawerie](https://github.com/elijahagumba), built with AI tools. There is no company, product or customer yet.
 
-Research pre-release. Never run on a live plant. Free to use for research, education and personal experiments; commercial use needs a licence ([PolyForm Noncommercial 1.0.0](LICENSE)).
+Free for research, teaching and personal use. Commercial use needs a [licence](LICENSE).

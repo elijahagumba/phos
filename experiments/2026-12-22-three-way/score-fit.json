@@ -1,0 +1,94 @@
+{
+  "half": "fit",
+  "control": {
+    "arm": "conditioned",
+    "caught": 40,
+    "alerts": 350,
+    "quiet_alerts": 224
+  },
+  "caught_events": 330,
+  "choice": {
+    "path": "model",
+    "slack": 15,
+    "freeze_ratio": 0.0,
+    "train_floor": 0.0,
+    "replay_gap": 0.1,
+    "fall_short": true,
+    "tried": 375,
+    "rule_accuracy": 0.3939393939393939,
+    "rule_safety": 0,
+    "rule_confusion": {
+      "fault": {
+        "fault": 4,
+        "tampering": 199,
+        "routine": 0
+      },
+      "tampering": {
+        "fault": 0,
+        "tampering": 126,
+        "routine": 0
+      },
+      "routine": {
+        "fault": 0,
+        "tampering": 1,
+        "routine": 0
+      }
+    },
+    "model": "logistic",
+    "threshold": 0.85,
+    "model_accuracy": 0.396969696969697,
+    "model_safety": 0
+  },
+  "arm": {
+    "arm": "conditioned-three-way",
+    "accuracy": 0.396969696969697,
+    "low": 0.3484848484848485,
+    "high": 0.4484848484848485,
+    "n": 330,
+    "correct": 131,
+    "safety": 0,
+    "confusion": {
+      "fault": {
+        "fault": 5,
+        "tampering": 198,
+        "routine": 0
+      },
+      "tampering": {
+        "fault": 0,
+        "tampering": 126,
+        "routine": 0
+      },
+      "routine": {
+        "fault": 0,
+        "tampering": 1,
+        "routine": 0
+      }
+    }
+  },
+  "baseline": {
+    "arm": "one-signal-baseline",
+    "accuracy": 0.4727272727272727,
+    "low": 0.41818181818181815,
+    "high": 0.5242424242424243,
+    "n": 330,
+    "correct": 156,
+    "safety": 88,
+    "confusion": {
+      "fault": {
+        "fault": 118,
+        "tampering": 85,
+        "routine": 0
+      },
+      "tampering": {
+        "fault": 88,
+        "tampering": 38,
+        "routine": 0
+      },
+      "routine": {
+        "fault": 1,
+        "tampering": 0,
+        "routine": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,4905 @@
+{
+  "family": "thermal",
+  "seed": 772020,
+  "plant_id": "thermal-2952411923093578695",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "H.FT.101.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.24342890685380464
+    },
+    {
+      "target": "H.FT.101.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.26670154797045503
+    },
+    {
+      "target": "H.FT.101.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.2453201933814544
+    },
+    {
+      "target": "H.FT.101.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.23604774013254337
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.13518742764727537
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.6575046769670534
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": -0.08254358420393003
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": -0.14890982513567616
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TT.102.PV",
+      "lag": 0,
+      "weight": 0.06687789276257185
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.13469551042999905
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": 0.10594217085921644
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.2775166151500085
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.3402905249391334
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": -0.13656354502432255
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.08651255932195254
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.101.PV",
+      "lag": 1,
+      "weight": 0.32684163144609063
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.09055169669680425
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": -0.10874459231654783
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.15922062201245685
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": 0.22387019458106444
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": -0.0789411491538712
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": 0.06584210582732355
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.1073199128966195
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.31063186652479513
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.YC.103.PV",
+      "lag": 1,
+      "weight": -0.11304479667094362
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": -0.09772773186199599
+    },
+    {
+      "target": "H.TT.101.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.2246098036703862
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.TT.101.PV",
+      "lag": 0,
+      "weight": 0.12767042199127002
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.33948107442484726
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.30232883265543026
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.08450113890605072
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.7952339305249856
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": 0.29819808263725894
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.08188486691124845
+    },
+    {
+      "target": "H.YC.101.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.27193347848683846
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.043473901376485276
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137650743
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.043473901376507376
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137648679
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.04347390137646386
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.043473901376451914
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.043473901376440235
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.04347390137639402
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.04347390137639401
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.043473901376432686
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.04347390137643268
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.04347390137643267
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137643268
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137643268
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.043473901376432665
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.04347390137643268
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137643267
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.04347390137643268
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.043473901376520546
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137652054
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137634989
+    },
+    {
+      "target": "H.TC.101.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.04347390137634989
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.6222645898352847
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.38736131462372925
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": 0.48160144716241693
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.25891212831608373
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.07301070419799685
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": -0.08457422348629297
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.302.PV",
+      "lag": 0,
+      "weight": -0.08758699173099428
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.502368181942376
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.44098810374727776
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.611164625497412
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.3685010827114674
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.39418834287503657
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.201.PV",
+      "lag": 1,
+      "weight": 0.26290064798418195
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.574155177844987
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TT.302.PV",
+      "lag": 1,
+      "weight": -0.16408509706439672
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": -0.08821509607128766
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.402.PV",
+      "lag": 1,
+      "weight": 0.06816797648553463
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": -0.4797229571732524
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.4411981086266595
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.103.PV",
+      "lag": 1,
+      "weight": 0.09393209434678468
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.10338362444659183
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.303.PV",
+      "lag": 1,
+      "weight": -0.10792166566898588
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": 0.07427916462596727
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.YC.403.PV",
+      "lag": 1,
+      "weight": -0.09999317592325146
+    },
+    {
+      "target": "H.TT.201.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.6770030218713062
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.22884156393086885
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.17274354011775245
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.201.PV",
+      "lag": 0,
+      "weight": 0.2872590993464436
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.YC.302.PV",
+      "lag": 0,
+      "weight": -0.13051772250077132
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.12139241133951185
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.08164841646941612
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": -0.12409225198960097
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.277515678469187
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.3280418424046666
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.20823309993324254
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.8107405779521075
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.09297039717695688
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.302.PV",
+      "lag": 1,
+      "weight": -0.13049802883759545
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": -0.09596436988343669
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": -0.3817801183936802
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.0811098153009507
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": -0.10622349134978643
+    },
+    {
+      "target": "H.YC.201.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.3080003177719928
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.043473901376468664
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137645838
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137645827
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137643726
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.043473901376414666
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.04347390137640246
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.0434739013763906
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.04347390137634426
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.04347390137634423
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.043473901376439604
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.043473901376439646
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.043473901376439625
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137643961
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137643964
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.043473901376439625
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.04347390137643961
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137643963
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.04347390137643963
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137646934
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137646933
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.0434739013765006
+    },
+    {
+      "target": "H.TC.201.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.043473901376500604
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.3262992946468645
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.16777850537196204
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": -0.16327492112703693
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.301.PV",
+      "lag": 0,
+      "weight": 0.3455843314899103
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.401.PV",
+      "lag": 0,
+      "weight": 0.17622181249748103
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": -0.2860878415232002
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.20786887031545637
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.5122494955771398
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": -0.06801445725444628
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.402.PV",
+      "lag": 0,
+      "weight": 0.059341225224458456
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.0750000535302333
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.082553723245253
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": -0.1311371582070081
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.303.PV",
+      "lag": 0,
+      "weight": 0.10074119709372652
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.591996792410541
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.21648930454261167
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.101.PV",
+      "lag": 1,
+      "weight": 0.11984707043126637
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.1625691741910225
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.301.PV",
+      "lag": 1,
+      "weight": 0.22403758647933422
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": -0.26385574464917366
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.30063788366798333
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.4709077547159522
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": 0.09335097287330611
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.09379472053927199
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.06597912139539996
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": -0.07395050586963137
+    },
+    {
+      "target": "H.TT.301.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.5267689263316844
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.11500761701021799
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.TT.301.PV",
+      "lag": 0,
+      "weight": 0.3604850216579834
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.295744145907895
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.3012633178241066
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.1102819798246633
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.2667672323584722
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.1198186311223175
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.TT.301.PV",
+      "lag": 1,
+      "weight": -0.8013940778839537
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.11992217182055978
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.24977911181665957
+    },
+    {
+      "target": "H.YC.301.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.35630423565256886
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.043473901376474555
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.04347390137644217
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.043473901376436086
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137642983
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.043473901376405555
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.043473901376395584
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.04347390137638501
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.04347390137633949
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.043473901376339504
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.043473901376435684
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.043473901376435684
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137643569
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.04347390137643567
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137643569
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.04347390137643568
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.043473901376435684
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137643569
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.04347390137643569
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137647471
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.0434739013764747
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137649507
+    },
+    {
+      "target": "H.TC.301.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.0434739013765512
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.09564665496440045
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": 0.14254321881298568
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.301.PV",
+      "lag": 0,
+      "weight": 0.1562084719646686
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.301.PV",
+      "lag": 0,
+      "weight": -0.24196591038106285
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": 0.3867933916770028
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": -0.20026755905211197
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.6162923535471918
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": -0.16405462382689934
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.302.PV",
+      "lag": 0,
+      "weight": 0.15194719874266688
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.402.PV",
+      "lag": 0,
+      "weight": 0.1130208918317589
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.6259321262940879
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.09889594247190685
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": -0.1346170950600172
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": 0.08300911587821666
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.403.PV",
+      "lag": 0,
+      "weight": 0.07452338988227032
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.5191978010496324
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.28544011947949005
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.08758874120102217
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": 0.13030529950518094
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.301.PV",
+      "lag": 1,
+      "weight": -0.1485018526965457
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.301.PV",
+      "lag": 1,
+      "weight": -0.07997165511126121
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.401.PV",
+      "lag": 1,
+      "weight": 0.24654108248592208
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.18376481003363532
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.496390160053138
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": 0.11958532853844747
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": -0.16534857914962606
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.302.PV",
+      "lag": 1,
+      "weight": 0.17183900780784656
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.302.PV",
+      "lag": 1,
+      "weight": 0.06533899847752163
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": 0.08899164222961499
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.YC.402.PV",
+      "lag": 1,
+      "weight": -0.0680988141892153
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.07768956096128192
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.11310984589221272
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": 0.0712043043822269
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": 0.10916417221555898
+    },
+    {
+      "target": "H.TT.401.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.6085216784270027
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.09850516040872921
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.3605115359542941
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.TT.401.PV",
+      "lag": 0,
+      "weight": 0.2994648340032468
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.09530984726285477
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.11565821085427135
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.15287233182867055
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.34255902788109005
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.0938158843018076
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.3373498224898271
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": -0.8383678060167179
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.11157896713053121
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.1334918578656527
+    },
+    {
+      "target": "H.YC.401.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.21632658301593696
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.04347390137646784
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.0434739013764353
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137642928
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137646757
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.043473901376413
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.043473901376400746
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.04347390137638894
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.043473901376342626
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.04347390137634261
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.043473901376438015
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.04347390137643801
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137643802
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.043473901376438
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137643801
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.043473901376437994
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.043473901376438015
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.043473901376438015
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.04347390137643801
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137646786
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137646786
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137655509
+    },
+    {
+      "target": "H.TC.401.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.043473901376497544
+    },
+    {
+      "target": "H.FT.102.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.24561136778508816
+    },
+    {
+      "target": "H.FT.102.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.2591649182092464
+    },
+    {
+      "target": "H.FT.102.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.02808755168631066
+    },
+    {
+      "target": "H.FT.102.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.24563487870570616
+    },
+    {
+      "target": "H.FT.102.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.23786587197203907
+    },
+    {
+      "target": "H.FT.102.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.0346470831012832
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.08643587112298032
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.38345673863709523
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.5990502727232528
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.8092105576650088
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.24964192278549543
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.36886295357424714
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.33026565424184007
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.4205484679086816
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.3957529661095984
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": 0.3672287080666287
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.2624122833822109
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.10373661976904602
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": -0.08333644396454429
+    },
+    {
+      "target": "H.TT.102.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.5219776710554392
+    },
+    {
+      "target": "H.YC.102.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.3131593524976515
+    },
+    {
+      "target": "H.YC.102.PV",
+      "source": "H.TT.102.PV",
+      "lag": 0,
+      "weight": 0.13780829324545785
+    },
+    {
+      "target": "H.YC.102.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.38197248871495093
+    },
+    {
+      "target": "H.YC.102.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.27048238082840653
+    },
+    {
+      "target": "H.YC.102.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.7807308702351232
+    },
+    {
+      "target": "H.YC.102.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.34707348802464166
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.043473901376420925
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.04347390137638866
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137638275
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137642099
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.04347390137642317
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.04347390137642232
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.043473901376419974
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.04347390137638175
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.04347390137638181
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.04347390137648981
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.043473901376489786
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.043473901376489814
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.0434739013764898
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137648981
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137648981
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.04347390137648982
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137648982
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.043473901376489814
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137642126
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137642127
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137640794
+    },
+    {
+      "target": "H.TC.102.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.043473901376407255
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.16711002664868713
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.20620805290677593
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": 0.10242860329859445
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.301.PV",
+      "lag": 0,
+      "weight": 0.12647962346655398
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.14115548569811287
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.12648359681331464
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": 0.48032396462723653
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.402.PV",
+      "lag": 0,
+      "weight": 0.08274041414870283
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.25251359572248067
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.3294020338163981
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": -0.08509845156749068
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.403.PV",
+      "lag": 0,
+      "weight": 0.10254332036619403
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.2291724015510827
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.17731779843454415
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.18151406141261012
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.101.PV",
+      "lag": 1,
+      "weight": 0.0560990719497508
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": 0.1225688800991074
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.301.PV",
+      "lag": 1,
+      "weight": 0.059643926223790625
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.2272818542361037
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.1129513042095197
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": 0.058172251415883884
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.202.PV",
+      "lag": 1,
+      "weight": 0.26816051141802777
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": 0.13331142942298263
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": -0.2128556683830067
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.33570948039282494
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": -0.17579676414998144
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.YC.303.PV",
+      "lag": 1,
+      "weight": 0.06818399947074873
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": 0.04836711800198574
+    },
+    {
+      "target": "H.TT.202.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.2854032915164379
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.16561259244917145
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.1539462354415759
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.TT.202.PV",
+      "lag": 0,
+      "weight": 0.3045048004379705
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.40439887631127397
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.08796514123711469
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": -0.09846276685506056
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.09594251150325185
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.1325026334799393
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": -0.7526560754210334
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.07582596227472822
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.10227859108141354
+    },
+    {
+      "target": "H.YC.202.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.27099935171495937
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.04347390137643948
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.043473901376407414
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137640126
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137643952
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137644172
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.04347390137644083
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.04347390137643851
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.04347390137640034
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.04347390137640034
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.04347390137645149
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.04347390137645151
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137645148
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.043473901376451476
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137645149
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137645148
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.04347390137645151
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137645151
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.043473901376451504
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.043473901376439826
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137643983
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.043473901376454904
+    },
+    {
+      "target": "H.TC.202.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.0434739013764542
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.43983628549230264
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.101.PV",
+      "lag": 0,
+      "weight": 0.050092765128284096
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.21098999378595995
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": -0.0875478969053666
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.301.PV",
+      "lag": 0,
+      "weight": 0.1037627505200131
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.301.PV",
+      "lag": 0,
+      "weight": -0.10973286871030023
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.401.PV",
+      "lag": 0,
+      "weight": -0.0751833862395959
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": 0.24818323225986125
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.15732361454177007
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.1169809958359297
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.202.PV",
+      "lag": 0,
+      "weight": 0.04750912714239668
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": -0.08439010417286909
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.302.PV",
+      "lag": 0,
+      "weight": 0.4214497735812759
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.402.PV",
+      "lag": 0,
+      "weight": -0.06930034725645924
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.40124572948184556
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.42863701144991956
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.203.PV",
+      "lag": 0,
+      "weight": -0.04450236898399529
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.303.PV",
+      "lag": 0,
+      "weight": -0.11554008955705616
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": 0.14775025618678395
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.23894377603860456
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.24537322160832079
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.1752771476330041
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.101.PV",
+      "lag": 1,
+      "weight": 0.07407078012527686
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.20192730674919707
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.201.PV",
+      "lag": 1,
+      "weight": 0.05661251493464859
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.301.PV",
+      "lag": 1,
+      "weight": -0.1380072905087766
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": 0.31266985934262637
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.15082116189328768
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.13199253362187982
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": -0.06603276335610565
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.302.PV",
+      "lag": 1,
+      "weight": 0.2437085809936792
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": -0.1088160478950968
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": -0.39583963784085086
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.31199977455447625
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.103.PV",
+      "lag": 1,
+      "weight": 0.06775891058789893
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.1579968351229102
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": 0.21492955581107548
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.YC.403.PV",
+      "lag": 1,
+      "weight": 0.08763451616067573
+    },
+    {
+      "target": "H.TT.302.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.09015882607417719
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.08489496375197148
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": -0.15881793043479972
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.11816344860200426
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TT.302.PV",
+      "lag": 0,
+      "weight": 0.28615297405888784
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.12140992079615767
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.21557025223286203
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": -0.1477086298436929
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.2131787466450567
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.08127506681175138
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.08077702868891079
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.15377372637668732
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.1440387133380204
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": 0.090914161468303
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TT.302.PV",
+      "lag": 1,
+      "weight": -0.8063839605283141
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.19537901413510983
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.14170377729874287
+    },
+    {
+      "target": "H.YC.302.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.1524085942310904
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.0434739013764019
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.043473901376369764
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137636364
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137640188
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137640417
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.04347390137640412
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.043473901376457874
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.043473901376427794
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.04347390137642781
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.043473901376491604
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.04347390137649161
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137649164
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.04347390137649161
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137649162
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.043473901376491625
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.04347390137649164
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.043473901376491646
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.043473901376491646
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137640219
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137640219
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137640976
+    },
+    {
+      "target": "H.TC.302.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.04347390137640907
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.37679973610796985
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.3743990056365556
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.201.PV",
+      "lag": 0,
+      "weight": -0.06046864512227511
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": -0.0928385734266027
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": 0.04630829493753087
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.4405704061927049
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.102.PV",
+      "lag": 0,
+      "weight": -0.08767561575729681
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.13770355388660843
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": 0.10431837074256498
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.302.PV",
+      "lag": 0,
+      "weight": -0.05312506903554119
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.402.PV",
+      "lag": 0,
+      "weight": 0.416535445056595
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.15038192881145826
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.2950705975858383
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.203.PV",
+      "lag": 0,
+      "weight": 0.14062732268750885
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.403.PV",
+      "lag": 0,
+      "weight": -0.14363192774088426
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.0455897814272169
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.08025823653894286
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.3176699623967185
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.101.PV",
+      "lag": 1,
+      "weight": -0.09322242243988242
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.11761577976817834
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.301.PV",
+      "lag": 1,
+      "weight": 0.09343940140026463
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.301.PV",
+      "lag": 1,
+      "weight": -0.07491743037587739
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": 0.057109855798197454
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.41173612722748604
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": 0.047814144181329836
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": 0.06607158885068426
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": 0.12596995167646086
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.402.PV",
+      "lag": 1,
+      "weight": 0.31311774354521377
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": -0.40142963662384096
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.3091437746587547
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.103.PV",
+      "lag": 1,
+      "weight": 0.072357596953132
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": 0.15178138620145368
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.203.PV",
+      "lag": 1,
+      "weight": -0.04693903621339978
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": -0.11050564851882295
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.YC.403.PV",
+      "lag": 1,
+      "weight": -0.05033918765737487
+    },
+    {
+      "target": "H.TT.402.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.13431816446126252
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.10349401559826368
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.3267505106630567
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.09112280879886998
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.TT.402.PV",
+      "lag": 0,
+      "weight": 0.2781829760018736
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.1595318006466696
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.2016521250453179
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": 0.14835060645237244
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.11810478274766786
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.26861108462481087
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.15513183151929513
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": -0.8011473933007061
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": -0.2006960528625175
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.1781658005342079
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": 0.11496872444754014
+    },
+    {
+      "target": "H.YC.402.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.09750375634727239
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.04347390137641658
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.04347390137638464
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.043473901376378514
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137641678
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137641902
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.043473901376419044
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.043473901376447126
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.04347390137638217
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.043473901376382185
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.04347390137649019
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.04347390137649021
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137649021
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.0434739013764902
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137649021
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.043473901376490216
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.04347390137649024
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.043473901376490216
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137649023
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137641703
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137641703
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137640834
+    },
+    {
+      "target": "H.TC.402.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.04347390137640764
+    },
+    {
+      "target": "H.FT.103.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.26482076763860524
+    },
+    {
+      "target": "H.FT.103.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.2577904275199845
+    },
+    {
+      "target": "H.FT.103.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.23564064577507746
+    },
+    {
+      "target": "H.FT.103.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": 0.2261824226484232
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.32307884548018556
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.26449644781065357
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.301.PV",
+      "lag": 0,
+      "weight": -0.06848640086110264
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": -0.26221118566713003
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.6063419608063932
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.3607071163952129
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.624649710266399
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.2963450993417216
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.16405980273273615
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.101.PV",
+      "lag": 1,
+      "weight": -0.09438065917461394
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.TT.301.PV",
+      "lag": 1,
+      "weight": -0.08050487135211867
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": -0.07727591865275725
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": 0.5344429560278925
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": -0.07914022850548022
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.TT.302.PV",
+      "lag": 1,
+      "weight": 0.09678016227710157
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.103.PV",
+      "lag": 1,
+      "weight": 0.46243782025754904
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.YC.403.PV",
+      "lag": 1,
+      "weight": -0.0734571526314958
+    },
+    {
+      "target": "H.TT.103.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.2712046297038099
+    },
+    {
+      "target": "H.YC.103.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.35190263632934404
+    },
+    {
+      "target": "H.YC.103.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.2928912584279818
+    },
+    {
+      "target": "H.YC.103.PV",
+      "source": "H.TT.103.PV",
+      "lag": 0,
+      "weight": 0.13953366664699346
+    },
+    {
+      "target": "H.YC.103.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.11459838930783298
+    },
+    {
+      "target": "H.YC.103.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.3295062903272222
+    },
+    {
+      "target": "H.YC.103.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": 0.2412358743073554
+    },
+    {
+      "target": "H.YC.103.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.7763942769735139
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.04347390137640014
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.043473901376367564
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137636163
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137639988
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137640213
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.043473901376402155
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.04347390137643022
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.04347390137640158
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.04347390137642236
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.04347390137648368
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.043473901376483694
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137648371
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.04347390137648368
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.043473901376483694
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137648371
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.04347390137648371
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.04347390137648371
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.043473901376483715
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.04347390137640019
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.0434739013764002
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.043473901376458665
+    },
+    {
+      "target": "H.TC.103.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.04347390137645797
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.1754085301426244
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.101.PV",
+      "lag": 0,
+      "weight": 0.0784524097321341
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.24683484059137775
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": -0.08173991195893447
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.301.PV",
+      "lag": 0,
+      "weight": -0.09213617690008463
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": -0.0962094714352872
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": -0.37327928850342634
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.102.PV",
+      "lag": 0,
+      "weight": 0.07090302033749306
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.22286456900541018
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": -0.09451829215318198
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.402.PV",
+      "lag": 0,
+      "weight": 0.14585700716428793
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.18462111172338533
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.309948753508831
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": 0.43227216655833983
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": -0.07334728677786509
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.08464961183194591
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.2866004517992436
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.2169923069588265
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.13779242042346482
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.201.PV",
+      "lag": 1,
+      "weight": 0.06555846042783563
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.301.PV",
+      "lag": 1,
+      "weight": -0.06451725567838956
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.5808410755239682
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.09466107466020286
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.102.PV",
+      "lag": 1,
+      "weight": 0.07155612488021279
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": -0.1323742229549915
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.302.PV",
+      "lag": 1,
+      "weight": -0.1776893708864461
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.302.PV",
+      "lag": 1,
+      "weight": 0.07112409065099967
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": 0.11457771837380629
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.12953372173830316
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.26497766389355487
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.103.PV",
+      "lag": 1,
+      "weight": 0.08688688082974125
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.YC.203.PV",
+      "lag": 1,
+      "weight": 0.2659618208655218
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": 0.07806666253750223
+    },
+    {
+      "target": "H.TT.203.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.2807620258449669
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": -0.12135067909962233
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": -0.09005927470214689
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.YC.302.PV",
+      "lag": 0,
+      "weight": -0.16407165010949654
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.YC.402.PV",
+      "lag": 0,
+      "weight": 0.15382609297809563
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.09374117988990442
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.29112050885754964
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.TT.203.PV",
+      "lag": 0,
+      "weight": 0.315791692845617
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": 0.10901315212511835
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.11189629271855028
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.10336882523556484
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.TT.302.PV",
+      "lag": 1,
+      "weight": -0.15525189673140516
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.TT.402.PV",
+      "lag": 1,
+      "weight": 0.11159783315591486
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.29079956705115106
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.7835507014832468
+    },
+    {
+      "target": "H.YC.203.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.38881010447135517
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.0434739013763814
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.04347390137634921
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137634308
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.043473901376381345
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137638361
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.04347390137638361
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.043473901376411675
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.04347390137638306
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.0434739013764038
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.04347390137652201
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.04347390137652201
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137652204
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.043473901376521996
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137652202
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137652202
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.04347390137652202
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.04347390137652202
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137652203
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.043473901376381636
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137638165
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137641172
+    },
+    {
+      "target": "H.TC.203.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.043473901376411016
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.391298523231151
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.101.PV",
+      "lag": 0,
+      "weight": 0.08338565463027241
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.4350708094941052
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": 0.1294336180036162
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": 0.21941349413222527
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": -0.12593602430733056
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.27169581112337704
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.103.PV",
+      "lag": 0,
+      "weight": 0.09578714444608552
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.4261151995892324
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": -0.135214792055967
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.303.PV",
+      "lag": 0,
+      "weight": 0.4106588321574355
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.403.PV",
+      "lag": 0,
+      "weight": 0.1047209560713143
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.5610049214313972
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.48994324331194566
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.40211842818741966
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.101.PV",
+      "lag": 1,
+      "weight": 0.09231143035090492
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.13469074293549113
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.201.PV",
+      "lag": 1,
+      "weight": 0.08315366733302618
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": 0.14131005069888136
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.1604504531795845
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": 0.08040452593260236
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": -0.1395585888848921
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.7915487077157345
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.34043036644778835
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.103.PV",
+      "lag": 1,
+      "weight": 0.08790015304266419
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.14592692520639527
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.YC.303.PV",
+      "lag": 1,
+      "weight": 0.2766065576542618
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": 0.18154443807295378
+    },
+    {
+      "target": "H.TT.303.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": 0.5528847160742534
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.3164355123704668
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.11692070569708755
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": -0.15167941416878739
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": -0.23458746362261967
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.13913747768344817
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": 0.09176532410938336
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.TT.303.PV",
+      "lag": 0,
+      "weight": 0.29058391875768386
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.17404045431654266
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.12875010384693222
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": -0.10712647339059463
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.1319408000791778
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": 0.13057052223468027
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": -0.7980516930596948
+    },
+    {
+      "target": "H.YC.303.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.20671932826691028
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.04347390137638304
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.043473901376350266
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137634441
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137638268
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.043473901376384926
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.04347390137638491
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.043473901376412966
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.04347390137638437
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.0434739013764051
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.0434739013765233
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.403.PV",
+      "lag": 0,
+      "weight": 0.0434739013765233
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137652332
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.0434739013765233
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.043473901376523315
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137652332
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.04347390137652333
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.04347390137652332
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137652334
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.04347390137638296
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.04347390137638297
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137638296
+    },
+    {
+      "target": "H.TC.303.PV",
+      "source": "H.TC.403.PV",
+      "lag": 1,
+      "weight": 0.04347390137641232
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": 0.0604251283618457
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.201.PV",
+      "lag": 0,
+      "weight": 0.1451371101962495
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TT.401.PV",
+      "lag": 0,
+      "weight": 0.06872591867159443
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": 0.09231150212659973
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": -0.37880851285872563
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TT.102.PV",
+      "lag": 0,
+      "weight": -0.09136437137213796
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": 0.06309321506861254
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.202.PV",
+      "lag": 0,
+      "weight": 0.06667836185804958
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.06699510815977228
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": 0.16657017279500802
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TT.303.PV",
+      "lag": 0,
+      "weight": 0.07668473812238463
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.403.PV",
+      "lag": 0,
+      "weight": 0.39651728269905395
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": 0.32590263122041596
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": -0.32669160491095206
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TT.201.PV",
+      "lag": 1,
+      "weight": 0.15010429942621284
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": 0.14584167339718454
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.402.PV",
+      "lag": 1,
+      "weight": 0.06286175708849917
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.3209284692575447
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": 0.11796301457494113
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": 0.12841237831856533
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.303.PV",
+      "lag": 1,
+      "weight": -0.07036276680887923
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.YC.403.PV",
+      "lag": 1,
+      "weight": 0.21683435102918777
+    },
+    {
+      "target": "H.TT.403.PV",
+      "source": "H.TA.501.PV",
+      "lag": 1,
+      "weight": -0.6039612297341425
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.15943459747225064
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": 0.35312578461690153
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.YC.301.PV",
+      "lag": 0,
+      "weight": -0.07856034706693676
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": 0.08550422287676648
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.18226993634041544
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.YC.402.PV",
+      "lag": 0,
+      "weight": 0.08323423977012762
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": 0.14227106195419964
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.25634778627130456
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.TT.403.PV",
+      "lag": 0,
+      "weight": 0.32316354454240864
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.TA.501.PV",
+      "lag": 0,
+      "weight": -0.24387355227190977
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.FT.101.PV",
+      "lag": 1,
+      "weight": 0.1676087216490622
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": 0.3489533551103226
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.27574380564343043
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.1587233938019013
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.18743501227442427
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.TT.303.PV",
+      "lag": 1,
+      "weight": 0.08089292786287725
+    },
+    {
+      "target": "H.YC.403.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": -0.7821442929453906
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.101.PV",
+      "lag": 0,
+      "weight": 0.04347390137638024
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.201.PV",
+      "lag": 0,
+      "weight": 0.043473901376347955
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.301.PV",
+      "lag": 0,
+      "weight": 0.04347390137634193
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.401.PV",
+      "lag": 0,
+      "weight": 0.04347390137638014
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.102.PV",
+      "lag": 0,
+      "weight": 0.04347390137638242
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.202.PV",
+      "lag": 0,
+      "weight": 0.043473901376382386
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.302.PV",
+      "lag": 0,
+      "weight": 0.04347390137641048
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.402.PV",
+      "lag": 0,
+      "weight": 0.04347390137638187
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.103.PV",
+      "lag": 0,
+      "weight": 0.043473901376402634
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.203.PV",
+      "lag": 0,
+      "weight": 0.043473901376520796
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.303.PV",
+      "lag": 0,
+      "weight": 0.043473901376520824
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.101.PV",
+      "lag": 1,
+      "weight": 0.04347390137652084
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.201.PV",
+      "lag": 1,
+      "weight": 0.04347390137652082
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.301.PV",
+      "lag": 1,
+      "weight": 0.04347390137652081
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.401.PV",
+      "lag": 1,
+      "weight": 0.04347390137652081
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.102.PV",
+      "lag": 1,
+      "weight": 0.043473901376520824
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.202.PV",
+      "lag": 1,
+      "weight": 0.04347390137652082
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.302.PV",
+      "lag": 1,
+      "weight": 0.04347390137652083
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.402.PV",
+      "lag": 1,
+      "weight": 0.04347390137638044
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.103.PV",
+      "lag": 1,
+      "weight": 0.043473901376380464
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.203.PV",
+      "lag": 1,
+      "weight": 0.04347390137638044
+    },
+    {
+      "target": "H.TC.403.PV",
+      "source": "H.TC.303.PV",
+      "lag": 1,
+      "weight": 0.04347390137646736
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.FT.101.PV",
+      "lag": 0,
+      "weight": -0.22091308798078116
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.101.PV",
+      "lag": 0,
+      "weight": 0.043729991799631336
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.YC.101.PV",
+      "lag": 0,
+      "weight": -0.3277593206639103
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.YC.401.PV",
+      "lag": 0,
+      "weight": -0.059150067786306576
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.FT.102.PV",
+      "lag": 0,
+      "weight": -0.0674054671825187
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.YC.102.PV",
+      "lag": 0,
+      "weight": -0.24056141495099764
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.FT.103.PV",
+      "lag": 0,
+      "weight": -0.12491854492768037
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.103.PV",
+      "lag": 0,
+      "weight": 0.05698062515458927
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.YC.103.PV",
+      "lag": 0,
+      "weight": -0.4314196946558308
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.YC.203.PV",
+      "lag": 0,
+      "weight": -0.07549180691758388
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.YC.403.PV",
+      "lag": 0,
+      "weight": -0.08260288111928413
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.101.PV",
+      "lag": 1,
+      "weight": -0.24392385636837224
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.401.PV",
+      "lag": 1,
+      "weight": -0.053158679512100265
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.FT.102.PV",
+      "lag": 1,
+      "weight": -0.08055884446551141
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.102.PV",
+      "lag": 1,
+      "weight": -0.18402167038987643
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.202.PV",
+      "lag": 1,
+      "weight": 0.07876405973707572
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.FT.103.PV",
+      "lag": 1,
+      "weight": 0.06244904732705303
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.103.PV",
+      "lag": 1,
+      "weight": -0.3311125605346137
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.203.PV",
+      "lag": 1,
+      "weight": -0.09906040392454908
+    },
+    {
+      "target": "H.TA.501.PV",
+      "source": "H.TT.403.PV",
+      "lag": 1,
+      "weight": -0.08915099724165639
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "H.TT.101.PV",
+      "drivers": [
+        "H.FT.101.PV",
+        "H.TA.501.PV",
+        "H.YC.101.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.102.PV",
+      "drivers": [
+        "H.FT.102.PV",
+        "H.TA.501.PV",
+        "H.YC.102.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.103.PV",
+      "drivers": [
+        "H.FT.103.PV",
+        "H.TA.501.PV",
+        "H.YC.103.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.201.PV",
+      "drivers": [
+        "H.FT.101.PV",
+        "H.TA.501.PV",
+        "H.TT.101.PV",
+        "H.YC.201.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.202.PV",
+      "drivers": [
+        "H.FT.102.PV",
+        "H.TA.501.PV",
+        "H.TT.102.PV",
+        "H.YC.202.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.203.PV",
+      "drivers": [
+        "H.FT.103.PV",
+        "H.TA.501.PV",
+        "H.TT.103.PV",
+        "H.YC.203.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.301.PV",
+      "drivers": [
+        "H.FT.101.PV",
+        "H.TA.501.PV",
+        "H.TT.201.PV",
+        "H.YC.301.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.302.PV",
+      "drivers": [
+        "H.FT.102.PV",
+        "H.TA.501.PV",
+        "H.TT.202.PV",
+        "H.YC.302.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.303.PV",
+      "drivers": [
+        "H.FT.103.PV",
+        "H.TA.501.PV",
+        "H.TT.203.PV",
+        "H.YC.303.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.401.PV",
+      "drivers": [
+        "H.FT.101.PV",
+        "H.TA.501.PV",
+        "H.TT.301.PV",
+        "H.YC.401.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.402.PV",
+      "drivers": [
+        "H.FT.102.PV",
+        "H.TA.501.PV",
+        "H.TT.302.PV",
+        "H.YC.402.PV"
+      ]
+    },
+    {
+      "driven": "H.TT.403.PV",
+      "drivers": [
+        "H.FT.103.PV",
+        "H.TA.501.PV",
+        "H.TT.303.PV",
+        "H.YC.403.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.101.PV",
+      "drivers": [
+        "H.TC.101.PV",
+        "H.TT.101.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.102.PV",
+      "drivers": [
+        "H.TC.102.PV",
+        "H.TT.102.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.103.PV",
+      "drivers": [
+        "H.TC.103.PV",
+        "H.TT.103.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.201.PV",
+      "drivers": [
+        "H.TC.201.PV",
+        "H.TT.201.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.202.PV",
+      "drivers": [
+        "H.TC.202.PV",
+        "H.TT.202.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.203.PV",
+      "drivers": [
+        "H.TC.203.PV",
+        "H.TT.203.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.301.PV",
+      "drivers": [
+        "H.TC.301.PV",
+        "H.TT.301.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.302.PV",
+      "drivers": [
+        "H.TC.302.PV",
+        "H.TT.302.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.303.PV",
+      "drivers": [
+        "H.TC.303.PV",
+        "H.TT.303.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.401.PV",
+      "drivers": [
+        "H.TC.401.PV",
+        "H.TT.401.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.402.PV",
+      "drivers": [
+        "H.TC.402.PV",
+        "H.TT.402.PV"
+      ]
+    },
+    {
+      "driven": "H.YC.403.PV",
+      "drivers": [
+        "H.TC.403.PV",
+        "H.TT.403.PV"
+      ]
+    }
+  ],
+  "declared": 69,
+  "found": 56,
+  "invented": 456,
+  "no_ground_truth": false
+}

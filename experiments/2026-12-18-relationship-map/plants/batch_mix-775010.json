@@ -1,0 +1,3375 @@
+{
+  "family": "batch_mix",
+  "seed": 775010,
+  "plant_id": "batch-mix-775010",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": 1.0727987341066143
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": 0.11316185840131596
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": 0.5009039179669931
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": -0.5825132699490024
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 0,
+      "weight": -0.10930953556625263
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": -0.12596216028212598
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.16850336338564958
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.1536047580763179
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": 0.1586578565895224
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": -0.15087774503638607
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": 0.22688656044102115
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": 0.1567332872549799
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": 0.30174939449300126
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": -0.37991066747013263
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": -0.1842562153911169
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": -0.17166771479271953
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.207848939264014
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.14122124995458385
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.2539449942048461
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": 0.16572758551403388
+    },
+    {
+      "target": "RX.SI.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": -0.12191173749209264
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 0,
+      "weight": 0.17164177611290393
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": 0.14755282334065692
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": -0.06644475613224914
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -0.08846462277114372
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": 0.1352572105903956
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": -0.05772930741816905
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": 0.45181427409990305
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 0,
+      "weight": -0.064475257646232
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 0,
+      "weight": 0.05066450974161028
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.13308952075123565
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": -0.10248249140425804
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": -0.07554352044649296
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.10603229628200649
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": 0.20922425568579986
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": -0.10114107002948858
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": -0.3973180680563497
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": -0.06474293957737509
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 1,
+      "weight": 0.08494967390203245
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": -0.07595508365869238
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": 0.3764373618648009
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": 0.04813858891778766
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 1,
+      "weight": -0.05184674792051211
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": 0.3923710611423585
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": -0.1442387315878273
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": 0.13329127565870838
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 1,
+      "weight": 0.11869863738081886
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.24980777117480596
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.21877307263026144
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": -0.18667654725286345
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": 0.05202166080156729
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.23263326700874706
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": 0.19510703077897065
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": -0.061020929362016994
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": 0.14301525191816486
+    },
+    {
+      "target": "RX.WI.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": -0.08663956808825181
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 0,
+      "weight": -0.1335373709729289
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": 0.12153280735291888
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 0,
+      "weight": -0.055554279161238236
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": -0.11986484711532652
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 0,
+      "weight": -0.09155038041676129
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -0.13222267777655866
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": 0.0739327848393306
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 0,
+      "weight": -0.07921354251030507
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": 0.35921330102850046
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 0,
+      "weight": -0.15101333190341765
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.07103573881570237
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.06506219686611779
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": -0.07387192657372
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": 0.10173979288525359
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": -0.07188094789116407
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": -0.1357203445732134
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": 0.05863572956392452
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": 0.07682638855089066
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": -0.1410067517475454
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": -0.06321858903417239
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": -0.08542829127736189
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 1,
+      "weight": -0.07347031488237386
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": 0.07999373185009713
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": 0.5384929725507642
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": -0.15849428152214148
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": -0.21661719298765264
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 1,
+      "weight": 0.11347336936898614
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 1,
+      "weight": 0.09589831087953862
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.23439326348813785
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.15302308131802986
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.22775806414144936
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": -0.07079054078922213
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": -0.07230287758738092
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 1,
+      "weight": -0.077101024795134
+    },
+    {
+      "target": "RX.TT.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.07776983158029221
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 0,
+      "weight": 0.6044912477329649
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 0,
+      "weight": -0.09723206574264699
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 0,
+      "weight": 0.12865399185586124
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": -0.0748805930145235
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -0.32705965208781956
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": 0.3950332351134431
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": 0.06269772707859549
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": -0.14043156951007457
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 0,
+      "weight": 0.08157295448840855
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.12827990059516456
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": -0.1803499797662128
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": 0.10779684941082586
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": -0.06819926914795581
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": -0.13953129981505769
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": 0.12997587545230205
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": -0.08617814502532807
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": -0.1125474476270422
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": -0.1532119681083502
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": 0.21277022623950825
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": -0.218101986701526
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": 0.23013403225828102
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": -0.09202796666711488
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": 0.15177349627193337
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": 0.07996170651488894
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 1,
+      "weight": 0.07048482347792223
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": -0.28976291154943085
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": 0.21044701113541012
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": -0.26977687731598843
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": -0.06933063468979642
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": -0.06410059512299641
+    },
+    {
+      "target": "RX.QT.1_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 1,
+      "weight": -0.07002455507021857
+    },
+    {
+      "target": "RX.TC.1_VAL",
+      "source": "RX.TC.11_VAL",
+      "lag": 0,
+      "weight": 0.19993413740485466
+    },
+    {
+      "target": "RX.TC.1_VAL",
+      "source": "RX.TC.21_VAL",
+      "lag": 0,
+      "weight": 0.19993413740505112
+    },
+    {
+      "target": "RX.TC.1_VAL",
+      "source": "RX.TC.11_VAL",
+      "lag": 1,
+      "weight": 0.19993413740504593
+    },
+    {
+      "target": "RX.TC.1_VAL",
+      "source": "RX.TC.21_VAL",
+      "lag": 1,
+      "weight": 0.1999341374049893
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": 0.4320019606648667
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -0.09776123594940611
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": 0.053650579092031296
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": 0.05795371818287311
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.06881945272299482
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": -0.07245677669265266
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": 0.15675185696818564
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.15327811777311676
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": -0.20011918470152812
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": -0.04854746612596473
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": -0.17165013942991206
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": -0.043726606140243846
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.12285117537616123
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": -0.07038202979476348
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": 0.41778476421319066
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.04412357628188235
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.04841003130932413
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": 0.21470149432852415
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": -0.045676788867769116
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.26304460076966135
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": -0.054844288996604054
+    },
+    {
+      "target": "RX.TJ.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.07531218585936413
+    },
+    {
+      "target": "RX.YC.1_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 0,
+      "weight": 1.4776912380306033
+    },
+    {
+      "target": "RX.YC.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": 0.3413775616346547
+    },
+    {
+      "target": "RX.YC.1_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": -0.6653021820821514
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 0,
+      "weight": 0.9880897732652232
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 0,
+      "weight": -0.8281959457050458
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": -0.4429483554305667
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -1.555794914251169
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": 1.1861926116525758
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": 0.18726912508108512
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 0,
+      "weight": -0.33904627475332827
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.35684156109067255
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": 0.19586156552058454
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": -0.32014868571038846
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": 0.30978336363736625
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": 0.6411489241973966
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": -0.9686481917794881
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": 0.20850660322830333
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.7081421438846613
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": -0.7936135202485826
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": 0.7087383405731783
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": 0.21303341359923125
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": 0.3098145908190222
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": -0.29667608278636615
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": -0.2457306164072861
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 1,
+      "weight": 0.16398729893214542
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.2836634475620459
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": 0.5415211053780264
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": -0.5455812783770476
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.27160153782924973
+    },
+    {
+      "target": "RX.FE.1_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": -0.19979154753980294
+    },
+    {
+      "target": "RX.SC.1_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": 0.15447939958076473
+    },
+    {
+      "target": "RX.SC.1_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 0,
+      "weight": -0.12652753358346605
+    },
+    {
+      "target": "RX.SC.1_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": 0.8003976883396575
+    },
+    {
+      "target": "RX.SC.1_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": 0.18633001286492004
+    },
+    {
+      "target": "RX.SC.1_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.20793152694995662
+    },
+    {
+      "target": "RX.JI.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 0,
+      "weight": 0.15553666868381572
+    },
+    {
+      "target": "RX.JI.1_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 0,
+      "weight": 0.10989649131664003
+    },
+    {
+      "target": "RX.JI.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": 0.9823900801311258
+    },
+    {
+      "target": "RX.JI.1_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": -0.23718795613916674
+    },
+    {
+      "target": "RX.JI.1_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": -0.09961147776511148
+    },
+    {
+      "target": "RX.JI.1_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": 0.27428765234596436
+    },
+    {
+      "target": "RX.JI.1_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": 0.10317650029866855
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 0,
+      "weight": 1.105463760650235
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.2827074762820087
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 0,
+      "weight": 0.16976448127017568
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.3939357442014107
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": -0.4064746218589335
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": -0.12680647274362516
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": 0.11628569879941203
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": -0.1129620055529972
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": -0.179056886706164
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": -0.1143944776904577
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": 0.2043249729388373
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": -0.17988280301275678
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": -0.20393386325075394
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.11942366215022364
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 1,
+      "weight": 0.18390426759088682
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": 0.2894921023370778
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.19911417453119784
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.23751620663906148
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": 0.11233506422594862
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": -0.1590374570511809
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.1383577126337435
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.2450531527171548
+    },
+    {
+      "target": "RX.SI.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": -0.20864952448058574
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": 0.07251832776062726
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 0,
+      "weight": 0.10503354559850857
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 0,
+      "weight": 0.18851866857326255
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 0,
+      "weight": -0.08165922513497603
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": 0.08179932087226882
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": 0.08240701699084671
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 0,
+      "weight": 0.06133503186297404
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.4188304238722903
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": -0.24309320475813678
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": 0.08372225492131995
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": 0.18725411322594626
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": -0.14908342724678128
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": -0.063884033837243
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": -0.06227484509369021
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": -0.38647684558118217
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": -0.09535365939315897
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 1,
+      "weight": 0.10615988556655065
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.07530828603881146
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": 0.2477100742917717
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": 0.07247612778027178
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.5954723845789999
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.05969784407209942
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 1,
+      "weight": 0.09646457279142773
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.2373667284886751
+    },
+    {
+      "target": "RX.WI.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": -0.27726697919208637
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 0,
+      "weight": -0.032615890354165976
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 0,
+      "weight": 0.1076135168385677
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 0,
+      "weight": 0.08267910761645224
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": 0.03285942180745962
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": 0.0528568377823964
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 0,
+      "weight": 0.04091425362002931
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": -0.06792829831996074
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 0,
+      "weight": -0.04690393958958342
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": -0.09873707801091788
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": 0.07484783967192195
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": -0.0744398080020414
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.32583995303270397
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": 0.04574850469085435
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": -0.06226530140308693
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": -0.03406326516692405
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": 0.10332792522013917
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": 0.19271182450107416
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.04580621243895001
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": 0.05129522998366336
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": 0.09159422645469571
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": 0.04153195031812357
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 1,
+      "weight": -0.08792967198044416
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 1,
+      "weight": -0.10798383154372927
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": -0.096726560680597
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": 0.05368164746993921
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": 0.08335166025569046
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.23282897737294228
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.10603511745963115
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": -0.083749060039117
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": 0.04936689502232695
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 1,
+      "weight": 0.06032727069417767
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.12920652220699783
+    },
+    {
+      "target": "RX.TT.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": -0.08941632081597643
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 0,
+      "weight": -0.08516341303056456
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": 0.061751149239695484
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -0.06320822066085369
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": 0.07150076181916157
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 0,
+      "weight": 0.5891734124945245
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": -0.07914395560359809
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": 0.1838412183821649
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": -0.17561885776374941
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 0,
+      "weight": -0.09474740642437364
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": -0.2851707042203702
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": 0.299622648751412
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": 0.06791859297464722
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": 0.06906305699246179
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": 0.13691194893442524
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": 0.09970627001864474
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": -0.15161832528275862
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.12245958305200089
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": 0.09523693663176584
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": -0.07939750717056966
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": 0.06970388634575635
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": 0.07589485244917134
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 1,
+      "weight": 0.21576522764466116
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": -0.13719744597135694
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": 0.11074458286407265
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": -0.09412069323342548
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": 0.1297265483474769
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": 0.07481529462718181
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": -0.2378868757185546
+    },
+    {
+      "target": "RX.QT.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": 0.21024194722485445
+    },
+    {
+      "target": "RX.TC.11_VAL",
+      "source": "RX.TC.1_VAL",
+      "lag": 0,
+      "weight": 0.19993413740499594
+    },
+    {
+      "target": "RX.TC.11_VAL",
+      "source": "RX.TC.21_VAL",
+      "lag": 0,
+      "weight": 0.19993413740500474
+    },
+    {
+      "target": "RX.TC.11_VAL",
+      "source": "RX.TC.1_VAL",
+      "lag": 1,
+      "weight": 0.19993413740502813
+    },
+    {
+      "target": "RX.TC.11_VAL",
+      "source": "RX.TC.21_VAL",
+      "lag": 1,
+      "weight": 0.19993413740491
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 0,
+      "weight": -0.05804089314469483
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 0,
+      "weight": -0.1406853017567078
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": 0.05187913170468072
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -0.059024962019857845
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": -0.04949839283693865
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": 0.07353850623080131
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.44775364417541885
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.16370011151447594
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": -0.052188807397622675
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": -0.06095100026996719
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": -0.05051005931464491
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": 0.06837165835052351
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 1,
+      "weight": -0.053295478229486805
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": -0.05227567422808163
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 1,
+      "weight": 0.3788212001940722
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.09039218302064723
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.056261121532842844
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.2409374041506518
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 1,
+      "weight": 0.07086642853710282
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.06440707299785851
+    },
+    {
+      "target": "RX.TJ.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": -0.05633481550006224
+    },
+    {
+      "target": "RX.YC.11_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 0,
+      "weight": 1.4030098342387938
+    },
+    {
+      "target": "RX.YC.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.2929046007121943
+    },
+    {
+      "target": "RX.YC.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": -0.17071843999786426
+    },
+    {
+      "target": "RX.YC.11_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": -0.6650905440856384
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 0,
+      "weight": 0.14467182365485898
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 0,
+      "weight": 0.2524100191639735
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": 1.0752465496863306
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": -1.2688228599996152
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 0,
+      "weight": -0.2699926807584672
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": -0.6049177719480172
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": -1.3231960365370574
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": 0.9887468890410994
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 0,
+      "weight": 0.31377501799224766
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.18355714188639952
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": -0.3461192011369954
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.2307969001372598
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": 0.18489139532409463
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 1,
+      "weight": 0.45664883907077947
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": 0.17362174303614622
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": -0.207156185569752
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": 0.21032287133984315
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": -0.16218333402668586
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": 0.6425027421313961
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 1,
+      "weight": -0.8807481474410358
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": -0.1879995019692338
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": -0.5657293812481545
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": 0.3061643687819593
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 1,
+      "weight": -0.14357633408877904
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": -0.4801200519461502
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": 0.40243773809536804
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": 0.23452588562824225
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": 0.20664109208640194
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.20764484622028143
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.13235421090659408
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": 0.1564900787995373
+    },
+    {
+      "target": "RX.FE.11_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": -0.20857513462097266
+    },
+    {
+      "target": "RX.SC.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": -0.1380942404727037
+    },
+    {
+      "target": "RX.SC.11_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.15239799389035844
+    },
+    {
+      "target": "RX.SC.11_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 0,
+      "weight": -0.10846204257593849
+    },
+    {
+      "target": "RX.SC.11_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": 0.8196456970026424
+    },
+    {
+      "target": "RX.SC.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": 0.15524910800576602
+    },
+    {
+      "target": "RX.SC.11_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": -0.17220031194949656
+    },
+    {
+      "target": "RX.JI.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": 0.1310285743406975
+    },
+    {
+      "target": "RX.JI.11_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": 0.10067646371846446
+    },
+    {
+      "target": "RX.JI.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.9233740355896962
+    },
+    {
+      "target": "RX.JI.11_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": -0.21055967241418966
+    },
+    {
+      "target": "RX.JI.11_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 1,
+      "weight": -0.09862227415833916
+    },
+    {
+      "target": "RX.JI.11_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": 0.24121875212870783
+    },
+    {
+      "target": "RX.JI.11_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.09592889499473126
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 0,
+      "weight": 0.17459088084111965
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": -0.13576362117569873
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": 1.1684734107949075
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": 0.16645689468132144
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": -0.35287259918873704
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.24632344105037962
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": 0.3345416500702308
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": -0.27546008704544445
+    },
+    {
+      "target": "RX.SI.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.14322990726062435
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 0,
+      "weight": 0.08501526472023913
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": -0.05143051741472623
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 0,
+      "weight": -0.04904373987285525
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 0,
+      "weight": 0.14096859158429093
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": 0.1049878066620505
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 0,
+      "weight": -0.23898741826521908
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 0,
+      "weight": 0.17545420870933906
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 0,
+      "weight": 0.2664100023893107
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 0,
+      "weight": -0.17399456811663447
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": 0.15667149824172044
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.06448814033286537
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": 0.22459260363633549
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": -0.056498795675206395
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": 0.038816837962854546
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": 0.07737407537503331
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.06500321899381072
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": 0.06462023721099013
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": 0.049611617988786424
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.04835471825099364
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": -0.05036471537578189
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 1,
+      "weight": -0.051124168644808746
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": 0.05985957425583918
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 1,
+      "weight": 0.13604734948424982
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": -0.13014457780699543
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": -0.05941165315611894
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 1,
+      "weight": 0.04753257256845395
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 1,
+      "weight": 0.11215892051491928
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": 0.24956247598965534
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": -0.2587351171149551
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": -0.08354185077494944
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": -0.28388972631173964
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": 0.12438201240338075
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": -0.06798711977940308
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 1,
+      "weight": 0.1931969788914638
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.1635895514115261
+    },
+    {
+      "target": "RX.WI.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": 0.3102325528512863
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 0,
+      "weight": 0.03962622431345509
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": -0.0797720310390164
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 0,
+      "weight": 0.039367467589115746
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": 0.054310973643417595
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 0,
+      "weight": -0.04885804957366
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": 0.09845343820454713
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": 0.22633395110142343
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 0,
+      "weight": 0.07417458638076614
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.033277954212377184
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": 0.09777814160217996
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": 0.04928431969850559
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": -0.06290055640175492
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": -0.08449730132013514
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": -0.14916990527129761
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.12160669059534446
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 1,
+      "weight": 0.03045018239075988
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.WI.1_VAL",
+      "lag": 1,
+      "weight": 0.03484561085975915
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.026188812441329694
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": 0.04317669232364192
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 1,
+      "weight": 0.03351840647276986
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": 0.11510635863290619
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": -0.13510035147198263
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": -0.04058913598257985
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 1,
+      "weight": 0.09251449400222538
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": 0.2458806782545721
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": 0.10243924570276826
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.FE.11_VAL",
+      "lag": 1,
+      "weight": 0.05389317720481759
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": 0.04466425044160638
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": -0.030009734249410096
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": 0.09007366181576126
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": 0.08024345582602685
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": -0.10300968294744359
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 1,
+      "weight": -0.10564078549258081
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": -0.15524470330290285
+    },
+    {
+      "target": "RX.TT.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": 0.15971683010045942
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 0,
+      "weight": -0.06769795823989264
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 0,
+      "weight": -0.12007613022857232
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": -0.0676933583392414
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.WI.11_VAL",
+      "lag": 0,
+      "weight": -0.0706214156797029
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": -0.09799957545684142
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": 0.6240631727932993
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.2313430288890429
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": -0.0991883144412194
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": 0.09301636605215109
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": -0.07971543025043595
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.24985774198524996
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": 0.1730252528130558
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 1,
+      "weight": -0.22885684982104254
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.YC.1_VAL",
+      "lag": 1,
+      "weight": 0.19228589555525352
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": 0.07882332001539576
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": -0.09510155639900292
+    },
+    {
+      "target": "RX.QT.21_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": 0.12135490296158145
+    },
+    {
+      "target": "RX.TC.21_VAL",
+      "source": "RX.TC.1_VAL",
+      "lag": 0,
+      "weight": 0.19993413740490115
+    },
+    {
+      "target": "RX.TC.21_VAL",
+      "source": "RX.TC.11_VAL",
+      "lag": 0,
+      "weight": 0.19993413740484572
+    },
+    {
+      "target": "RX.TC.21_VAL",
+      "source": "RX.TC.1_VAL",
+      "lag": 1,
+      "weight": 0.19993413740501492
+    },
+    {
+      "target": "RX.TC.21_VAL",
+      "source": "RX.TC.11_VAL",
+      "lag": 1,
+      "weight": 0.19993413740499538
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.SI.1_VAL",
+      "lag": 0,
+      "weight": 0.08224212425392527
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 0,
+      "weight": -0.07772153001688197
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.FE.1_VAL",
+      "lag": 0,
+      "weight": 0.08316182666323248
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 0,
+      "weight": 0.09308299152960192
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 0,
+      "weight": -0.1649016690624801
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.05223876373605984
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.1273723577602702
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": 0.4519057740704525
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": 0.04631828235447781
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": -0.06135898985644694
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": 0.08169413471747576
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": 0.11262781224220349
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 1,
+      "weight": 0.34698253209271207
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": 0.18310106460048103
+    },
+    {
+      "target": "RX.TJ.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": -0.09141365691029364
+    },
+    {
+      "target": "RX.YC.21_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 0,
+      "weight": 1.30081856545091
+    },
+    {
+      "target": "RX.YC.21_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": -0.1488578678510619
+    },
+    {
+      "target": "RX.YC.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": 0.2532935338245866
+    },
+    {
+      "target": "RX.YC.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": 0.1334031290700278
+    },
+    {
+      "target": "RX.YC.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": -0.23504323785066447
+    },
+    {
+      "target": "RX.YC.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.16731912843184463
+    },
+    {
+      "target": "RX.YC.21_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": -0.6196680922173349
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.TT.1_VAL",
+      "lag": 0,
+      "weight": -0.1792575222661465
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.TJ.1_VAL",
+      "lag": 0,
+      "weight": -0.12598505533744864
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 0,
+      "weight": -0.10334067135515956
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 0,
+      "weight": 0.16319196337566846
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.YC.11_VAL",
+      "lag": 0,
+      "weight": 0.12457165697473822
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 0,
+      "weight": -0.279388728519357
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 0,
+      "weight": 0.5484624645565555
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": -0.7367521279156504
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 0,
+      "weight": 0.3872679576179205
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": -0.5181199672782183
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": -1.0313102407466803
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.7261163322642912
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.QT.1_VAL",
+      "lag": 1,
+      "weight": -0.6230431042866086
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SC.1_VAL",
+      "lag": 1,
+      "weight": 0.1652817541543695
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.JI.1_VAL",
+      "lag": 1,
+      "weight": -0.1415186276896934
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SI.11_VAL",
+      "lag": 1,
+      "weight": -0.20339551964737387
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.TT.11_VAL",
+      "lag": 1,
+      "weight": 0.2847370567809171
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.QT.11_VAL",
+      "lag": 1,
+      "weight": 0.23004362677288717
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.TJ.11_VAL",
+      "lag": 1,
+      "weight": 0.13181584551940337
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SC.11_VAL",
+      "lag": 1,
+      "weight": -0.1328480315338331
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.JI.11_VAL",
+      "lag": 1,
+      "weight": 0.14374071865335752
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": 0.286648143062985
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": -0.46043904169398603
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 1,
+      "weight": -0.36180053710354537
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.27481555089122517
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.TJ.21_VAL",
+      "lag": 1,
+      "weight": 0.2012713821844716
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 1,
+      "weight": -0.3888962634616072
+    },
+    {
+      "target": "RX.FE.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 1,
+      "weight": 0.3955456671364914
+    },
+    {
+      "target": "RX.SC.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": -0.17922077013513305
+    },
+    {
+      "target": "RX.SC.21_VAL",
+      "source": "RX.YC.21_VAL",
+      "lag": 0,
+      "weight": 0.12804729145195312
+    },
+    {
+      "target": "RX.SC.21_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": -0.16539530576877065
+    },
+    {
+      "target": "RX.SC.21_VAL",
+      "source": "RX.JI.21_VAL",
+      "lag": 0,
+      "weight": 0.7956610030547299
+    },
+    {
+      "target": "RX.SC.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": 0.1504418711156527
+    },
+    {
+      "target": "RX.SC.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": -0.16109281291570127
+    },
+    {
+      "target": "RX.JI.21_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 0,
+      "weight": 0.12179778138834726
+    },
+    {
+      "target": "RX.JI.21_VAL",
+      "source": "RX.TT.21_VAL",
+      "lag": 0,
+      "weight": 0.1570986621604729
+    },
+    {
+      "target": "RX.JI.21_VAL",
+      "source": "RX.FE.21_VAL",
+      "lag": 0,
+      "weight": 0.13979842364773926
+    },
+    {
+      "target": "RX.JI.21_VAL",
+      "source": "RX.SC.21_VAL",
+      "lag": 0,
+      "weight": 0.9980918086394752
+    },
+    {
+      "target": "RX.JI.21_VAL",
+      "source": "RX.SI.21_VAL",
+      "lag": 1,
+      "weight": -0.23383320782991826
+    },
+    {
+      "target": "RX.JI.21_VAL",
+      "source": "RX.WI.21_VAL",
+      "lag": 1,
+      "weight": -0.10598245647571723
+    },
+    {
+      "target": "RX.JI.21_VAL",
+      "source": "RX.QT.21_VAL",
+      "lag": 1,
+      "weight": 0.2661860283908112
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "RX.JI.11_VAL",
+      "drivers": [
+        "RX.QT.11_VAL",
+        "RX.SC.11_VAL",
+        "RX.WI.11_VAL"
+      ]
+    },
+    {
+      "driven": "RX.JI.1_VAL",
+      "drivers": [
+        "RX.QT.1_VAL",
+        "RX.SC.1_VAL",
+        "RX.WI.1_VAL"
+      ]
+    },
+    {
+      "driven": "RX.JI.21_VAL",
+      "drivers": [
+        "RX.QT.21_VAL",
+        "RX.SC.21_VAL",
+        "RX.WI.21_VAL"
+      ]
+    },
+    {
+      "driven": "RX.QT.11_VAL",
+      "drivers": [
+        "RX.TT.11_VAL"
+      ]
+    },
+    {
+      "driven": "RX.QT.1_VAL",
+      "drivers": [
+        "RX.TT.1_VAL"
+      ]
+    },
+    {
+      "driven": "RX.QT.21_VAL",
+      "drivers": [
+        "RX.TT.21_VAL"
+      ]
+    },
+    {
+      "driven": "RX.TJ.11_VAL",
+      "drivers": [
+        "RX.YC.11_VAL"
+      ]
+    },
+    {
+      "driven": "RX.TJ.1_VAL",
+      "drivers": [
+        "RX.YC.1_VAL"
+      ]
+    },
+    {
+      "driven": "RX.TJ.21_VAL",
+      "drivers": [
+        "RX.YC.21_VAL"
+      ]
+    },
+    {
+      "driven": "RX.TT.11_VAL",
+      "drivers": [
+        "RX.QT.11_VAL",
+        "RX.TJ.11_VAL",
+        "RX.WI.11_VAL"
+      ]
+    },
+    {
+      "driven": "RX.TT.1_VAL",
+      "drivers": [
+        "RX.QT.1_VAL",
+        "RX.TJ.1_VAL",
+        "RX.WI.1_VAL"
+      ]
+    },
+    {
+      "driven": "RX.TT.21_VAL",
+      "drivers": [
+        "RX.QT.21_VAL",
+        "RX.TJ.21_VAL",
+        "RX.WI.21_VAL"
+      ]
+    },
+    {
+      "driven": "RX.WI.11_VAL",
+      "drivers": [
+        "RX.FE.11_VAL",
+        "RX.SI.11_VAL"
+      ]
+    },
+    {
+      "driven": "RX.WI.1_VAL",
+      "drivers": [
+        "RX.FE.1_VAL",
+        "RX.SI.1_VAL"
+      ]
+    },
+    {
+      "driven": "RX.WI.21_VAL",
+      "drivers": [
+        "RX.FE.21_VAL",
+        "RX.SI.21_VAL"
+      ]
+    },
+    {
+      "driven": "RX.YC.11_VAL",
+      "drivers": [
+        "RX.TC.11_VAL",
+        "RX.TJ.11_VAL",
+        "RX.TT.11_VAL"
+      ]
+    },
+    {
+      "driven": "RX.YC.1_VAL",
+      "drivers": [
+        "RX.TC.1_VAL",
+        "RX.TJ.1_VAL",
+        "RX.TT.1_VAL"
+      ]
+    },
+    {
+      "driven": "RX.YC.21_VAL",
+      "drivers": [
+        "RX.TC.21_VAL",
+        "RX.TJ.21_VAL",
+        "RX.TT.21_VAL"
+      ]
+    }
+  ],
+  "declared": 39,
+  "found": 33,
+  "invented": 341,
+  "no_ground_truth": false
+}

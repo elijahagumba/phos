@@ -17,7 +17,7 @@ least **14 of its 34 signals** must move on the same day before anyone can be fl
 extreme any one of them is. **31 of the second insider's 42 malicious days** could never have
 raised an alert at any magnitude. Their best day ranked 957th of 210,814.
 
-[How this was found: ADR 0076](../adr/0076-sentiel-fails-on-an-aggregation-ceiling-not-a-missing-corpus.md)
+How this was found: ADR 0076
 
 ## The bet
 
@@ -39,7 +39,7 @@ of the insider already found.
   never overwritten.
 - Every result is shown beside what chance alone would produce.
 
-[The full contract: ADR 0084](../adr/0084-non-saturating-aggregation-for-sentiel.md)
+The full contract: ADR 0084
 
 ## Our prediction
 

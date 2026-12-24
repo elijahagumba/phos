@@ -1,0 +1,4251 @@
+{
+  "family": "thermal",
+  "seed": 772017,
+  "plant_id": "thermal-772017",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": -0.11501485047235294
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": -0.1923594122999983
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.3407877498921931
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.1342078360636178
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_FT_11",
+      "lag": 0,
+      "weight": 0.12355796926535952
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": -0.11174599558375196
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": -0.54923709182229
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.15127089574612365
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": -0.40444040547899984
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_FT_21",
+      "lag": 0,
+      "weight": 0.05858341814041189
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.3095593173263366
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.15199531208261416
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.41909146116527624
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.12375003444224891
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.0619848654286424
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.2899875397705101
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.20047096705288417
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.23491065697977231
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.24050091605900065
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_FT_11",
+      "lag": 1,
+      "weight": 0.14703169480451436
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.43141723841087093
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": -0.15465057678703428
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": -0.13410341854400834
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.07034594629383502
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.2825080462113244
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_FT_21",
+      "lag": 1,
+      "weight": 0.13467124275059225
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": 0.17078959893747686
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": -0.09875345075845096
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": -0.0820443588540724
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.4119611595662218
+    },
+    {
+      "target": "UNIT_FT_1",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.21215778803279917
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.446657515717871
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": -0.14278432875482908
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.20456815315489804
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": -0.9858452062548636
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": -0.6258131993474692
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.6932244479132494
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.7198250214727108
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": -0.6754426739368141
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.16643013680433852
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": -0.30055884751420414
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": -0.16078993085155077
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 1.1907070455301998
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.27147843409082495
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": 0.6588216946732466
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": -0.2040023438961422
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": -0.3458628303030357
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": -0.24478649757723625
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": -0.4810740068013216
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_FT_11",
+      "lag": 1,
+      "weight": 0.1789324859019476
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": -0.6890287260448749
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": -0.325974390553397
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": 0.3011352675322312
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": -0.13244267476628105
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.3730053046662884
+    },
+    {
+      "target": "UNIT_TT_1",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.13823789755030122
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": -0.026230780843574032
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.047285691921158064
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": -0.0343603466434574
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.07414469526580972
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": -0.041490028155476456
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.038984674451630764
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.1416612475408716
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.03764964039820872
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.03783836515117222
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.22658201326490846
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_TT_1",
+      "lag": 1,
+      "weight": -0.04621749750020081
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.10753629490126283
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.02366910081263244
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": 0.11573863048369873
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.022762754058151195
+    },
+    {
+      "target": "UNIT_YC_1",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.22439726977249125
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.058814128451968054
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.0588141284519642
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.05881412845196459
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.05881412845190812
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.058814128451896715
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.05881412845188604
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.05881412845184152
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.05881412845184154
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.05881412845189793
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.058814128451936926
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.058814128451944545
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.05881412845193794
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.05881412845193793
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.058814128451966964
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.058814128452001506
+    },
+    {
+      "target": "UNIT_TC_1",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.058814128452036867
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_FT_1",
+      "lag": 0,
+      "weight": -0.023405998966241858
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": -0.12513125200685826
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.04199423388352864
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.1373080734814312
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": -0.023962857164045125
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_11",
+      "lag": 0,
+      "weight": 0.024952154094593698
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": -0.19006284526263081
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.06908571932064596
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.1725434166829599
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.07999162736560782
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.10170275161845045
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.11589686600484679
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.17612887924291903
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.0677906268922568
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.09883792812981265
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.12976833093548484
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.09207461232176925
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.08961486219158223
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.057014262414857714
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": -0.0758338926043113
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.07347747520370665
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.03603690528307949
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.07094861573255767
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": -0.0390623231653195
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": 0.09288956071606869
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.02028552501394152
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.07851132812925266
+    },
+    {
+      "target": "UNIT_TT_2",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.09805391499668865
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.03940118381330769
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.028337688798129826
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.06348353254893419
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.05674252243086782
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.024897678499844103
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.10723493124395743
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.047105160915731845
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.07774308784801212
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.1131732596889792
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.03707387850681902
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": 0.039847763859324876
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": -0.184783825813194
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.06337942887141841
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": -0.03527954043075439
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.04298945495117501
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.07510645800020002
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.10141619980346461
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": -0.047543409442382126
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.10148483912861256
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.03223071404984333
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.08415161734087176
+    },
+    {
+      "target": "UNIT_YC_2",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.05206162500894337
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.05881412845203513
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.058814128451980884
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.058814128451945676
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.05881412845192259
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.05881412845191404
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.05881412845190473
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.058814128451861
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.058814128451860986
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.058814128451918114
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.0588141284519001
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.05881412845190192
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.05881412845189009
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.058814128451890074
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.0588141284519671
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.0588141284520016
+    },
+    {
+      "target": "UNIT_TC_2",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.058814128452036915
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.16618626141848294
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.11806740826607832
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_FT_11",
+      "lag": 0,
+      "weight": -0.032956869485557816
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.03666828288586254
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.06621940731895111
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.08461165080616723
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.07758399399748571
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.0992971750352151
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": -0.31331743588964506
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.08667654403313069
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.03235317735166577
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.143512675615197
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.13316189742036524
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.06709805834340438
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.08502944857289262
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.20503547473273948
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.058015497920305505
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.11177849607073938
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.09030948913649871
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": -0.05731852494090746
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_FT_21",
+      "lag": 1,
+      "weight": 0.03967063638935494
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": 0.06019324239737742
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.11117635591823288
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.1259629724629644
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.14530232542496693
+    },
+    {
+      "target": "UNIT_TT_3",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.121692501737072
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": -0.03136725291816865
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.05116636121898937
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.041263600174225604
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.04901620339643434
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": -0.03168477896523523
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.11054833502635465
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.024488852826416514
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.032317097989628306
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.02420109467749851
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.028171239759667826
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.05034288110627992
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.0669466333228223
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.043441488850056977
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.14027254699556085
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": -0.18910742329231287
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.022296697733122546
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.1022608864954756
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.02998393762524717
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.08192857485072667
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": 0.02525720804146745
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.0714960565782544
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.10012691708010973
+    },
+    {
+      "target": "UNIT_YC_3",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.05215293071685125
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.05881412845201722
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.05881412845196159
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.058814128451925636
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.058814128451911106
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.05881412845190054
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.05881412845189028
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.058814128451846
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.05881412845184603
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.05881412845190262
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.05881412845190261
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.05881412845194499
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.058814128451938265
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.05881412845193826
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.05881412845196714
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.05881412845200163
+    },
+    {
+      "target": "UNIT_TC_3",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.058814128452036936
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_FT_1",
+      "lag": 0,
+      "weight": 0.11053842819523502
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.44516652202800366
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": -0.4301233387828599
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": -0.2270525758217668
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.2087433457979273
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.11119800188032448
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.3936252780269395
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": -0.26741742435194776
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.09878810855100746
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_FT_21",
+      "lag": 0,
+      "weight": 0.11366418594173831
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.2506532606801424
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": -0.060567457504114956
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.2889737046920933
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.10981411054453621
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": -0.11805509695492138
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.21845337420365954
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_FT_1",
+      "lag": 1,
+      "weight": 0.1457683934977629
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_1",
+      "lag": 1,
+      "weight": 0.07657267171645378
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": 0.33340019039825575
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": -0.053614591117218675
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": -0.04688320805162535
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.08202060398692443
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": -0.05646477409243082
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": -0.17388700774947285
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.09763022831112853
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.13631666515955704
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": -0.38482093792466565
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_FT_21",
+      "lag": 1,
+      "weight": 0.14306110018060345
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": -0.11304113635887936
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": -0.1551561362126823
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.32535776933490806
+    },
+    {
+      "target": "UNIT_FT_11",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.1191946051855298
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": -0.4517366347567424
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.5005229809723174
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.6288933812143923
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": -0.35292186121506214
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.8428069072061105
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.43789488753840766
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": -0.8210285975253537
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.148434023979699
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.14921910435951632
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": -0.38866749156203917
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": -0.5765032458358518
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.5310964796541334
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": -0.3927163821564088
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_FT_1",
+      "lag": 1,
+      "weight": 0.13101420844572828
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.13560308528409248
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": -0.23247273964484436
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": -0.10618170300912287
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": -0.21362290902479908
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": -0.6404727396983566
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.49763400645682315
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": -0.4947308437571989
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.5706425387139038
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.10687102969904132
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.5930668879707143
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_FT_21",
+      "lag": 1,
+      "weight": 0.10608810226401566
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": -0.655697527568445
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": -0.3155905125878545
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.4089989289598698
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.31104174558321046
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.118583877115703
+    },
+    {
+      "target": "UNIT_TT_11",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.2799956316290378
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.07844468306706269
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": -0.04292726727439537
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.05079966237948742
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.05558151298603885
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.04866358409822488
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.08979047594983694
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.2753371609396645
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": 0.08797605308963777
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.035565990335588236
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.028955262090318776
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_TT_11",
+      "lag": 1,
+      "weight": -0.045512029107396726
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": -0.05710954919272033
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": 0.0948171333159125
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.05179719226133366
+    },
+    {
+      "target": "UNIT_YC_11",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.27422342366966257
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.058814128452028325
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.05881412845197254
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.05881412845191817
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.05881412845192215
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.05881412845190766
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.05881412845189548
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.05881412845185015
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.05881412845185016
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.0588141284519058
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.058814128451905826
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.05881412845189478
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.05881412845193758
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.058814128451937564
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.058814128451966784
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.058814128452001395
+    },
+    {
+      "target": "UNIT_TC_11",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.0588141284520368
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_1",
+      "lag": 0,
+      "weight": -0.031134697574053606
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": -0.21326545394376223
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.07944429860423237
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.15191883682252574
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.0692172800901441
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": -0.1785632726463514
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_FT_11",
+      "lag": 0,
+      "weight": 0.052754631542425955
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.13001409149546733
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.10633558702380506
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": -0.18632411930973422
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.17373533726164003
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.05152987777952184
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.07548595673795687
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.13377253788465956
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.23644808209242482
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.08298720460302499
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.07818657084021562
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.1251322639036755
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.05234447777319603
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": -0.06518831091793446
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.12562703523604504
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.15143091713734583
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": -0.029573496194037263
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": -0.1563687424403357
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": 0.06416225619603416
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.15762865931138798
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.05848482305185467
+    },
+    {
+      "target": "UNIT_TT_12",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.07182522666397807
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.043756458902016813
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.12152987850974258
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.12440376439835589
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.05139780184471782
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.02160991283292009
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.11454054994850023
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.0935100737684446
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.08134119258840847
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.05488496549266744
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.03178844944316621
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.04770896260176002
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.022366634643449165
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.0396344670565769
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.13364377158385163
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": -0.2021029587415671
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.023113071710369967
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.05059472079214891
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": 0.04661486113444089
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.0833337764568044
+    },
+    {
+      "target": "UNIT_YC_12",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.047352231579784965
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.05881412845202181
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.05881412845196581
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.058814128451911425
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.05881412845192787
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.058814128451954745
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.05881412845189969
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.05881412845185581
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.05881412845185584
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.05881412845191277
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.0588141284519128
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.058814128451901475
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.058814128451926975
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.05881412845187896
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.05881412845196691
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.05881412845200149
+    },
+    {
+      "target": "UNIT_TC_12",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.058814128452036867
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_FT_1",
+      "lag": 0,
+      "weight": 0.026225172206189563
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_1",
+      "lag": 0,
+      "weight": 0.03418771507953982
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.16893199749686177
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": -0.050703475669810316
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.05584923751079373
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.14462468667549627
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": -0.0437904034152853
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.09220120929533446
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.08482006007119826
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.2497680125793545
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": -0.056001803881243054
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.08769536765249816
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.0829657089517102
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.031754802747437014
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.08502690539155987
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_FT_1",
+      "lag": 1,
+      "weight": -0.028966444904509975
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.10966203299284673
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.10882315820466566
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": -0.08332744584302507
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.12000469223124187
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": -0.12189391403061624
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.09600335083615842
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.16356310802635646
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.2129153917336151
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_FT_21",
+      "lag": 1,
+      "weight": -0.031009379071269813
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": -0.04808310096680567
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": 0.0633226702035049
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": -0.0762145653566843
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.09893662313448705
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.14782304257470244
+    },
+    {
+      "target": "UNIT_TT_13",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.08340645566321173
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.04800299855438103
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.024686630423584648
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.04257524142239062
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": -0.03202083067711004
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.0971409613231129
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.057532031527415456
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.05530352689168497
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.022474731424601196
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.08369299230907527
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.020359952598727433
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.11139126904185338
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.050487086265139064
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.0284858217002449
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.08620994778403032
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.058370565928251544
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": -0.17231489056525634
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.12098634831038298
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.12792931715213374
+    },
+    {
+      "target": "UNIT_YC_13",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.06124094870721855
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.058814128451980065
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.058814128451924075
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.0588141284518697
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.05881412845188615
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.05881412845187506
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.058814128451907234
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.058814128451872796
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.05881412845187282
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.05881412845194398
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.058814128451944
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.05881412845194404
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.05881412845197471
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.05881412845193145
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.05881412845196691
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.05881412845200149
+    },
+    {
+      "target": "UNIT_TC_13",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.058814128452036867
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_FT_1",
+      "lag": 0,
+      "weight": 0.05638015981209951
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.474986920711243
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": -0.09341327383135054
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.36102804856678067
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_FT_11",
+      "lag": 0,
+      "weight": 0.14382108747820233
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.22511286754339685
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.3098661801384669
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.1341306402990419
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.09319855203921688
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.05393844785995744
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.08349955504538238
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": -0.3635570715685437
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": -0.12541322762652404
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": -0.18793593391338476
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.24154610466825288
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_FT_1",
+      "lag": 1,
+      "weight": 0.18967368054780034
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_1",
+      "lag": 1,
+      "weight": 0.06717078890431089
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.07705401160248732
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": -0.08442603787373885
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.16653342620412187
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.10982275312779897
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.16428773994981855
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_FT_11",
+      "lag": 1,
+      "weight": 0.07678079591897347
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_11",
+      "lag": 1,
+      "weight": 0.073943507660061
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": -0.09187203266741124
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.2157067844387369
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": -0.3833799929290756
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": -0.2625525146245342
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.2148364130847546
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": 0.30023346856673444
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": -0.17861206167136584
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.0742276919702607
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.09055439195786465
+    },
+    {
+      "target": "UNIT_FT_21",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.2359999334391072
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_FT_1",
+      "lag": 0,
+      "weight": 0.17522361050884563
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": -0.2052303033126617
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.2567187228012
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.7593066611173843
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.1303977648960061
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": -0.30416089348143005
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.743241098247688
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": -0.21628383203595927
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.0909120507462254
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": -0.18995355293808222
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": -0.15205860573689844
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_FT_21",
+      "lag": 0,
+      "weight": 0.12620638070709506
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": 0.5097620149321457
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.3347644387579448
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.3181040148382848
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": -0.27450214627460595
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.12987251602164768
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.4415895313107887
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_FT_1",
+      "lag": 1,
+      "weight": -0.10025260518379267
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.6957218630977099
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.6756490070510349
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.1680157691568962
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": -0.5441524833973469
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": -0.7476750640499504
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_11",
+      "lag": 1,
+      "weight": 0.14056674164277805
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": -0.30992977121779447
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": -0.4745735296550441
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": -0.10466786518058649
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": -0.15566402339585342
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": 0.2567718065950222
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.6065142575917578
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": -0.30140498463251436
+    },
+    {
+      "target": "UNIT_TT_21",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.20395785363636923
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.13336216180179195
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": -0.05259631216140792
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.03297710795308384
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.08125019716623204
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.02674231309084361
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.06241909645545196
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.2302064973163624
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": 0.1406353473288912
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": -0.039934525128577494
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.12304354307599592
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_TT_21",
+      "lag": 1,
+      "weight": -0.043005858715455515
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.03556113028591286
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.037863554222533735
+    },
+    {
+      "target": "UNIT_YC_21",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.23545862718236216
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.05881412845197992
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.05881412845192401
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.058814128451869556
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.05881412845188598
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.05881412845187494
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.05881412845190786
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.05881412845187278
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.05881412845187282
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.05881412845194397
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.05881412845194399
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.058814128451944045
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.0588141284519747
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.05881412845193145
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.05881412845196693
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.05881412845200149
+    },
+    {
+      "target": "UNIT_TC_21",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.05881412845203687
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_FT_1",
+      "lag": 0,
+      "weight": 0.027006486153813826
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.1375946260162803
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.07929797366533228
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.07327554707018827
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.20443683524040443
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_11",
+      "lag": 0,
+      "weight": -0.023379804784614225
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": -0.07554428511114238
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.049187732521250735
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": -0.0287329089454908
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.0948084295001204
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.14787782362411722
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": -0.037409458011454046
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.19244747553389377
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.08517441196355965
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.02552116982638607
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.037207254528580445
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.034167794198653734
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.14952563478767086
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": -0.061819305075361895
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": -0.07980657961867085
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.07225933586130927
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": -0.18190383098590235
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.19194636536487678
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": -0.13876045122012437
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": -0.15114215834440772
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.188294978243637
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.10470533833167679
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": -0.04710095231567085
+    },
+    {
+      "target": "UNIT_TT_22",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.03725447317223866
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.03961046082961302
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.033799849594570976
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.0809732223582933
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.05880103703646074
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.07666397054269003
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.10548244907223768
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.05272541264134341
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.0774583208532557
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.058342058994395284
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.02691500717126087
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.11184373639422591
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.05652272227283501
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.020223104825410627
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.09775246310437449
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.04665009358537831
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": -0.1945237648697965
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": 0.04663140570652334
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.08755875533631709
+    },
+    {
+      "target": "UNIT_YC_22",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.05817538538813027
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.05881412845197104
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.058814128451915124
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.05881412845186071
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.058814128451877154
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.058814128451866086
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.058814128451899025
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.05881412845190649
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_23",
+      "lag": 0,
+      "weight": 0.0588141284518922
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.05881412845194397
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.05881412845194399
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.058814128451944045
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.0588141284519747
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.05881412845193145
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.05881412845196693
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.0588141284520015
+    },
+    {
+      "target": "UNIT_TC_22",
+      "source": "UNIT_TC_23",
+      "lag": 1,
+      "weight": 0.05881412845203687
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.06295159636517904
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": -0.04508179023001254
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_3",
+      "lag": 0,
+      "weight": 0.1298856178080098
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.026416558299439827
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_11",
+      "lag": 0,
+      "weight": 0.028940359946949826
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": 0.05345466697545717
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.12532240354309426
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.04567941041292368
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_13",
+      "lag": 0,
+      "weight": 0.09378778899157889
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.10908460026715625
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_22",
+      "lag": 0,
+      "weight": 0.07909968336446144
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": -0.057624694917829886
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": 0.13976199789961832
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": 0.22309440466823335
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.0372638682338599
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": 0.16448704147456505
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.08454703863383299
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.055646639675994924
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_12",
+      "lag": 1,
+      "weight": 0.11844624109799112
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": -0.12410855702209654
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.02405082164000584
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.08169786658022811
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": 0.10803221803385864
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_YC_23",
+      "lag": 1,
+      "weight": 0.20778354536577914
+    },
+    {
+      "target": "UNIT_TT_23",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": 0.208830963757477
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": 0.03334204065046163
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TT_2",
+      "lag": 0,
+      "weight": 0.020986485143731432
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": 0.109099486372933
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": 0.07125472723643651
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TT_12",
+      "lag": 0,
+      "weight": 0.03741697029776706
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": 0.07670415942673015
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": 0.12426288965210047
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": 0.07699458862036068
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.05644552564422676
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TA_4",
+      "lag": 0,
+      "weight": -0.05004119767635358
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": -0.02138588842294573
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_2",
+      "lag": 1,
+      "weight": 0.08693175206860548
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TT_3",
+      "lag": 1,
+      "weight": 0.02415194273422931
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_3",
+      "lag": 1,
+      "weight": 0.08687104388143876
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": 0.03353473153535982
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": 0.05195341061534531
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TT_13",
+      "lag": 1,
+      "weight": 0.0290734462760394
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_13",
+      "lag": 1,
+      "weight": 0.09551684044171714
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_YC_22",
+      "lag": 1,
+      "weight": 0.05374826065294595
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TT_23",
+      "lag": 1,
+      "weight": -0.19103910293946005
+    },
+    {
+      "target": "UNIT_YC_23",
+      "source": "UNIT_TA_4",
+      "lag": 1,
+      "weight": -0.04984903438811292
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_1",
+      "lag": 0,
+      "weight": 0.058814128452015
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_2",
+      "lag": 0,
+      "weight": 0.05881412845195948
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_3",
+      "lag": 0,
+      "weight": 0.05881412845190502
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_11",
+      "lag": 0,
+      "weight": 0.05881412845192142
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_12",
+      "lag": 0,
+      "weight": 0.05881412845191035
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_13",
+      "lag": 0,
+      "weight": 0.058814128451943254
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_21",
+      "lag": 0,
+      "weight": 0.05881412845195075
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_22",
+      "lag": 0,
+      "weight": 0.05881412845193642
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_1",
+      "lag": 1,
+      "weight": 0.0588141284519314
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_2",
+      "lag": 1,
+      "weight": 0.05881412845193142
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_3",
+      "lag": 1,
+      "weight": 0.05881412845192008
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_11",
+      "lag": 1,
+      "weight": 0.0588141284519456
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_12",
+      "lag": 1,
+      "weight": 0.058814128451897596
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_13",
+      "lag": 1,
+      "weight": 0.0588141284519287
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_21",
+      "lag": 1,
+      "weight": 0.058814128451959206
+    },
+    {
+      "target": "UNIT_TC_23",
+      "source": "UNIT_TC_22",
+      "lag": 1,
+      "weight": 0.058814128451959206
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_1",
+      "lag": 0,
+      "weight": -0.14004577259165976
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_2",
+      "lag": 0,
+      "weight": -0.02856013027367481
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_3",
+      "lag": 0,
+      "weight": -0.03557419692435948
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_11",
+      "lag": 0,
+      "weight": -0.169297640741834
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_12",
+      "lag": 0,
+      "weight": -0.032665869002355935
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_13",
+      "lag": 0,
+      "weight": -0.039886670742645534
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_21",
+      "lag": 0,
+      "weight": -0.14449479105530363
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_22",
+      "lag": 0,
+      "weight": -0.042857371147916414
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_TT_23",
+      "lag": 0,
+      "weight": 0.03186476571231312
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_23",
+      "lag": 0,
+      "weight": -0.038957074358533614
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_1",
+      "lag": 1,
+      "weight": -0.10692195896732057
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_TT_2",
+      "lag": 1,
+      "weight": -0.020099988571229525
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_11",
+      "lag": 1,
+      "weight": -0.12381569015921531
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_12",
+      "lag": 1,
+      "weight": -0.022453607778378955
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_YC_21",
+      "lag": 1,
+      "weight": -0.12144819291414949
+    },
+    {
+      "target": "UNIT_TA_4",
+      "source": "UNIT_TT_22",
+      "lag": 1,
+      "weight": -0.028949412534433876
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "UNIT_TT_1",
+      "drivers": [
+        "UNIT_FT_1",
+        "UNIT_TA_4",
+        "UNIT_YC_1"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_11",
+      "drivers": [
+        "UNIT_FT_11",
+        "UNIT_TA_4",
+        "UNIT_YC_11"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_12",
+      "drivers": [
+        "UNIT_FT_11",
+        "UNIT_TA_4",
+        "UNIT_TT_11",
+        "UNIT_YC_12"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_13",
+      "drivers": [
+        "UNIT_FT_11",
+        "UNIT_TA_4",
+        "UNIT_TT_12",
+        "UNIT_YC_13"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_2",
+      "drivers": [
+        "UNIT_FT_1",
+        "UNIT_TA_4",
+        "UNIT_TT_1",
+        "UNIT_YC_2"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_21",
+      "drivers": [
+        "UNIT_FT_21",
+        "UNIT_TA_4",
+        "UNIT_YC_21"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_22",
+      "drivers": [
+        "UNIT_FT_21",
+        "UNIT_TA_4",
+        "UNIT_TT_21",
+        "UNIT_YC_22"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_23",
+      "drivers": [
+        "UNIT_FT_21",
+        "UNIT_TA_4",
+        "UNIT_TT_22",
+        "UNIT_YC_23"
+      ]
+    },
+    {
+      "driven": "UNIT_TT_3",
+      "drivers": [
+        "UNIT_FT_1",
+        "UNIT_TA_4",
+        "UNIT_TT_2",
+        "UNIT_YC_3"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_1",
+      "drivers": [
+        "UNIT_TC_1",
+        "UNIT_TT_1"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_11",
+      "drivers": [
+        "UNIT_TC_11",
+        "UNIT_TT_11"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_12",
+      "drivers": [
+        "UNIT_TC_12",
+        "UNIT_TT_12"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_13",
+      "drivers": [
+        "UNIT_TC_13",
+        "UNIT_TT_13"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_2",
+      "drivers": [
+        "UNIT_TC_2",
+        "UNIT_TT_2"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_21",
+      "drivers": [
+        "UNIT_TC_21",
+        "UNIT_TT_21"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_22",
+      "drivers": [
+        "UNIT_TC_22",
+        "UNIT_TT_22"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_23",
+      "drivers": [
+        "UNIT_TC_23",
+        "UNIT_TT_23"
+      ]
+    },
+    {
+      "driven": "UNIT_YC_3",
+      "drivers": [
+        "UNIT_TC_3",
+        "UNIT_TT_3"
+      ]
+    }
+  ],
+  "declared": 51,
+  "found": 33,
+  "invented": 367,
+  "no_ground_truth": false
+}

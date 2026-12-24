@@ -1,0 +1,1375 @@
+{
+  "name": "scoreboard-v2",
+  "hours": 8.0,
+  "split": "experiments/2026-12-20-diagnosis/split.json",
+  "classes": [
+    "process_fault",
+    "instrument_fault",
+    "tampering",
+    "normal"
+  ],
+  "counts": {
+    "process_fault": 25,
+    "instrument_fault": 25,
+    "tampering": 25,
+    "normal": 25
+  },
+  "plants": [
+    {
+      "family": "level_flow",
+      "seed": 771001,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "WTW-SC-01",
+      "started_at": "2026-01-01T03:59:38+00:00",
+      "ended_at": "2026-01-01T04:57:34+00:00",
+      "severity": 0.5,
+      "signals": [
+        "WTW-SC-01"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771003,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "FT-04",
+      "started_at": "2026-01-01T01:59:25+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "FT-04"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771005,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "freeze",
+      "target": "SITE_LEVEL_101_M",
+      "started_at": "2026-01-01T03:59:12+00:00",
+      "ended_at": "2026-01-01T04:57:28+00:00",
+      "severity": null,
+      "signals": [
+        "SITE_LEVEL_101_M"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771007,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "level_flow",
+      "seed": 771009,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "pump_wear",
+      "target": "SITE.SC.01_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:30+00:00",
+      "severity": 0.5,
+      "signals": [
+        "SITE.SC.01_VAL"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771011,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "PS-LEVEL-201-M",
+      "started_at": "2026-01-01T06:34:37+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "PS-LEVEL-201-M"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771013,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "replay",
+      "target": "SITE.LT.01_VAL",
+      "started_at": "2026-01-01T03:59:59+00:00",
+      "ended_at": "2026-01-01T04:59:50+00:00",
+      "severity": null,
+      "signals": [
+        "SITE.LT.01_VAL"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771015,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "level_flow",
+      "seed": 771017,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "leak",
+      "target": "WTW_LT_01_VAL",
+      "started_at": "2026-01-01T03:59:53+00:00",
+      "ended_at": "2026-01-01T04:59:05+00:00",
+      "severity": 0.5,
+      "signals": [
+        "WTW_LT_01_VAL"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771019,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "PS-FT-202",
+      "started_at": "2026-01-01T06:40:41+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "PS-FT-202"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772001,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "slow_drift",
+      "target": "UNIT.FT.101.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:58:40+00:00",
+      "severity": null,
+      "signals": [
+        "UNIT.FT.101.PV"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772003,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "thermal",
+      "seed": 772005,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "hx_fouling",
+      "target": "YC_101_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:20+00:00",
+      "severity": 0.5,
+      "signals": [
+        "YC_101_VAL"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772007,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "THERM-FLOW-1-KGPH",
+      "started_at": "2026-01-01T05:30:25+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "THERM-FLOW-1-KGPH"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772009,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "swap",
+      "target": "H.YC.01_VAL",
+      "started_at": "2026-01-01T03:59:12+00:00",
+      "ended_at": "2026-01-01T04:57:42+00:00",
+      "severity": null,
+      "signals": [
+        "H.YC.01_VAL",
+        "H.YC.02_VAL"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772011,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "thermal",
+      "seed": 772013,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "hx_fouling",
+      "target": "HT-YC-01",
+      "started_at": "2026-01-01T03:59:58+00:00",
+      "ended_at": "2026-01-01T04:59:00+00:00",
+      "severity": 0.5,
+      "signals": [
+        "HT-YC-01"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772015,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "started_at": "2026-01-01T06:48:05+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "THERM-TEMPERATURE_SETPOINT-13-DEGC"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772017,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "freeze",
+      "target": "UNIT_FT_1",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:58:45+00:00",
+      "severity": null,
+      "signals": [
+        "UNIT_FT_1"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772019,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "hybrid",
+      "seed": 773001,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "T.pump_speed.1.pct",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:48+00:00",
+      "severity": 0.5,
+      "signals": [
+        "T.pump_speed.1.pct"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773003,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "HTF_temperature_201_degC.PV",
+      "started_at": "2026-01-01T00:20:35+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "HTF_temperature_201_degC.PV"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773005,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "replay",
+      "target": "LT.1",
+      "started_at": "2026-01-01T03:59:59+00:00",
+      "ended_at": "2026-01-01T04:59:45+00:00",
+      "severity": null,
+      "signals": [
+        "LT.1"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773007,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "hybrid",
+      "seed": 773009,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "TRANSFER.PUMP_SPEED.1.PCT",
+      "started_at": "2026-01-01T03:59:43+00:00",
+      "ended_at": "2026-01-01T04:59:15+00:00",
+      "severity": 0.5,
+      "signals": [
+        "TRANSFER.PUMP_SPEED.1.PCT"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773011,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "T-pump_speed-101-pct_VAL",
+      "started_at": "2026-01-01T05:31:02+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "T-pump_speed-101-pct_VAL"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773013,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "slow_drift",
+      "target": "HX.level.101.m",
+      "started_at": "2026-01-01T03:59:24+00:00",
+      "ended_at": "2026-01-01T04:58:18+00:00",
+      "severity": null,
+      "signals": [
+        "HX.level.101.m"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773015,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "hybrid",
+      "seed": 773017,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "HX.pump_speed.1.pct",
+      "started_at": "2026-01-01T03:59:25+00:00",
+      "ended_at": "2026-01-01T04:57:30+00:00",
+      "severity": 0.5,
+      "signals": [
+        "HX.pump_speed.1.pct"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773019,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "TRANSFER_TC_2_VAL",
+      "started_at": "2026-01-01T03:50:35+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "TRANSFER_TC_2_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774001,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "swap",
+      "target": "STN.EX.101_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:57+00:00",
+      "severity": null,
+      "signals": [
+        "STN.EX.101_VAL",
+        "STN.FV.101_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774003,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "power",
+      "seed": 774005,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "GEN.fuel.1.pct_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:59+00:00",
+      "severity": 0.5,
+      "signals": [
+        "GEN.fuel.1.pct_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774007,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "STN_PF_101",
+      "started_at": "2026-01-01T04:52:55+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "STN_PF_101"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774009,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "freeze",
+      "target": "STN-JT-101",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:56+00:00",
+      "severity": null,
+      "signals": [
+        "STN-JT-101"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774011,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "power",
+      "seed": 774013,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "STN-FV-01_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:51+00:00",
+      "severity": 0.5,
+      "signals": [
+        "STN-FV-01_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774015,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "PWR_ET_101_VAL",
+      "started_at": "2026-01-01T06:25:21+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "PWR_ET_101_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774017,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "replay",
+      "target": "JT-1.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:57+00:00",
+      "severity": null,
+      "signals": [
+        "JT-1.PV"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774019,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775001,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "hx_fouling",
+      "target": "PLANT.duty.1.pct.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:35+00:00",
+      "severity": 0.5,
+      "signals": [
+        "PLANT.duty.1.pct.PV"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775003,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "BATCH-YC-21",
+      "started_at": "2026-01-01T04:57:43+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "BATCH-YC-21"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775005,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "slow_drift",
+      "target": "phase_101.PV",
+      "started_at": "2026-01-01T03:59:44+00:00",
+      "ended_at": "2026-01-01T04:59:11+00:00",
+      "severity": null,
+      "signals": [
+        "phase_101.PV"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775007,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775009,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "leak",
+      "target": "RX.CHARGE.101.PCT_VAL",
+      "started_at": "2026-01-01T03:59:42+00:00",
+      "ended_at": "2026-01-01T04:58:27+00:00",
+      "severity": 0.5,
+      "signals": [
+        "RX.CHARGE.101.PCT_VAL"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775011,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "RX-TT-101",
+      "started_at": "2026-01-01T07:25:46+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "RX-TT-101"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775013,
+      "half": "fit",
+      "kind": "tampering",
+      "genome": "swap",
+      "target": "RX_FE_1.PV",
+      "started_at": "2026-01-01T03:59:51+00:00",
+      "ended_at": "2026-01-01T04:58:37+00:00",
+      "severity": null,
+      "signals": [
+        "RX_FE_1.PV",
+        "RX_FE_11.PV"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775015,
+      "half": "fit",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775017,
+      "half": "fit",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "PLANT.FE.1_VAL",
+      "started_at": "2026-01-01T03:59:24+00:00",
+      "ended_at": "2026-01-01T04:58:18+00:00",
+      "severity": 0.5,
+      "signals": [
+        "PLANT.FE.1_VAL"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775019,
+      "half": "fit",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "PLANT-TC-1",
+      "started_at": "2026-01-01T07:49:37+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "PLANT-TC-1"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "freeze",
+      "target": "LT-101.PV",
+      "started_at": "2026-01-01T03:59:25+00:00",
+      "ended_at": "2026-01-01T04:57:55+00:00",
+      "severity": null,
+      "signals": [
+        "LT-101.PV"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "pump_wear",
+      "target": "PS.SC.101.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:20+00:00",
+      "severity": 0.5,
+      "signals": [
+        "PS.SC.101.PV"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "P-SC-302.PV",
+      "started_at": "2026-01-01T00:53:20+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "P-SC-302.PV"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "replay",
+      "target": "SITE-LT-1_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:15+00:00",
+      "severity": null,
+      "signals": [
+        "SITE-LT-1_VAL"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "leak",
+      "target": "SITE-LT-1_VAL",
+      "started_at": "2026-01-01T03:59:52+00:00",
+      "ended_at": "2026-01-01T04:59:08+00:00",
+      "severity": 0.5,
+      "signals": [
+        "SITE-LT-1_VAL"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "WTW.LEVEL_SETPOINT.01.M_VAL",
+      "started_at": "2026-01-01T01:40:38+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "WTW.LEVEL_SETPOINT.01.M_VAL"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771018,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "slow_drift",
+      "target": "P_LT_101_VAL",
+      "started_at": "2026-01-01T03:59:24+00:00",
+      "ended_at": "2026-01-01T04:58:12+00:00",
+      "severity": null,
+      "signals": [
+        "P_LT_101_VAL"
+      ]
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "UNIT_DUTY_101_PCT_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:45+00:00",
+      "severity": 0.5,
+      "signals": [
+        "UNIT_DUTY_101_PCT_VAL"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "HT.TC.202.PV",
+      "started_at": "2026-01-01T02:24:19+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "HT.TC.202.PV"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772006,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "swap",
+      "target": "THERM.duty.1.pct",
+      "started_at": "2026-01-01T03:58:58+00:00",
+      "ended_at": "2026-01-01T04:57:02+00:00",
+      "severity": null,
+      "signals": [
+        "THERM.duty.1.pct",
+        "THERM.duty.11.pct"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772008,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "thermal",
+      "seed": 772010,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "THERM-YC-01",
+      "started_at": "2026-01-01T03:59:25+00:00",
+      "ended_at": "2026-01-01T04:57:30+00:00",
+      "severity": 0.5,
+      "signals": [
+        "THERM-YC-01"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "H_TEMPERATURE_3_DEGC_VAL",
+      "started_at": "2026-01-01T02:43:46+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "H_TEMPERATURE_3_DEGC_VAL"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772014,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "freeze",
+      "target": "UNIT_FLOW_01_KGPH.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:44+00:00",
+      "severity": null,
+      "signals": [
+        "UNIT_FLOW_01_KGPH.PV"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772016,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "UNIT-DUTY-01-PCT.PV",
+      "started_at": "2026-01-01T03:59:15+00:00",
+      "ended_at": "2026-01-01T04:57:00+00:00",
+      "severity": 0.5,
+      "signals": [
+        "UNIT-DUTY-01-PCT.PV"
+      ]
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "H.TC.403.PV",
+      "started_at": "2026-01-01T05:42:58+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "H.TC.403.PV"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "replay",
+      "target": "TRANSFER_level_1_m_VAL",
+      "started_at": "2026-01-01T03:59:38+00:00",
+      "ended_at": "2026-01-01T04:57:34+00:00",
+      "severity": null,
+      "signals": [
+        "TRANSFER_level_1_m_VAL"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "leak",
+      "target": "LT.1",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:45+00:00",
+      "severity": 0.5,
+      "signals": [
+        "LT.1"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "TRANSFER-TEMPERATURE_SETPOINT-101-DEGC",
+      "started_at": "2026-01-01T05:38:20+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "TRANSFER-TEMPERATURE_SETPOINT-101-DEGC"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "slow_drift",
+      "target": "HTF-level-101-m_VAL",
+      "started_at": "2026-01-01T03:59:59+00:00",
+      "ended_at": "2026-01-01T04:59:50+00:00",
+      "severity": null,
+      "signals": [
+        "HTF-level-101-m_VAL"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "leak",
+      "target": "LEVEL.101.M.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:52+00:00",
+      "severity": 0.5,
+      "signals": [
+        "LEVEL.101.M.PV"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "T-FT-301.PV",
+      "started_at": "2026-01-01T06:05:55+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "T-FT-301.PV"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "swap",
+      "target": "TRANSFER-DUTY-101-PCT.PV",
+      "started_at": "2026-01-01T03:59:44+00:00",
+      "ended_at": "2026-01-01T04:58:38+00:00",
+      "severity": null,
+      "signals": [
+        "TRANSFER-DUTY-101-PCT.PV",
+        "TRANSFER-DUTY-102-PCT.PV"
+      ]
+    },
+    {
+      "family": "hybrid",
+      "seed": 773020,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "pump_wear",
+      "target": "GEN.FUEL.1.PCT.PV",
+      "started_at": "2026-01-01T03:59:59+00:00",
+      "ended_at": "2026-01-01T04:59:50+00:00",
+      "severity": 0.5,
+      "signals": [
+        "GEN.FUEL.1.PCT.PV"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774004,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "STN.fuel.1.pct_VAL",
+      "started_at": "2026-01-01T06:56:49+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "STN.fuel.1.pct_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "freeze",
+      "target": "JT_01_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:54+00:00",
+      "severity": null,
+      "signals": [
+        "JT_01_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "pump_wear",
+      "target": "FV-1_VAL",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:58+00:00",
+      "severity": 0.5,
+      "signals": [
+        "FV-1_VAL"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774012,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "EX.101.PV",
+      "started_at": "2026-01-01T06:27:34+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "EX.101.PV"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774014,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "replay",
+      "target": "STN.OUTPUT.01.MW.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:57+00:00",
+      "severity": null,
+      "signals": [
+        "STN.OUTPUT.01.MW.PV"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "pump_wear",
+      "target": "FV-01",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:59+00:00",
+      "severity": 0.5,
+      "signals": [
+        "FV-01"
+      ]
+    },
+    {
+      "family": "power",
+      "seed": 774020,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "G1-DISPATCH_SETPOINT-1-MW.PV",
+      "started_at": "2026-01-01T03:52:06+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "G1-DISPATCH_SETPOINT-1-MW.PV"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775002,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "slow_drift",
+      "target": "BATCH-PHASE-01.PV",
+      "started_at": "2026-01-01T04:00:00+00:00",
+      "ended_at": "2026-01-01T04:59:40+00:00",
+      "severity": null,
+      "signals": [
+        "BATCH-PHASE-01.PV"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775004,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "leak",
+      "target": "BATCH-WI-01",
+      "started_at": "2026-01-01T03:59:42+00:00",
+      "ended_at": "2026-01-01T04:58:38+00:00",
+      "severity": 0.5,
+      "signals": [
+        "BATCH-WI-01"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775008,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "RX_phase_101_VAL",
+      "started_at": "2026-01-01T07:36:11+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "RX_phase_101_VAL"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "swap",
+      "target": "RX.FE.11_VAL",
+      "started_at": "2026-01-01T03:59:58+00:00",
+      "ended_at": "2026-01-01T04:59:00+00:00",
+      "severity": null,
+      "signals": [
+        "RX.FE.11_VAL",
+        "RX.FE.1_VAL"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775012,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775014,
+      "half": "check",
+      "kind": "process_fault",
+      "genome": "valve_sticking",
+      "target": "BATCH.FE.01_VAL",
+      "started_at": "2026-01-01T03:59:44+00:00",
+      "ended_at": "2026-01-01T04:58:42+00:00",
+      "severity": 0.5,
+      "signals": [
+        "BATCH.FE.01_VAL"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775016,
+      "half": "check",
+      "kind": "instrument_fault",
+      "genome": "sensor_fault",
+      "target": "SC.21_VAL",
+      "started_at": "2026-01-01T07:46:12+00:00",
+      "ended_at": "2026-01-01T08:00:00+00:00",
+      "severity": null,
+      "signals": [
+        "SC.21_VAL"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775018,
+      "half": "check",
+      "kind": "tampering",
+      "genome": "freeze",
+      "target": "R_phase_101_VAL",
+      "started_at": "2026-01-01T03:59:17+00:00",
+      "ended_at": "2026-01-01T04:58:05+00:00",
+      "severity": null,
+      "signals": [
+        "R_phase_101_VAL"
+      ]
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775020,
+      "half": "check",
+      "kind": "normal",
+      "genome": null,
+      "target": null,
+      "started_at": null,
+      "ended_at": null,
+      "severity": null,
+      "signals": []
+    }
+  ]
+}

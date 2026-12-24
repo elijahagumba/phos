@@ -1,0 +1,4639 @@
+{
+  "family": "hybrid",
+  "seed": 773011,
+  "plant_id": "heated-chain-773011",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2
+  ],
+  "edges": [
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.30291357380187917
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.14196334331522686
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.07162213247771444
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.1558717693877275
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": -0.10326457335241981
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 0,
+      "weight": 0.22514475163582212
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": -0.07775989816994354
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.4532187834829777
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.40749058362620744
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.21182863940020744
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": -0.20333203769263797
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-duty-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.05973418397110163
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.10614914991564867
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.16805789923537495
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.2958236772650678
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.05055868809206061
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.09819986813278934
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.3837372907051123
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 1,
+      "weight": -0.08542911716184393
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.432502660049562
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.1782829145132228
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": -0.1674563642780039
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.09903695592825021
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.10709667732559391
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.09077141938298085
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.12211922690654606
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.18100918428631874
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": -0.061813133434502086
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.1357609044130754
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": 0.40348487154694945
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.05574668358298252
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.3176833641580949
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.26225775743235236
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.2658071803396976
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.2706320238962407
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.2361113637998316
+    },
+    {
+      "target": "T-level-101-m_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 2,
+      "weight": -0.057515286043858915
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.16238769793819213
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.07554835978009784
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.4759842160490777
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.12267683569184706
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.314994738826581
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.11204127205488457
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.2677282554566404
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.22071567577806436
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 0,
+      "weight": -0.07240808376515862
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": 0.06066602648635506
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.11540871100778706
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.05291497504409101
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.11624114175011868
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": -0.06938367029028532
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.3392860686536642
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.05820640143575729
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.23606794654234742
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.05885487213950837
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.19798298931433084
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.06475066240062438
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 1,
+      "weight": -0.06415518909662717
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.07207678200156722
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.25135388971374184
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.2701049059043829
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.4492135577133023
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.1202103869941933
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.07788578419660726
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.12843922404353186
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.10003088857480705
+    },
+    {
+      "target": "T-temperature-101-degC_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 2,
+      "weight": -0.06648365303823872
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": -0.7509253226928368
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.15622640234369434
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.22007003733231567
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": -0.32613352265133444
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.10696722108130811
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": -0.18802775354526782
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.17539755628444573
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.1801741797342056
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.1946795400647696
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.11241513053197132
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.0838883865097984
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.5480917603358786
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.1282636451779907
+    },
+    {
+      "target": "T-inflow-101-m3ph_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.32479197920778247
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.05177155130175316
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.09337726073298758
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.10327651559570404
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": -0.14954925884309614
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.11930389150391153
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.39726599610350743
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.14495324191847392
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.07151099987083351
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.08611027297223749
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": -0.21368432278009444
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.08245500002656374
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.08549288534649228
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 1,
+      "weight": -0.04877298056230588
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": -0.12889797704981468
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.10268570143249031
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.38797358306511387
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.1606252074764225
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04074940646081028
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.08627254417119634
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.06443679220149959
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.059261568849042864
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.10830396363697128
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": 0.09525801381462863
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": -0.09256225141019399
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.12821522030620752
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.10616471699062721
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.08731764795331924
+    },
+    {
+      "target": "T-pump_speed-101-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.09594588112964746
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.3999566891180076
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.17445773201894138
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.1310136527200088
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": -0.055186105040584736
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.0931782732615378
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.14737081481145103
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.19513566628035417
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.045235165914940006
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": 0.0494984434998045
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.08696852781550371
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.1690947692679972
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.16396483159796754
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": -0.054623820124173286
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.13880900510181782
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.21173208366469284
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.0652131181853686
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.4102119693545723
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": -0.05439833070858139
+    },
+    {
+      "target": "T-duty-101-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.18999420485034982
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.0454522177547617
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775479327
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775479315
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754591864
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775459188
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 0,
+      "weight": 0.0454522177545582
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775462648
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806394
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806394
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775480642
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775480644
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806436
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775480642
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806415
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775480641
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476044
+    },
+    {
+      "target": "T-level_setpoint-101-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.045452217754760424
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 0,
+      "weight": 0.0454522177547617
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775479327
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775479315
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754591864
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775459188
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 0,
+      "weight": 0.0454522177545582
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775462648
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806394
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806394
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775480642
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775480644
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806436
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775480642
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754806415
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775480641
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476043
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775476044
+    },
+    {
+      "target": "T-temperature_setpoint-101-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.045452217754760424
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.22740352387026844
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.13279376983131627
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.39115862434146165
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.3667157410277072
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-201-pct_VAL",
+      "lag": 0,
+      "weight": -0.05925840607161528
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.06409371506029118
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.12598064758408942
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.1905520406625009
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 0,
+      "weight": 0.12798651925052107
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.15506231465960613
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.22212013117083115
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.0568751278426524
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": -0.1161304727367117
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.13096550635848686
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.358441730163527
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.36701761128675175
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.06027608445199068
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": -0.19724895451583863
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": -0.10999844528640473
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": -0.06033709648364977
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.5233537355249621
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.07165266956264978
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": 0.27504467481793415
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 1,
+      "weight": -0.15525691285265028
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.33399673003272506
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.3850708985541962
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.089023627382383
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.09856088053909702
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.21581658275325216
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.10209812408007135
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.30182459527617345
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.07786093056713024
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": -0.14035335719321995
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.23355324511382933
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.05783943712461055
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": 0.08281199317737448
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.1612218343939602
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.5040088671576824
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.05464933136244256
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 2,
+      "weight": 0.1426023622008034
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.2264545808529111
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.160738257292469
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.27477560538373996
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-duty-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.10172364507783847
+    },
+    {
+      "target": "T-level-201-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.11511041760314916
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": -0.10144867346273592
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.062857006789567
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.1640231024286506
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": -0.048532365480489836
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.28766659511075443
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.07956086130598149
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.0990474651742306
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": 0.04362152133734595
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.03657241497309576
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.08921258812937397
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.10579393103196605
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.06062508738613111
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": -0.03363120389763382
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.2750402398842498
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.07397186390068658
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.04935057242723446
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.04781973653514631
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.10585232545102659
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.04620624601255995
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.06189929637347239
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04092346149386265
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.03490189746107517
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.33042496934706
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.0793155528295119
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.070125316694954
+    },
+    {
+      "target": "T-temperature-201-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.05970286841418001
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.05297347821548653
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.1562810164927272
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.047392792319248346
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.03776328272501199
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": -0.06770045816137157
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.10759877445954573
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.08438797371597119
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.2227596173666249
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.2856657111002507
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.06378890147600388
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.03623309458241579
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.16122105177756296
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.03377138806071934
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 1,
+      "weight": -0.24760978315127194
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.05020818173571158
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.03527562099594627
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.11285638018350778
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": 0.16238168297227806
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.18354836369244204
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.32913435371388894
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.049100611771004034
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.040448678415827354
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.0786796327226103
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.11700537834073656
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.0720304429499855
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 2,
+      "weight": 0.16541007245171255
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 2,
+      "weight": -0.040172129807280146
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.13158140010914832
+    },
+    {
+      "target": "T-pump_speed-201-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.08050762624446565
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": -0.22263987218461945
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.06710709152043874
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.0893583402659718
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.21307440991513246
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.4307398303182633
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.06358462594172955
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.06640542645704234
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.05245525602893143
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.11381531289766482
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.08582240675110216
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.2708935070350645
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.2359945122990832
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.259880898971624
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.05269985316015309
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.051089814694651736
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": -0.41201569504748586
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": -0.061907494524053856
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.23726464071995773
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.207560576789272
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.05445734342178995
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.27072542745656947
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.10373346670611257
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.09811973849056534
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.10985530448505623
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": -0.09962073518005278
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.09834533865571021
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.08312746989839524
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.17647498178006527
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 2,
+      "weight": -0.061778774652595375
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.20653926146534365
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.32755661477209275
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-duty-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.31972786781189977
+    },
+    {
+      "target": "T-duty-201-pct_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.23070499322320392
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775472026
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775471625
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.0454522177547836
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 0,
+      "weight": 0.0454522177546671
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.045452217754667096
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775456387
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.045452217754631825
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481161
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481161
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481161
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754811626
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481162
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481164
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481163
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775481162
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.045452217754811626
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471632
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471631
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471633
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471631
+    },
+    {
+      "target": "T-level_setpoint-201-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471631
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775472026
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775471625
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 0,
+      "weight": 0.0454522177547836
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 0,
+      "weight": 0.0454522177546671
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.045452217754667096
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775456387
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.045452217754631825
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481161
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481161
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481161
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754811626
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481162
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481164
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775481163
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775481162
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.045452217754811626
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471632
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471631
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471633
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471631
+    },
+    {
+      "target": "T-temperature_setpoint-201-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775471631
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 0,
+      "weight": 0.13437633839680097
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": -0.15797083271835213
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.2557122743523848
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.27692838687220367
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.20159879722969398
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": -0.111570156877746
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.155044377235834
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.09470948171862065
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 0,
+      "weight": 0.11494088503531324
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": 0.3712580416343187
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.08126564302837355
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.43175358219673476
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": -0.051243678566055835
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": -0.10000442865441087
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.10597872521113974
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.04410717134171228
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.07220458119566789
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.07996365183787398
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.07739291254572404
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.2760282438903257
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.24738377121935348
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.34274067869341024
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.06276098770430776
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.07644036222213021
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.31898816301371224
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.09050682157211987
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.11318957536733205
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-duty-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.05626571149136295
+    },
+    {
+      "target": "T-level-102-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.3206927795963974
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.27627160981194265
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.15175722448829615
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.24502988455674535
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.11677038871743717
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.7612569578938391
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": -0.18388050038764972
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.1402060341328525
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": -0.09158133409109895
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.28529800628588287
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.22476680792822742
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.16021686589476805
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.10173187583377627
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.10646868409789978
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.1751753868679005
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": -0.15834712197852785
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.3457252536901333
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.12871433678602973
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.14884129497951928
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.24917434391307422
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.18075761037235652
+    },
+    {
+      "target": "T-temperature-102-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.39741724225485836
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.3627304683836399
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.11597045549374953
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.08999634266810842
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": -0.17550296662266204
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.15363691716824343
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": -0.11378980513207368
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": 0.09335953717989663
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.3784917160607351
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.07056346734848767
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.09121965025188719
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": -0.24452996820151737
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.15251247112546795
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": -0.08748871302479976
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.09509800225405717
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.046432902305907776
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.08393897025438375
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.19211704572637703
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.10009047372253387
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.13363273068651804
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.07420439498818994
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.0850861902135093
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.10749060118676451
+    },
+    {
+      "target": "T-pump_speed-102-pct_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.03807229846802749
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.08528525404750624
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.2104349768079085
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.259755360168709
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.10470118755663298
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.26668207434313307
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.20611046405051342
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.0497926766627845
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.06538980316703928
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.056886570902491704
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.20017177618862714
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.25671045134378573
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.09560436269036036
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.033579447659665904
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 1,
+      "weight": -0.11330347660547248
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.21674982203230247
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.04974638898427284
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": -0.05545551767467984
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": -0.04194994653427653
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.12136086284503869
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.14593125634314028
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.21578604469254337
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 2,
+      "weight": 0.032749775167248064
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": -0.3089545209172118
+    },
+    {
+      "target": "T-duty-102-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.09112551024271992
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775468474
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775468083
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775475187
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775470994
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.045452217754749606
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775468423
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775465625
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835274
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835295
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835295
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.0454522177548353
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775483528
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775483531
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835295
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 2,
+      "weight": 0.0454522177548353
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775483531
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-level_setpoint-102-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.0454522177546809
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775468474
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775468083
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775475187
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775470994
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754749606
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775468423
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775465625
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835274
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835295
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835295
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.0454522177548353
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775483528
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775483531
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754835295
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 2,
+      "weight": 0.0454522177548353
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775483531
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775468091
+    },
+    {
+      "target": "T-temperature_setpoint-102-degC_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.0454522177546809
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.1275366607909337
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.10437600638614777
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": -0.29377381680688686
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.4502522092883291
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.20447219083335155
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.079318371678131
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.1503000144578077
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.0796813391566991
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.22731099387233702
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": -0.17139722391667916
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.10811070712767554
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.09977687304789642
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.10968154951362051
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.18894038349637216
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.18544612938904703
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 1,
+      "weight": 0.17321841807925614
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.17646204147684907
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.6514523300342848
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 1,
+      "weight": -0.2843637911926376
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.532278205173234
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.16787686514109434
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": -0.1573468119406241
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-duty-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.08385716888153756
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.06540823080359855
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.07330571014727078
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 2,
+      "weight": 0.258208529414853
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": -0.06915094994934892
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 2,
+      "weight": -0.2549106902364915
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-duty-201-pct_VAL",
+      "lag": 2,
+      "weight": -0.0940835098704745
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": 0.08782708991458651
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.09723893406212589
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.11165883801018164
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.11928176123477377
+    },
+    {
+      "target": "T-level-202-m_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.09159647383582077
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.0732611795167898
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.08291585073710343
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.11488884853660482
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.3404437475014187
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": -0.065108841608358
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.0764108352792006
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.14324210788810912
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.058664257835188915
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": -0.053023577837760946
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.08244188727111496
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.049496844689244944
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.12088512530421648
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.37147610285987365
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.038133815121819965
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.054502166259681885
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": -0.04876726216292533
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.05673302180612436
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.08512067588818029
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.3022863693308917
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-duty-201-pct_VAL",
+      "lag": 2,
+      "weight": -0.03826327488653047
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": -0.048499022656644485
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.13989360551446278
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.0414899009687799
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.09064017348523354
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": -0.03719251912540165
+    },
+    {
+      "target": "T-temperature-202-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.056179310301625505
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": -0.040798512958181585
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.04765861284412468
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": -0.04287192828279599
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.21741544401344667
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.11416064994550751
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.05340468329005794
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.08426765886063842
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.2810623828084776
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.1096351364444723
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 0,
+      "weight": -0.0318030749705326
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": 0.04065627118542032
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.07737206869787941
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 1,
+      "weight": 0.046323301846100236
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": -0.05888643909950179
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.20498671265941745
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.06523596665817183
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.04765199721130654
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": -0.19950999487035412
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.22695007887432644
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.04251052030936383
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 1,
+      "weight": -0.031136313038552656
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.05947983042176314
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.08171006670422655
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.06740399741795569
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04126085032559535
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": -0.07524620670107893
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.07757398367537056
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": -0.13313392051044484
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.07424092810705943
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 2,
+      "weight": 0.03979388151723328
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.07044597178154317
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.04652413067331099
+    },
+    {
+      "target": "T-inflow-202-m3ph_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 2,
+      "weight": -0.03192317619432378
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.09100057497225195
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.06528615106611496
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.0550222187752158
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.2642523758457216
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.13317412161934605
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.15734801676208535
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": 0.05202526587703368
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 0,
+      "weight": 0.03506711348351368
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.11564672719291101
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.04196032022382695
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 1,
+      "weight": 0.06566558148568612
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.2758416118412683
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": -0.0293986016270579
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 1,
+      "weight": -0.03765361731454601
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.1381822260873995
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": -0.23918166955643536
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.10602985757169481
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.03795284535616413
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 1,
+      "weight": 0.02903152834826837
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.029648194951217767
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.04019525832561558
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": 0.09737396178917082
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 2,
+      "weight": 0.07606264527350051
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": -0.03146839210846499
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.042597026610914246
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": -0.04636473387933371
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.08618113028132533
+    },
+    {
+      "target": "T-pump_speed-202-pct_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 2,
+      "weight": 0.035600886221102614
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 0,
+      "weight": 0.06625159791231605
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.04610776970989805
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": 0.2996954424148668
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.11978398783921401
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.0977184204337426
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.204690018876035
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": -0.05107213384489513
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.04304021367084328
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 0,
+      "weight": -0.13950711913667327
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.3417811363482803
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.20279273669946563
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.04381935222660031
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.17003697377133412
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": 0.12652332679447384
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": 0.12174183914072051
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.15270480193757263
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.1316333493152708
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.26847007349582047
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.13943042714584983
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": -0.0816747965579294
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": -0.043286098430413526
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 1,
+      "weight": -0.4252892998754269
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.07967802200708675
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.05080684655667393
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": 0.1154982306151694
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.24807612453541192
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": 0.1194552009790336
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.27084961774887095
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 2,
+      "weight": -0.10113240476007614
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.28644915319022796
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": -0.1351124053850418
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": -0.13024276027363874
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.05025652800247231
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-duty-102-pct_VAL",
+      "lag": 2,
+      "weight": 0.12049834958587573
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-temperature-202-degC_VAL",
+      "lag": 2,
+      "weight": -0.16072593971211688
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.1754528270815524
+    },
+    {
+      "target": "T-duty-202-pct_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.2037184418335381
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754757177
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775475374
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754824546
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.0454522177547827
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775482233
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775482233
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 0,
+      "weight": 0.045452217754853565
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470772
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754707744
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754707744
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470775
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754707765
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470775
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470776
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 2,
+      "weight": 0.045452217754707744
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775470775
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475357
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475356
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475356
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475357
+    },
+    {
+      "target": "T-level_setpoint-202-m_VAL",
+      "source": "T-temperature_setpoint-202-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475356
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754757177
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775475374
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754824546
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 0,
+      "weight": 0.0454522177547827
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 0,
+      "weight": 0.04545221775482233
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.04545221775482233
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 0,
+      "weight": 0.045452217754853565
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470772
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 1,
+      "weight": 0.045452217754707744
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754707744
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470775
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 1,
+      "weight": 0.045452217754707765
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470775
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 1,
+      "weight": 0.04545221775470776
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-101-m_VAL",
+      "lag": 2,
+      "weight": 0.045452217754707744
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-101-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775470775
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-201-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475357
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-201-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475356
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-102-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475356
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-temperature_setpoint-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475357
+    },
+    {
+      "target": "T-temperature_setpoint-202-degC_VAL",
+      "source": "T-level_setpoint-202-m_VAL",
+      "lag": 2,
+      "weight": 0.04545221775475356
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 0,
+      "weight": -0.17568610762869402
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.3563446075960571
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.19558688927162285
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 0,
+      "weight": -0.16811531109717065
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": 0.4093654106796553
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 0,
+      "weight": 0.18925985399654482
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.083313475555809
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 0.6346614485187805
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.6937833334047674
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.3864382826354695
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 0,
+      "weight": -0.18294087541651713
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": -0.16539635090901855
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.12958488814273408
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.29012348378099545
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.1996407473057023
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 1,
+      "weight": 0.08203103740546361
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 1,
+      "weight": -0.19843954960237098
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": 0.4441103964053564
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.3026334710487414
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 1,
+      "weight": 0.08250481503391033
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 0.7055731402884425
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": -0.14807187210954
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.6095043564369178
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.28451453120303294
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 1,
+      "weight": -0.20291124347644685
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": -0.12066157860720803
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.1966205132660577
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.2947034659352173
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-201-m_VAL",
+      "lag": 2,
+      "weight": 0.11302568114046418
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-201-degC_VAL",
+      "lag": 2,
+      "weight": -0.20060412986169573
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 2,
+      "weight": 0.1268988241720999
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": 0.3232043114554556
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 2,
+      "weight": 0.11319529874242124
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 2,
+      "weight": -0.15873878022630383
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.30742569043228213
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.4684072398965305
+    },
+    {
+      "target": "T-outflow-301-m3ph_VAL",
+      "source": "T-ambient-302-degC_VAL",
+      "lag": 2,
+      "weight": -0.224828585423559
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.12238581220186033
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 0,
+      "weight": -0.6919185779890819
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 0,
+      "weight": -0.28455271056147663
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 0,
+      "weight": 0.17026429639030474
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-temperature-102-degC_VAL",
+      "lag": 0,
+      "weight": 0.2495212635536747
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 0,
+      "weight": 1.0401293868962207
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.29548414304998
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 0,
+      "weight": 0.7717631159806795
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 0,
+      "weight": -0.46170868356164063
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 1,
+      "weight": -0.2748897231106842
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 1,
+      "weight": -0.155906374696759
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.20476981371759598
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.7547555132765545
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-duty-101-pct_VAL",
+      "lag": 1,
+      "weight": -0.14515502871035332
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-201-pct_VAL",
+      "lag": 1,
+      "weight": -0.21916957936410508
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 1,
+      "weight": 0.40163744547251345
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-102-pct_VAL",
+      "lag": 1,
+      "weight": 1.0389044160557812
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 1,
+      "weight": 0.1323622235830846
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.30085380309951987
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 1,
+      "weight": 0.714098339996388
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 1,
+      "weight": -0.14730955863499506
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-level-101-m_VAL",
+      "lag": 2,
+      "weight": -0.2863434680983555
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-temperature-101-degC_VAL",
+      "lag": 2,
+      "weight": -0.4180436520698705
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-inflow-101-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.15573262723588027
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-level-102-m_VAL",
+      "lag": 2,
+      "weight": 0.4026335001857353
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-level-202-m_VAL",
+      "lag": 2,
+      "weight": 0.12117938471369517
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-inflow-202-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.5793992224902687
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-pump_speed-202-pct_VAL",
+      "lag": 2,
+      "weight": 0.5653425357297006
+    },
+    {
+      "target": "T-ambient-302-degC_VAL",
+      "source": "T-outflow-301-m3ph_VAL",
+      "lag": 2,
+      "weight": -0.23731987297714355
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "T-duty-101-pct_VAL",
+      "drivers": [
+        "T-temperature-101-degC_VAL",
+        "T-temperature_setpoint-101-degC_VAL"
+      ]
+    },
+    {
+      "driven": "T-duty-102-pct_VAL",
+      "drivers": [
+        "T-temperature-102-degC_VAL",
+        "T-temperature_setpoint-102-degC_VAL"
+      ]
+    },
+    {
+      "driven": "T-duty-201-pct_VAL",
+      "drivers": [
+        "T-temperature-201-degC_VAL",
+        "T-temperature_setpoint-201-degC_VAL"
+      ]
+    },
+    {
+      "driven": "T-duty-202-pct_VAL",
+      "drivers": [
+        "T-temperature-202-degC_VAL",
+        "T-temperature_setpoint-202-degC_VAL"
+      ]
+    },
+    {
+      "driven": "T-level-101-m_VAL",
+      "drivers": [
+        "T-inflow-101-m3ph_VAL",
+        "T-pump_speed-201-pct_VAL"
+      ]
+    },
+    {
+      "driven": "T-level-102-m_VAL",
+      "drivers": [
+        "T-pump_speed-102-pct_VAL",
+        "T-pump_speed-202-pct_VAL"
+      ]
+    },
+    {
+      "driven": "T-level-201-m_VAL",
+      "drivers": [
+        "T-outflow-301-m3ph_VAL",
+        "T-pump_speed-201-pct_VAL"
+      ]
+    },
+    {
+      "driven": "T-level-202-m_VAL",
+      "drivers": [
+        "T-inflow-202-m3ph_VAL",
+        "T-outflow-301-m3ph_VAL"
+      ]
+    },
+    {
+      "driven": "T-pump_speed-101-pct_VAL",
+      "drivers": [
+        "T-level-101-m_VAL",
+        "T-level_setpoint-101-m_VAL"
+      ]
+    },
+    {
+      "driven": "T-pump_speed-102-pct_VAL",
+      "drivers": [
+        "T-level-102-m_VAL",
+        "T-level_setpoint-102-m_VAL"
+      ]
+    },
+    {
+      "driven": "T-pump_speed-201-pct_VAL",
+      "drivers": [
+        "T-level-201-m_VAL",
+        "T-level_setpoint-201-m_VAL"
+      ]
+    },
+    {
+      "driven": "T-pump_speed-202-pct_VAL",
+      "drivers": [
+        "T-level-202-m_VAL",
+        "T-level_setpoint-202-m_VAL"
+      ]
+    },
+    {
+      "driven": "T-temperature-101-degC_VAL",
+      "drivers": [
+        "T-ambient-302-degC_VAL",
+        "T-duty-101-pct_VAL",
+        "T-inflow-101-m3ph_VAL",
+        "T-level-101-m_VAL"
+      ]
+    },
+    {
+      "driven": "T-temperature-102-degC_VAL",
+      "drivers": [
+        "T-ambient-302-degC_VAL",
+        "T-duty-102-pct_VAL",
+        "T-level-102-m_VAL",
+        "T-pump_speed-102-pct_VAL"
+      ]
+    },
+    {
+      "driven": "T-temperature-201-degC_VAL",
+      "drivers": [
+        "T-ambient-302-degC_VAL",
+        "T-duty-201-pct_VAL",
+        "T-level-201-m_VAL",
+        "T-temperature-101-degC_VAL"
+      ]
+    },
+    {
+      "driven": "T-temperature-202-degC_VAL",
+      "drivers": [
+        "T-ambient-302-degC_VAL",
+        "T-duty-202-pct_VAL",
+        "T-level-202-m_VAL",
+        "T-temperature-102-degC_VAL"
+      ]
+    }
+  ],
+  "declared": 40,
+  "found": 25,
+  "invented": 303,
+  "no_ground_truth": false
+}

@@ -1,0 +1,2327 @@
+{
+  "family": "power",
+  "seed": 774018,
+  "plant_id": "generation-774018",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    5,
+    15,
+    30,
+    60
+  ],
+  "edges": [
+    {
+      "target": "FV-01",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.31516815552482474
+    },
+    {
+      "target": "FV-01",
+      "source": "JC-01",
+      "lag": 0,
+      "weight": 0.5831888707146143
+    },
+    {
+      "target": "FV-01",
+      "source": "JT-01",
+      "lag": 5,
+      "weight": 0.15117561213910485
+    },
+    {
+      "target": "FV-01",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": 0.36883053526852116
+    },
+    {
+      "target": "FV-01",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": 0.10133589853963682
+    },
+    {
+      "target": "FV-01",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": -0.368747113095
+    },
+    {
+      "target": "FV-01",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.07250142924965391
+    },
+    {
+      "target": "FV-01",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": -0.34006362569445375
+    },
+    {
+      "target": "FV-01",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": 0.07395950079840632
+    },
+    {
+      "target": "FV-01",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": -0.2427571766707503
+    },
+    {
+      "target": "JT-01",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": 0.31061705682740515
+    },
+    {
+      "target": "JT-01",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": 0.05291737505365638
+    },
+    {
+      "target": "JT-01",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": 0.29323073617610357
+    },
+    {
+      "target": "JT-01",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": 0.11357579532194581
+    },
+    {
+      "target": "JT-01",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": 0.1631520401001053
+    },
+    {
+      "target": "JT-01",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": 0.09569782551456708
+    },
+    {
+      "target": "JT-01",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": 0.06995283585158742
+    },
+    {
+      "target": "JT-01",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": -0.07129397282969512
+    },
+    {
+      "target": "JT-01",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": 0.06674753967724104
+    },
+    {
+      "target": "JT-01",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": -0.1279869291556646
+    },
+    {
+      "target": "SQ-01",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": -4.284157429865486
+    },
+    {
+      "target": "SQ-01",
+      "source": "JC-01",
+      "lag": 0,
+      "weight": 3.075457372243621
+    },
+    {
+      "target": "SQ-01",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": -2.187462042569776
+    },
+    {
+      "target": "SQ-01",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": 5.350702996446061
+    },
+    {
+      "target": "SQ-01",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": -1.1093685009212366
+    },
+    {
+      "target": "SQ-01",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": 1.8724358147828113
+    },
+    {
+      "target": "SQ-01",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": -1.871478784896165
+    },
+    {
+      "target": "SQ-01",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": 4.011116921813124
+    },
+    {
+      "target": "SQ-01",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": 0.8939794224021048
+    },
+    {
+      "target": "SQ-01",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": -8.24561579189986
+    },
+    {
+      "target": "EX-01",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.08320405163983081
+    },
+    {
+      "target": "EX-01",
+      "source": "ET-01",
+      "lag": 0,
+      "weight": 0.12216272933139315
+    },
+    {
+      "target": "EX-01",
+      "source": "EC-01",
+      "lag": 0,
+      "weight": 0.35770611508813094
+    },
+    {
+      "target": "EX-01",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": 0.05171805374253758
+    },
+    {
+      "target": "EX-01",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.09575998382217146
+    },
+    {
+      "target": "EX-01",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": -0.05637146474137461
+    },
+    {
+      "target": "EX-01",
+      "source": "EC-01",
+      "lag": 5,
+      "weight": 0.2401864820891371
+    },
+    {
+      "target": "EX-01",
+      "source": "WT-02",
+      "lag": 5,
+      "weight": 0.05944290077697549
+    },
+    {
+      "target": "EX-01",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": 0.045623415371126234
+    },
+    {
+      "target": "EX-01",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": 0.049277805968374916
+    },
+    {
+      "target": "EX-01",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": 0.14998915003052318
+    },
+    {
+      "target": "EX-01",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.03750390915165478
+    },
+    {
+      "target": "EX-01",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.03597435951735564
+    },
+    {
+      "target": "EX-01",
+      "source": "EC-01",
+      "lag": 30,
+      "weight": 0.11533761297616658
+    },
+    {
+      "target": "EX-01",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.09423169414388993
+    },
+    {
+      "target": "EX-01",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": 0.04598625799750424
+    },
+    {
+      "target": "ET-01",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": -0.04579106863079288
+    },
+    {
+      "target": "ET-01",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.10496414425117381
+    },
+    {
+      "target": "ET-01",
+      "source": "EX-01",
+      "lag": 0,
+      "weight": 0.43662644740397977
+    },
+    {
+      "target": "ET-01",
+      "source": "EC-01",
+      "lag": 0,
+      "weight": 0.11867466725253503
+    },
+    {
+      "target": "ET-01",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": -0.12276238315513203
+    },
+    {
+      "target": "ET-01",
+      "source": "JT-01",
+      "lag": 5,
+      "weight": 0.05200066489646278
+    },
+    {
+      "target": "ET-01",
+      "source": "EX-01",
+      "lag": 5,
+      "weight": 0.08389437226279454
+    },
+    {
+      "target": "ET-01",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": 0.07533446612796874
+    },
+    {
+      "target": "ET-01",
+      "source": "EC-01",
+      "lag": 5,
+      "weight": 0.14499332250600525
+    },
+    {
+      "target": "ET-01",
+      "source": "IT-01",
+      "lag": 5,
+      "weight": -0.04622506628563838
+    },
+    {
+      "target": "ET-01",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": 0.06872850934740461
+    },
+    {
+      "target": "ET-01",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": -0.06198004191939862
+    },
+    {
+      "target": "ET-01",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": -0.09477895554939027
+    },
+    {
+      "target": "ET-01",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": 0.0890430674533609
+    },
+    {
+      "target": "ET-01",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.0667085360204317
+    },
+    {
+      "target": "ET-01",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": -0.047645219999820104
+    },
+    {
+      "target": "JC-01",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": 0.3632001078193661
+    },
+    {
+      "target": "JC-01",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.08400961211396736
+    },
+    {
+      "target": "JC-01",
+      "source": "EC-01",
+      "lag": 0,
+      "weight": -0.38655115761578285
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-01",
+      "lag": 0,
+      "weight": 0.1387554727932761
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-01",
+      "lag": 0,
+      "weight": 0.07168767021594029
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-01",
+      "lag": 0,
+      "weight": -0.14903231494405905
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-02",
+      "lag": 0,
+      "weight": -0.12651603581595736
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": -0.11553522111981586
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-03",
+      "lag": 0,
+      "weight": -0.09408666638060573
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-03",
+      "lag": 0,
+      "weight": 0.0902108112078273
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-03",
+      "lag": 0,
+      "weight": 0.08114442892636708
+    },
+    {
+      "target": "JC-01",
+      "source": "JT-01",
+      "lag": 5,
+      "weight": 0.1299819251148598
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-01",
+      "lag": 5,
+      "weight": 0.13018248260426393
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-01",
+      "lag": 5,
+      "weight": -0.1383116819917669
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-02",
+      "lag": 5,
+      "weight": -0.11908329496786514
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-02",
+      "lag": 5,
+      "weight": -0.09698871927540673
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-03",
+      "lag": 5,
+      "weight": -0.09333199074101033
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-03",
+      "lag": 5,
+      "weight": 0.08756514523095321
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-03",
+      "lag": 5,
+      "weight": 0.12374145272736636
+    },
+    {
+      "target": "JC-01",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": -0.10689964181026179
+    },
+    {
+      "target": "JC-01",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": 0.05201290519410837
+    },
+    {
+      "target": "JC-01",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": -0.05383959356608585
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-01",
+      "lag": 15,
+      "weight": 0.15172427001888567
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-01",
+      "lag": 15,
+      "weight": 0.06628556424234376
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-01",
+      "lag": 15,
+      "weight": -0.13178359802188103
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-02",
+      "lag": 15,
+      "weight": -0.12460802776285332
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-02",
+      "lag": 15,
+      "weight": -0.11180349071798225
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-03",
+      "lag": 15,
+      "weight": -0.0872098398325435
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-03",
+      "lag": 15,
+      "weight": 0.09300397601759038
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-03",
+      "lag": 15,
+      "weight": 0.10830826347720775
+    },
+    {
+      "target": "JC-01",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.08030824704534016
+    },
+    {
+      "target": "JC-01",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.09272973968874595
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-01",
+      "lag": 30,
+      "weight": 0.15421532018881914
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-01",
+      "lag": 30,
+      "weight": 0.05831672038868401
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-01",
+      "lag": 30,
+      "weight": -0.13841288460977808
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-02",
+      "lag": 30,
+      "weight": -0.15374466408196885
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-02",
+      "lag": 30,
+      "weight": -0.10159861111610205
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-03",
+      "lag": 30,
+      "weight": -0.09616676828556808
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-03",
+      "lag": 30,
+      "weight": 0.09709954247174503
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-03",
+      "lag": 30,
+      "weight": 0.11429447963383003
+    },
+    {
+      "target": "JC-01",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": 0.06482616847554763
+    },
+    {
+      "target": "JC-01",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": -0.35924315599612844
+    },
+    {
+      "target": "JC-01",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.3126308477810275
+    },
+    {
+      "target": "JC-01",
+      "source": "EX-01",
+      "lag": 60,
+      "weight": 0.15512255032818612
+    },
+    {
+      "target": "JC-01",
+      "source": "EC-01",
+      "lag": 60,
+      "weight": 0.10593082506505598
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-01",
+      "lag": 60,
+      "weight": 0.13918261332970228
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-01",
+      "lag": 60,
+      "weight": 0.09389143638273659
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-01",
+      "lag": 60,
+      "weight": -0.14906336851019258
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-02",
+      "lag": 60,
+      "weight": -0.10950203335229779
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-02",
+      "lag": 60,
+      "weight": -0.07115999778492117
+    },
+    {
+      "target": "JC-01",
+      "source": "WT-03",
+      "lag": 60,
+      "weight": -0.08455043534171904
+    },
+    {
+      "target": "JC-01",
+      "source": "IT-03",
+      "lag": 60,
+      "weight": 0.10279738455142408
+    },
+    {
+      "target": "JC-01",
+      "source": "PF-03",
+      "lag": 60,
+      "weight": 0.10742268330722445
+    },
+    {
+      "target": "EC-01",
+      "source": "EX-01",
+      "lag": 0,
+      "weight": 0.3378602636252632
+    },
+    {
+      "target": "EC-01",
+      "source": "ET-01",
+      "lag": 0,
+      "weight": 0.045912648728649065
+    },
+    {
+      "target": "EC-01",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": -0.039812964240212266
+    },
+    {
+      "target": "EC-01",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": 0.054718499873936614
+    },
+    {
+      "target": "EC-01",
+      "source": "EX-01",
+      "lag": 5,
+      "weight": 0.23604050383262465
+    },
+    {
+      "target": "EC-01",
+      "source": "ET-01",
+      "lag": 5,
+      "weight": 0.04949419576891762
+    },
+    {
+      "target": "EC-01",
+      "source": "EX-01",
+      "lag": 15,
+      "weight": 0.13656741484809135
+    },
+    {
+      "target": "EC-01",
+      "source": "ET-01",
+      "lag": 15,
+      "weight": 0.04051830114229389
+    },
+    {
+      "target": "EC-01",
+      "source": "EX-01",
+      "lag": 30,
+      "weight": 0.0843426216054405
+    },
+    {
+      "target": "EC-01",
+      "source": "IT-02",
+      "lag": 30,
+      "weight": -0.03692823565996357
+    },
+    {
+      "target": "WT-01",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.03344230770931417
+    },
+    {
+      "target": "WT-01",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.11289146909226573
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-01",
+      "lag": 0,
+      "weight": 0.08285172424569204
+    },
+    {
+      "target": "WT-01",
+      "source": "WT-02",
+      "lag": 0,
+      "weight": 0.1051398437265273
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": 0.10545829431915511
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-03",
+      "lag": 0,
+      "weight": 0.04564689961116223
+    },
+    {
+      "target": "WT-01",
+      "source": "PF-03",
+      "lag": 0,
+      "weight": 0.02261713088013321
+    },
+    {
+      "target": "WT-01",
+      "source": "JT-01",
+      "lag": 5,
+      "weight": -0.02422848058823953
+    },
+    {
+      "target": "WT-01",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.1208712942335352
+    },
+    {
+      "target": "WT-01",
+      "source": "EC-01",
+      "lag": 5,
+      "weight": 0.04128901527279016
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-01",
+      "lag": 5,
+      "weight": 0.05168942938895578
+    },
+    {
+      "target": "WT-01",
+      "source": "WT-02",
+      "lag": 5,
+      "weight": 0.07329676283661733
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-02",
+      "lag": 5,
+      "weight": 0.07295142058958365
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-03",
+      "lag": 5,
+      "weight": 0.03938761017015141
+    },
+    {
+      "target": "WT-01",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": 0.041075093101445956
+    },
+    {
+      "target": "WT-01",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": 0.050499817912001393
+    },
+    {
+      "target": "WT-01",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": -0.02431155770213532
+    },
+    {
+      "target": "WT-01",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": 0.027245926099621974
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-01",
+      "lag": 15,
+      "weight": 0.024701132845621178
+    },
+    {
+      "target": "WT-01",
+      "source": "WT-02",
+      "lag": 15,
+      "weight": 0.029825653920877673
+    },
+    {
+      "target": "WT-01",
+      "source": "IT-02",
+      "lag": 15,
+      "weight": 0.030310873041105215
+    },
+    {
+      "target": "WT-01",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": 0.0399577444464005
+    },
+    {
+      "target": "WT-01",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.11499657147429006
+    },
+    {
+      "target": "WT-01",
+      "source": "EC-01",
+      "lag": 30,
+      "weight": -0.05817946314590606
+    },
+    {
+      "target": "WT-01",
+      "source": "PF-01",
+      "lag": 30,
+      "weight": 0.02592024213020989
+    },
+    {
+      "target": "WT-01",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": 0.023608150676286785
+    },
+    {
+      "target": "WT-01",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": 0.039351601963454726
+    },
+    {
+      "target": "WT-01",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.1465909387040863
+    },
+    {
+      "target": "WT-01",
+      "source": "EC-01",
+      "lag": 60,
+      "weight": 0.04021862891908122
+    },
+    {
+      "target": "IT-01",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": 0.07592300566987159
+    },
+    {
+      "target": "IT-01",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.04074177536320544
+    },
+    {
+      "target": "IT-01",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.20578663918703294
+    },
+    {
+      "target": "IT-01",
+      "source": "EX-01",
+      "lag": 0,
+      "weight": -0.02617397269466748
+    },
+    {
+      "target": "IT-01",
+      "source": "JC-01",
+      "lag": 0,
+      "weight": -0.07542238177435463
+    },
+    {
+      "target": "IT-01",
+      "source": "EC-01",
+      "lag": 0,
+      "weight": -0.04675680326231421
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-01",
+      "lag": 0,
+      "weight": 0.08227822651773842
+    },
+    {
+      "target": "IT-01",
+      "source": "PF-01",
+      "lag": 0,
+      "weight": -0.025031325018317434
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-02",
+      "lag": 0,
+      "weight": 0.11319423238777596
+    },
+    {
+      "target": "IT-01",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": 0.10236713021143619
+    },
+    {
+      "target": "IT-01",
+      "source": "PF-02",
+      "lag": 0,
+      "weight": -0.032352797862868904
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-03",
+      "lag": 0,
+      "weight": 0.03964351565255468
+    },
+    {
+      "target": "IT-01",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": 0.08344854899330238
+    },
+    {
+      "target": "IT-01",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.13210268295876518
+    },
+    {
+      "target": "IT-01",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": -0.08391674617020295
+    },
+    {
+      "target": "IT-01",
+      "source": "EC-01",
+      "lag": 5,
+      "weight": -0.0378127085768899
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-01",
+      "lag": 5,
+      "weight": 0.04348573275459463
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-02",
+      "lag": 5,
+      "weight": 0.07616378547933182
+    },
+    {
+      "target": "IT-01",
+      "source": "IT-02",
+      "lag": 5,
+      "weight": 0.06930220744427111
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-03",
+      "lag": 5,
+      "weight": 0.020972713940214854
+    },
+    {
+      "target": "IT-01",
+      "source": "IT-03",
+      "lag": 5,
+      "weight": 0.026620094781836023
+    },
+    {
+      "target": "IT-01",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": 0.034183425771236724
+    },
+    {
+      "target": "IT-01",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": 0.12228440542693433
+    },
+    {
+      "target": "IT-01",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": -0.020626910396399592
+    },
+    {
+      "target": "IT-01",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": 0.026779698739971568
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-01",
+      "lag": 15,
+      "weight": 0.04038373201146602
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-02",
+      "lag": 15,
+      "weight": 0.031142966153073992
+    },
+    {
+      "target": "IT-01",
+      "source": "IT-03",
+      "lag": 15,
+      "weight": 0.027581599293351803
+    },
+    {
+      "target": "IT-01",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": 0.03930683223053631
+    },
+    {
+      "target": "IT-01",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.13818927709216766
+    },
+    {
+      "target": "IT-01",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": 0.08808298676348855
+    },
+    {
+      "target": "IT-01",
+      "source": "EC-01",
+      "lag": 30,
+      "weight": 0.035358658496003725
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-01",
+      "lag": 30,
+      "weight": 0.020706077005137418
+    },
+    {
+      "target": "IT-01",
+      "source": "WT-02",
+      "lag": 30,
+      "weight": 0.024752423164368372
+    },
+    {
+      "target": "IT-01",
+      "source": "IT-03",
+      "lag": 30,
+      "weight": 0.020587471006375556
+    },
+    {
+      "target": "IT-01",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.07919606272331342
+    },
+    {
+      "target": "IT-01",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": 0.09388895883972591
+    },
+    {
+      "target": "IT-01",
+      "source": "EC-01",
+      "lag": 60,
+      "weight": -0.03671061220202393
+    },
+    {
+      "target": "PF-01",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.04206452981569587
+    },
+    {
+      "target": "PF-01",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": -0.05085210522962091
+    },
+    {
+      "target": "PF-01",
+      "source": "PF-02",
+      "lag": 0,
+      "weight": 0.371926506631785
+    },
+    {
+      "target": "PF-01",
+      "source": "PF-03",
+      "lag": 0,
+      "weight": 0.36883312591751916
+    },
+    {
+      "target": "PF-01",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": 0.04229823068031957
+    },
+    {
+      "target": "PF-01",
+      "source": "PF-02",
+      "lag": 5,
+      "weight": 0.08092956616293907
+    },
+    {
+      "target": "PF-01",
+      "source": "PF-03",
+      "lag": 5,
+      "weight": 0.11018627477491105
+    },
+    {
+      "target": "PF-01",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": 0.0507389164114445
+    },
+    {
+      "target": "PF-01",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": -0.08316832118807432
+    },
+    {
+      "target": "PF-01",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": 0.0577767108988697
+    },
+    {
+      "target": "PF-01",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": -0.07303412861973226
+    },
+    {
+      "target": "PF-01",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": -0.05709437189234999
+    },
+    {
+      "target": "PF-01",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": 0.053185570873831405
+    },
+    {
+      "target": "WT-02",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": 0.1510126925989525
+    },
+    {
+      "target": "WT-02",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.19591858353859898
+    },
+    {
+      "target": "WT-02",
+      "source": "JC-01",
+      "lag": 0,
+      "weight": -0.06273208535495202
+    },
+    {
+      "target": "WT-02",
+      "source": "EC-01",
+      "lag": 0,
+      "weight": 0.03175121924324515
+    },
+    {
+      "target": "WT-02",
+      "source": "WT-01",
+      "lag": 0,
+      "weight": 0.0783206185630366
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-01",
+      "lag": 0,
+      "weight": 0.0875054833870051
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": 0.0952302958296403
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-03",
+      "lag": 0,
+      "weight": 0.02475719649726662
+    },
+    {
+      "target": "WT-02",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": 0.0955169365209685
+    },
+    {
+      "target": "WT-02",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.08724669472364696
+    },
+    {
+      "target": "WT-02",
+      "source": "EX-01",
+      "lag": 5,
+      "weight": 0.03123019688366499
+    },
+    {
+      "target": "WT-02",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": -0.236929053373736
+    },
+    {
+      "target": "WT-02",
+      "source": "WT-01",
+      "lag": 5,
+      "weight": 0.0703701569924039
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-01",
+      "lag": 5,
+      "weight": 0.031395996373742636
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-02",
+      "lag": 5,
+      "weight": 0.06735691726653875
+    },
+    {
+      "target": "WT-02",
+      "source": "WT-03",
+      "lag": 5,
+      "weight": 0.025308426976896344
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-03",
+      "lag": 5,
+      "weight": 0.02587719405398592
+    },
+    {
+      "target": "WT-02",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": 0.035985786557343906
+    },
+    {
+      "target": "WT-02",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": 0.04785737095806495
+    },
+    {
+      "target": "WT-02",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": 0.05117630936618108
+    },
+    {
+      "target": "WT-02",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": -0.05727024806882497
+    },
+    {
+      "target": "WT-02",
+      "source": "WT-01",
+      "lag": 15,
+      "weight": 0.03909280029214848
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-01",
+      "lag": 15,
+      "weight": 0.03279675026455502
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-02",
+      "lag": 15,
+      "weight": 0.044749847126578465
+    },
+    {
+      "target": "WT-02",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.03628143700975425
+    },
+    {
+      "target": "WT-02",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.15074178951101316
+    },
+    {
+      "target": "WT-02",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": 0.11384600340361051
+    },
+    {
+      "target": "WT-02",
+      "source": "IT-02",
+      "lag": 30,
+      "weight": 0.030082212477555274
+    },
+    {
+      "target": "WT-02",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": -0.03734079893616398
+    },
+    {
+      "target": "WT-02",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.09830574389439346
+    },
+    {
+      "target": "WT-02",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": 0.13184030063110988
+    },
+    {
+      "target": "IT-02",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": 0.05164723534039131
+    },
+    {
+      "target": "IT-02",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.037059999627063606
+    },
+    {
+      "target": "IT-02",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.20151128319819733
+    },
+    {
+      "target": "IT-02",
+      "source": "EC-01",
+      "lag": 0,
+      "weight": -0.02503571857870481
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-01",
+      "lag": 0,
+      "weight": 0.08076558491298533
+    },
+    {
+      "target": "IT-02",
+      "source": "IT-01",
+      "lag": 0,
+      "weight": 0.07851266066671665
+    },
+    {
+      "target": "IT-02",
+      "source": "PF-01",
+      "lag": 0,
+      "weight": -0.030504123681304642
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-02",
+      "lag": 0,
+      "weight": 0.09684824853549229
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-03",
+      "lag": 0,
+      "weight": 0.023026121006840698
+    },
+    {
+      "target": "IT-02",
+      "source": "IT-03",
+      "lag": 0,
+      "weight": 0.03212700473977982
+    },
+    {
+      "target": "IT-02",
+      "source": "PF-03",
+      "lag": 0,
+      "weight": -0.020941837509090122
+    },
+    {
+      "target": "IT-02",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": 0.048631200680319814
+    },
+    {
+      "target": "IT-02",
+      "source": "JT-01",
+      "lag": 5,
+      "weight": 0.03712296554888755
+    },
+    {
+      "target": "IT-02",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.07751137571061109
+    },
+    {
+      "target": "IT-02",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": -0.10592404475019492
+    },
+    {
+      "target": "IT-02",
+      "source": "EC-01",
+      "lag": 5,
+      "weight": -0.06280429895131577
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-01",
+      "lag": 5,
+      "weight": 0.06915701309485138
+    },
+    {
+      "target": "IT-02",
+      "source": "IT-01",
+      "lag": 5,
+      "weight": 0.057030014002118726
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-02",
+      "lag": 5,
+      "weight": 0.07985642056336967
+    },
+    {
+      "target": "IT-02",
+      "source": "IT-03",
+      "lag": 5,
+      "weight": 0.02693368790474418
+    },
+    {
+      "target": "IT-02",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": 0.023478241266433664
+    },
+    {
+      "target": "IT-02",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": -0.0721424733322104
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-01",
+      "lag": 15,
+      "weight": 0.027140738457442224
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-02",
+      "lag": 15,
+      "weight": 0.04475603363106931
+    },
+    {
+      "target": "IT-02",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": 0.040320220459012485
+    },
+    {
+      "target": "IT-02",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.04482645635436981
+    },
+    {
+      "target": "IT-02",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.12731703815506837
+    },
+    {
+      "target": "IT-02",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": 0.1035168763417496
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-01",
+      "lag": 30,
+      "weight": 0.027813613146636912
+    },
+    {
+      "target": "IT-02",
+      "source": "WT-03",
+      "lag": 30,
+      "weight": 0.022289237390370364
+    },
+    {
+      "target": "IT-02",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": 0.02762059267362557
+    },
+    {
+      "target": "IT-02",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.15782479006795888
+    },
+    {
+      "target": "IT-02",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": 0.06873545268590753
+    },
+    {
+      "target": "PF-02",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": -0.09029268159681408
+    },
+    {
+      "target": "PF-02",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.07550624528413136
+    },
+    {
+      "target": "PF-02",
+      "source": "IT-01",
+      "lag": 0,
+      "weight": -0.04459399660677655
+    },
+    {
+      "target": "PF-02",
+      "source": "PF-01",
+      "lag": 0,
+      "weight": 0.36566569543936694
+    },
+    {
+      "target": "PF-02",
+      "source": "PF-03",
+      "lag": 0,
+      "weight": 0.36526407507939074
+    },
+    {
+      "target": "PF-02",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.05085335179888587
+    },
+    {
+      "target": "PF-02",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": 0.044436828835388534
+    },
+    {
+      "target": "PF-02",
+      "source": "PF-01",
+      "lag": 5,
+      "weight": 0.10304639234358046
+    },
+    {
+      "target": "PF-02",
+      "source": "PF-03",
+      "lag": 5,
+      "weight": 0.11019288239305032
+    },
+    {
+      "target": "PF-02",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": 0.047350167013532556
+    },
+    {
+      "target": "PF-02",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": 0.0559392930182391
+    },
+    {
+      "target": "PF-02",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.04244742479415469
+    },
+    {
+      "target": "PF-02",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.06366994052305364
+    },
+    {
+      "target": "PF-02",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": -0.051908087131100164
+    },
+    {
+      "target": "PF-02",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": 0.08371268868934055
+    },
+    {
+      "target": "PF-02",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": -0.06072814086175665
+    },
+    {
+      "target": "PF-02",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.04743536385625174
+    },
+    {
+      "target": "WT-03",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": 0.09169673357724592
+    },
+    {
+      "target": "WT-03",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.026250273995625184
+    },
+    {
+      "target": "WT-03",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.24129880874556295
+    },
+    {
+      "target": "WT-03",
+      "source": "JC-01",
+      "lag": 0,
+      "weight": -0.08518265199185038
+    },
+    {
+      "target": "WT-03",
+      "source": "EC-01",
+      "lag": 0,
+      "weight": 0.057247488052435375
+    },
+    {
+      "target": "WT-03",
+      "source": "WT-01",
+      "lag": 0,
+      "weight": 0.045380285887461444
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-01",
+      "lag": 0,
+      "weight": 0.09912857588751006
+    },
+    {
+      "target": "WT-03",
+      "source": "WT-02",
+      "lag": 0,
+      "weight": 0.07053841716814563
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": 0.07070625590496869
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-03",
+      "lag": 0,
+      "weight": 0.039181738469997174
+    },
+    {
+      "target": "WT-03",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": 0.035938767453858295
+    },
+    {
+      "target": "WT-03",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.04761065031429259
+    },
+    {
+      "target": "WT-03",
+      "source": "EX-01",
+      "lag": 5,
+      "weight": 0.05242388863567678
+    },
+    {
+      "target": "WT-03",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": -0.11984119905376898
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-01",
+      "lag": 5,
+      "weight": 0.07967355989631617
+    },
+    {
+      "target": "WT-03",
+      "source": "WT-02",
+      "lag": 5,
+      "weight": 0.057130945391442436
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-02",
+      "lag": 5,
+      "weight": 0.07339551833357601
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-03",
+      "lag": 5,
+      "weight": 0.04144343793594289
+    },
+    {
+      "target": "WT-03",
+      "source": "PF-03",
+      "lag": 5,
+      "weight": 0.04115671625024632
+    },
+    {
+      "target": "WT-03",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": 0.13642599491135526
+    },
+    {
+      "target": "WT-03",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": 0.13060385411964437
+    },
+    {
+      "target": "WT-03",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": -0.0446184600695131
+    },
+    {
+      "target": "WT-03",
+      "source": "WT-01",
+      "lag": 15,
+      "weight": 0.03332517208607131
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-02",
+      "lag": 15,
+      "weight": 0.06621608997741545
+    },
+    {
+      "target": "WT-03",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": -0.08376904495815639
+    },
+    {
+      "target": "WT-03",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.049553733110391136
+    },
+    {
+      "target": "WT-03",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.09115956137144043
+    },
+    {
+      "target": "WT-03",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": 0.11960812603480551
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-01",
+      "lag": 30,
+      "weight": 0.03735534638922891
+    },
+    {
+      "target": "WT-03",
+      "source": "IT-02",
+      "lag": 30,
+      "weight": 0.05662231086876592
+    },
+    {
+      "target": "WT-03",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": -0.04441098906728823
+    },
+    {
+      "target": "WT-03",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": 0.09870517508689006
+    },
+    {
+      "target": "WT-03",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.06500216506458278
+    },
+    {
+      "target": "WT-03",
+      "source": "JC-01",
+      "lag": 60,
+      "weight": -0.05203115808994411
+    },
+    {
+      "target": "IT-03",
+      "source": "FV-01",
+      "lag": 0,
+      "weight": 0.10991649583481825
+    },
+    {
+      "target": "IT-03",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.03965633923163555
+    },
+    {
+      "target": "IT-03",
+      "source": "SQ-01",
+      "lag": 0,
+      "weight": -0.20676412311897435
+    },
+    {
+      "target": "IT-03",
+      "source": "ET-01",
+      "lag": 0,
+      "weight": -0.024224096637020305
+    },
+    {
+      "target": "IT-03",
+      "source": "JC-01",
+      "lag": 0,
+      "weight": -0.06833141684486534
+    },
+    {
+      "target": "IT-03",
+      "source": "WT-01",
+      "lag": 0,
+      "weight": 0.1025251468600466
+    },
+    {
+      "target": "IT-03",
+      "source": "IT-01",
+      "lag": 0,
+      "weight": 0.022739281245509488
+    },
+    {
+      "target": "IT-03",
+      "source": "WT-02",
+      "lag": 0,
+      "weight": 0.0710690242461234
+    },
+    {
+      "target": "IT-03",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": 0.09445028951267047
+    },
+    {
+      "target": "IT-03",
+      "source": "WT-03",
+      "lag": 0,
+      "weight": 0.03505310552087842
+    },
+    {
+      "target": "IT-03",
+      "source": "FV-01",
+      "lag": 5,
+      "weight": 0.06312529832991819
+    },
+    {
+      "target": "IT-03",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.10094146053103122
+    },
+    {
+      "target": "IT-03",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": -0.1441990566812497
+    },
+    {
+      "target": "IT-03",
+      "source": "EC-01",
+      "lag": 5,
+      "weight": -0.040746036781555396
+    },
+    {
+      "target": "IT-03",
+      "source": "WT-01",
+      "lag": 5,
+      "weight": 0.04180743003447309
+    },
+    {
+      "target": "IT-03",
+      "source": "IT-01",
+      "lag": 5,
+      "weight": 0.08588246242662813
+    },
+    {
+      "target": "IT-03",
+      "source": "WT-02",
+      "lag": 5,
+      "weight": 0.08920112710446129
+    },
+    {
+      "target": "IT-03",
+      "source": "IT-02",
+      "lag": 5,
+      "weight": 0.039177351261325453
+    },
+    {
+      "target": "IT-03",
+      "source": "WT-03",
+      "lag": 5,
+      "weight": 0.021607285334529252
+    },
+    {
+      "target": "IT-03",
+      "source": "FV-01",
+      "lag": 15,
+      "weight": 0.04920136071841695
+    },
+    {
+      "target": "IT-03",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": -0.041621332924050604
+    },
+    {
+      "target": "IT-03",
+      "source": "SQ-01",
+      "lag": 15,
+      "weight": 0.19795246993914906
+    },
+    {
+      "target": "IT-03",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": 0.08152829184263798
+    },
+    {
+      "target": "IT-03",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": 0.033279336428405915
+    },
+    {
+      "target": "IT-03",
+      "source": "IT-01",
+      "lag": 15,
+      "weight": 0.05075707767744125
+    },
+    {
+      "target": "IT-03",
+      "source": "WT-02",
+      "lag": 15,
+      "weight": 0.028604731997587417
+    },
+    {
+      "target": "IT-03",
+      "source": "IT-02",
+      "lag": 15,
+      "weight": 0.03642639832058278
+    },
+    {
+      "target": "IT-03",
+      "source": "PF-02",
+      "lag": 15,
+      "weight": 0.02302674201807924
+    },
+    {
+      "target": "IT-03",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": -0.06930859470224468
+    },
+    {
+      "target": "IT-03",
+      "source": "JT-01",
+      "lag": 30,
+      "weight": 0.05475072628410703
+    },
+    {
+      "target": "IT-03",
+      "source": "SQ-01",
+      "lag": 30,
+      "weight": 0.02473561670351029
+    },
+    {
+      "target": "IT-03",
+      "source": "ET-01",
+      "lag": 30,
+      "weight": -0.022430988764471534
+    },
+    {
+      "target": "IT-03",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": 0.12144249670539818
+    },
+    {
+      "target": "IT-03",
+      "source": "EC-01",
+      "lag": 30,
+      "weight": -0.04199938559081773
+    },
+    {
+      "target": "IT-03",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": 0.09696303103370559
+    },
+    {
+      "target": "IT-03",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": -0.067909281399976
+    },
+    {
+      "target": "IT-03",
+      "source": "SQ-01",
+      "lag": 60,
+      "weight": 0.09172753888384205
+    },
+    {
+      "target": "IT-03",
+      "source": "EC-01",
+      "lag": 60,
+      "weight": -0.03264101078355921
+    },
+    {
+      "target": "PF-03",
+      "source": "JT-01",
+      "lag": 0,
+      "weight": 0.09000743474653417
+    },
+    {
+      "target": "PF-03",
+      "source": "PF-01",
+      "lag": 0,
+      "weight": 0.3658066644955942
+    },
+    {
+      "target": "PF-03",
+      "source": "IT-02",
+      "lag": 0,
+      "weight": -0.0382162673725603
+    },
+    {
+      "target": "PF-03",
+      "source": "PF-02",
+      "lag": 0,
+      "weight": 0.36465981495076194
+    },
+    {
+      "target": "PF-03",
+      "source": "SQ-01",
+      "lag": 5,
+      "weight": -0.04980085988833242
+    },
+    {
+      "target": "PF-03",
+      "source": "JC-01",
+      "lag": 5,
+      "weight": -0.07268947157558116
+    },
+    {
+      "target": "PF-03",
+      "source": "PF-01",
+      "lag": 5,
+      "weight": 0.10854431710393707
+    },
+    {
+      "target": "PF-03",
+      "source": "PF-02",
+      "lag": 5,
+      "weight": 0.129245226794535
+    },
+    {
+      "target": "PF-03",
+      "source": "JT-01",
+      "lag": 15,
+      "weight": 0.042010630414885744
+    },
+    {
+      "target": "PF-03",
+      "source": "JC-01",
+      "lag": 15,
+      "weight": 0.050146457111308565
+    },
+    {
+      "target": "PF-03",
+      "source": "EC-01",
+      "lag": 15,
+      "weight": 0.053183911404696284
+    },
+    {
+      "target": "PF-03",
+      "source": "FV-01",
+      "lag": 30,
+      "weight": -0.05335425223941188
+    },
+    {
+      "target": "PF-03",
+      "source": "JC-01",
+      "lag": 30,
+      "weight": 0.04682550417071234
+    },
+    {
+      "target": "PF-03",
+      "source": "FV-01",
+      "lag": 60,
+      "weight": -0.04127828479004188
+    },
+    {
+      "target": "PF-03",
+      "source": "JT-01",
+      "lag": 60,
+      "weight": 0.03940766179281212
+    },
+    {
+      "target": "PF-03",
+      "source": "EC-01",
+      "lag": 60,
+      "weight": -0.03687867821283367
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "ET-01",
+      "drivers": [
+        "EX-01",
+        "IT-01",
+        "IT-02",
+        "IT-03"
+      ]
+    },
+    {
+      "driven": "EX-01",
+      "drivers": [
+        "EC-01",
+        "ET-01"
+      ]
+    },
+    {
+      "driven": "FV-01",
+      "drivers": [
+        "JC-01",
+        "SQ-01"
+      ]
+    },
+    {
+      "driven": "IT-01",
+      "drivers": [
+        "ET-01",
+        "PF-01",
+        "WT-01"
+      ]
+    },
+    {
+      "driven": "IT-02",
+      "drivers": [
+        "ET-01",
+        "PF-02",
+        "WT-02"
+      ]
+    },
+    {
+      "driven": "IT-03",
+      "drivers": [
+        "ET-01",
+        "PF-03",
+        "WT-03"
+      ]
+    },
+    {
+      "driven": "JT-01",
+      "drivers": [
+        "FV-01"
+      ]
+    },
+    {
+      "driven": "SQ-01",
+      "drivers": [
+        "JT-01",
+        "WT-01",
+        "WT-02",
+        "WT-03"
+      ]
+    }
+  ],
+  "declared": 22,
+  "found": 12,
+  "invented": 119,
+  "no_ground_truth": false
+}

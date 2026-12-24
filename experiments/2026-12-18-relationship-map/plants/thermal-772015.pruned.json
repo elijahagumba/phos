@@ -1,0 +1,1588 @@
+{
+  "family": "thermal",
+  "seed": 772015,
+  "arm": "significance",
+  "edges": [
+    {
+      "target": "THERM-FLOW-1-KGPH",
+      "source": "THERM-FLOW-11-KGPH",
+      "lag": 0,
+      "weight": 0.25098340599383856
+    },
+    {
+      "target": "THERM-FLOW-1-KGPH",
+      "source": "THERM-FLOW-21-KGPH",
+      "lag": 0,
+      "weight": 0.24305226154587103
+    },
+    {
+      "target": "THERM-FLOW-1-KGPH",
+      "source": "THERM-FLOW-11-KGPH",
+      "lag": 1,
+      "weight": 0.2504719861791586
+    },
+    {
+      "target": "THERM-FLOW-1-KGPH",
+      "source": "THERM-FLOW-21-KGPH",
+      "lag": 1,
+      "weight": 0.23717496150312245
+    },
+    {
+      "target": "THERM-TEMPERATURE-1-DEGC",
+      "source": "THERM-TEMPERATURE-11-DEGC",
+      "lag": 0,
+      "weight": 0.2109856552948217
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": 0.13075007570700337
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-DUTY-11-PCT",
+      "lag": 0,
+      "weight": 0.3472459055841903
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-DUTY-21-PCT",
+      "lag": 0,
+      "weight": 0.24245837037047502
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": 0.10500318641017498
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-TEMPERATURE-1-DEGC",
+      "lag": 1,
+      "weight": -0.6892587198525297
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-TEMPERATURE-3-DEGC",
+      "lag": 1,
+      "weight": 0.129992899499045
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-TEMPERATURE-11-DEGC",
+      "lag": 1,
+      "weight": 0.2635084652081464
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-TEMPERATURE-21-DEGC",
+      "lag": 1,
+      "weight": 0.19173559762660208
+    },
+    {
+      "target": "THERM-DUTY-1-PCT",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": 0.07838377703426369
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384185808
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841864246
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841909
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841900474
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384193476
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192198
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841958795
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384195879
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384190427
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384193519
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841902236
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384185335
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841853365
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384187776
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841826304
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841819524
+    },
+    {
+      "target": "THERM-TEMPERATURE-2-DEGC",
+      "source": "THERM-DUTY-2-PCT",
+      "lag": 0,
+      "weight": 0.23519320624472062
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": 0.11661676141204484
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-DUTY-12-PCT",
+      "lag": 0,
+      "weight": 0.2365905715972324
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-DUTY-13-PCT",
+      "lag": 0,
+      "weight": 0.21907824945335105
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-DUTY-22-PCT",
+      "lag": 0,
+      "weight": 0.24259466031402172
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": 0.11543904705542297
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-TEMPERATURE-2-DEGC",
+      "lag": 1,
+      "weight": -0.8002037268309888
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-TEMPERATURE-3-DEGC",
+      "lag": 1,
+      "weight": 0.11247194863798199
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-TEMPERATURE-12-DEGC",
+      "lag": 1,
+      "weight": 0.2161324266174955
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-TEMPERATURE-13-DEGC",
+      "lag": 1,
+      "weight": 0.19533076966600182
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-TEMPERATURE-22-DEGC",
+      "lag": 1,
+      "weight": 0.18205539162876624
+    },
+    {
+      "target": "THERM-DUTY-2-PCT",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": 0.10821495781098805
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.0588124538418356
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.0588124538418777
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384188996
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384190069
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192841
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384191245
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384194748
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.0588124538419475
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384194817
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841929443
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384189712
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.0588124538418487
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841848716
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384187372
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384182247
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841815875
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-DUTY-1-PCT",
+      "lag": 0,
+      "weight": 0.13543023435108062
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-DUTY-2-PCT",
+      "lag": 0,
+      "weight": 0.12462731745927959
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-DUTY-12-PCT",
+      "lag": 0,
+      "weight": 0.10521805038580558
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-DUTY-13-PCT",
+      "lag": 0,
+      "weight": 0.20153128233216386
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-DUTY-21-PCT",
+      "lag": 0,
+      "weight": 0.1159569216352147
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-DUTY-22-PCT",
+      "lag": 0,
+      "weight": 0.13342016087597539
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": 0.13372914932307475
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-TEMPERATURE-2-DEGC",
+      "lag": 1,
+      "weight": 0.11431722389882334
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-TEMPERATURE-3-DEGC",
+      "lag": 1,
+      "weight": -0.8494976083650067
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-TEMPERATURE-12-DEGC",
+      "lag": 1,
+      "weight": 0.1127861023338642
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-TEMPERATURE-13-DEGC",
+      "lag": 1,
+      "weight": 0.16199963006486917
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-TEMPERATURE-22-DEGC",
+      "lag": 1,
+      "weight": 0.12198105165204781
+    },
+    {
+      "target": "THERM-DUTY-3-PCT",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": 0.1185080649187875
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384185908
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384190389
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384191855
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192545
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384195447
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841939165
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384197452
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841974546
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841975566
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384197554
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384186918
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384181548
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384181548
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.0588124538418316
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384177623
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384176581
+    },
+    {
+      "target": "THERM-FLOW-11-KGPH",
+      "source": "THERM-FLOW-1-KGPH",
+      "lag": 0,
+      "weight": 0.2521763617050896
+    },
+    {
+      "target": "THERM-FLOW-11-KGPH",
+      "source": "THERM-FLOW-21-KGPH",
+      "lag": 0,
+      "weight": 0.2311537852373986
+    },
+    {
+      "target": "THERM-FLOW-11-KGPH",
+      "source": "THERM-FLOW-1-KGPH",
+      "lag": 1,
+      "weight": 0.24726231333050708
+    },
+    {
+      "target": "THERM-FLOW-11-KGPH",
+      "source": "THERM-FLOW-21-KGPH",
+      "lag": 1,
+      "weight": 0.25288885217900486
+    },
+    {
+      "target": "THERM-TEMPERATURE-11-DEGC",
+      "source": "THERM-TEMPERATURE-1-DEGC",
+      "lag": 0,
+      "weight": 0.14672129707009945
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-DUTY-1-PCT",
+      "lag": 0,
+      "weight": 0.32791456450655093
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-DUTY-13-PCT",
+      "lag": 0,
+      "weight": 0.0855456796146136
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-DUTY-21-PCT",
+      "lag": 0,
+      "weight": 0.3042079325338394
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": 0.09457540246895776
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-TEMPERATURE-1-DEGC",
+      "lag": 1,
+      "weight": 0.22785425878201945
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-TEMPERATURE-11-DEGC",
+      "lag": 1,
+      "weight": -0.6924004623525238
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-TEMPERATURE-21-DEGC",
+      "lag": 1,
+      "weight": 0.2281671864058631
+    },
+    {
+      "target": "THERM-DUTY-11-PCT",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": 0.08589226621799392
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384179058
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384183518
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841856155
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841913644
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841901355
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841886665
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192236
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192239
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841923726
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384192374
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384188145
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384188283
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384188286
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841916336
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841869054
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841866154
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-DUTY-2-PCT",
+      "lag": 0,
+      "weight": 0.2684743791845081
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": 0.09817886724519627
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-DUTY-13-PCT",
+      "lag": 0,
+      "weight": 0.16832799179190114
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-DUTY-21-PCT",
+      "lag": 0,
+      "weight": 0.09446908793518417
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-DUTY-22-PCT",
+      "lag": 0,
+      "weight": 0.20419320818829592
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": 0.11828555438352753
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-TEMPERATURE-2-DEGC",
+      "lag": 1,
+      "weight": 0.2131065242094087
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-TEMPERATURE-12-DEGC",
+      "lag": 1,
+      "weight": -0.8644274829606521
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-TEMPERATURE-13-DEGC",
+      "lag": 1,
+      "weight": 0.14902235769359262
+    },
+    {
+      "target": "THERM-DUTY-12-PCT",
+      "source": "THERM-TEMPERATURE-22-DEGC",
+      "lag": 1,
+      "weight": 0.17527094804259963
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384177293
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841817665
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841841826
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384187143
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384189165
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192833
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841970515
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384197052
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384192637
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384192635
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841884646
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384185913
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841905435
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384191937
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841872156
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384186934
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-DUTY-2-PCT",
+      "lag": 0,
+      "weight": 0.23069371673757624
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": 0.18832572661520608
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-DUTY-11-PCT",
+      "lag": 0,
+      "weight": 0.11797603824864407
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-DUTY-12-PCT",
+      "lag": 0,
+      "weight": 0.1360986068955105
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": 0.132957545980793
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-TEMPERATURE-2-DEGC",
+      "lag": 1,
+      "weight": 0.18328809953640357
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-TEMPERATURE-3-DEGC",
+      "lag": 1,
+      "weight": 0.16683116715595883
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-TEMPERATURE-11-DEGC",
+      "lag": 1,
+      "weight": 0.09694100596453221
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-TEMPERATURE-12-DEGC",
+      "lag": 1,
+      "weight": 0.11183791231066889
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-TEMPERATURE-13-DEGC",
+      "lag": 1,
+      "weight": -0.8357658166772648
+    },
+    {
+      "target": "THERM-DUTY-13-PCT",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": 0.09466473458558303
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841810663
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384185541
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384187952
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384190911
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384193187
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384190969
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841942405
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841942385
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384194091
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841940907
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384189919
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384187368
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384191999
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384187707
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384182581
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841819205
+    },
+    {
+      "target": "THERM-FLOW-21-KGPH",
+      "source": "THERM-FLOW-1-KGPH",
+      "lag": 0,
+      "weight": 0.24237610748063762
+    },
+    {
+      "target": "THERM-FLOW-21-KGPH",
+      "source": "THERM-FLOW-11-KGPH",
+      "lag": 0,
+      "weight": 0.23411990280170095
+    },
+    {
+      "target": "THERM-FLOW-21-KGPH",
+      "source": "THERM-AMBIENT-4-DEGC",
+      "lag": 0,
+      "weight": -0.03203806517084675
+    },
+    {
+      "target": "THERM-FLOW-21-KGPH",
+      "source": "THERM-FLOW-1-KGPH",
+      "lag": 1,
+      "weight": 0.25107344382326213
+    },
+    {
+      "target": "THERM-FLOW-21-KGPH",
+      "source": "THERM-FLOW-11-KGPH",
+      "lag": 1,
+      "weight": 0.24544470277214767
+    },
+    {
+      "target": "THERM-TEMPERATURE-21-DEGC",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": 0.20590931257977396
+    },
+    {
+      "target": "THERM-DUTY-21-PCT",
+      "source": "THERM-DUTY-1-PCT",
+      "lag": 0,
+      "weight": 0.24641137252547843
+    },
+    {
+      "target": "THERM-DUTY-21-PCT",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": 0.09111590123474639
+    },
+    {
+      "target": "THERM-DUTY-21-PCT",
+      "source": "THERM-DUTY-11-PCT",
+      "lag": 0,
+      "weight": 0.3415463873752912
+    },
+    {
+      "target": "THERM-DUTY-21-PCT",
+      "source": "THERM-TEMPERATURE-1-DEGC",
+      "lag": 1,
+      "weight": 0.18549529647207555
+    },
+    {
+      "target": "THERM-DUTY-21-PCT",
+      "source": "THERM-TEMPERATURE-3-DEGC",
+      "lag": 1,
+      "weight": 0.07856669577394465
+    },
+    {
+      "target": "THERM-DUTY-21-PCT",
+      "source": "THERM-TEMPERATURE-11-DEGC",
+      "lag": 1,
+      "weight": 0.24687769424301953
+    },
+    {
+      "target": "THERM-DUTY-21-PCT",
+      "source": "THERM-TEMPERATURE-21-DEGC",
+      "lag": 1,
+      "weight": -0.7042739918128037
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.0588124538418505
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384189505
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384191921
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.0588124538419488
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384197152
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384195457
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192614
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192615
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384191043
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384191042
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384185734
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384182666
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841868235
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384182095
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384182247
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384181586
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-DUTY-2-PCT",
+      "lag": 0,
+      "weight": 0.2737993882882762
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": 0.11459442413734175
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-DUTY-12-PCT",
+      "lag": 0,
+      "weight": 0.17950785070321512
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": 0.18501604290556914
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-TEMPERATURE-2-DEGC",
+      "lag": 1,
+      "weight": 0.2332618688015148
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-TEMPERATURE-3-DEGC",
+      "lag": 1,
+      "weight": 0.09461301714800639
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-TEMPERATURE-12-DEGC",
+      "lag": 1,
+      "weight": 0.1617619286885529
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-TEMPERATURE-22-DEGC",
+      "lag": 1,
+      "weight": -0.8449568720263055
+    },
+    {
+      "target": "THERM-DUTY-22-PCT",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": 0.12985983522949818
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841900536
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384194492
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841969085
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841998645
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384202145
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384200442
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841948144
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192627
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841893764
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384189374
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841829294
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841793455
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841830294
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384177864
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384177609
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841765706
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-1-PCT",
+      "lag": 0,
+      "weight": 0.11175732291590912
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-2-PCT",
+      "lag": 0,
+      "weight": 0.09313388344419207
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": 0.08394740415200919
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-11-PCT",
+      "lag": 0,
+      "weight": 0.131331398984247
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-12-PCT",
+      "lag": 0,
+      "weight": 0.0992486941852141
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-13-PCT",
+      "lag": 0,
+      "weight": 0.13836713328400702
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-21-PCT",
+      "lag": 0,
+      "weight": 0.09444978010480848
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-DUTY-22-PCT",
+      "lag": 0,
+      "weight": 0.1867321603234536
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-TEMPERATURE-1-DEGC",
+      "lag": 1,
+      "weight": 0.08128909274244249
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-TEMPERATURE-11-DEGC",
+      "lag": 1,
+      "weight": 0.08242711982909205
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-TEMPERATURE-12-DEGC",
+      "lag": 1,
+      "weight": 0.08012902076895279
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-TEMPERATURE-13-DEGC",
+      "lag": 1,
+      "weight": 0.11536099693573737
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-TEMPERATURE-21-DEGC",
+      "lag": 1,
+      "weight": 0.0959363858664393
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-TEMPERATURE-22-DEGC",
+      "lag": 1,
+      "weight": 0.1773923188689192
+    },
+    {
+      "target": "THERM-DUTY-23-PCT",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": -0.7772315302002964
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384190167
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 0,
+      "weight": 0.058812453841946416
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384197056
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 0,
+      "weight": 0.058812453842000144
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 0,
+      "weight": 0.058812453842022876
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 0,
+      "weight": 0.058812453842005924
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384194963
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 0,
+      "weight": 0.05881245384192774
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-1-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384189523
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-2-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384189521
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-3-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384183077
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-11-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384179493
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-12-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841831765
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-13-DEGC",
+      "lag": 1,
+      "weight": 0.05881245384178011
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-21-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841777565
+    },
+    {
+      "target": "THERM-TEMPERATURE_SETPOINT-23-DEGC",
+      "source": "THERM-TEMPERATURE_SETPOINT-22-DEGC",
+      "lag": 1,
+      "weight": 0.058812453841777565
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-DUTY-3-PCT",
+      "lag": 0,
+      "weight": -0.420505989775722
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-DUTY-11-PCT",
+      "lag": 0,
+      "weight": 0.25774368337869985
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-DUTY-13-PCT",
+      "lag": 0,
+      "weight": -0.27658607938662644
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-FLOW-21-KGPH",
+      "lag": 0,
+      "weight": -0.36900012713836505
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-DUTY-21-PCT",
+      "lag": 0,
+      "weight": 0.3106485852590824
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-DUTY-23-PCT",
+      "lag": 0,
+      "weight": -0.5095993275916063
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-DUTY-1-PCT",
+      "lag": 1,
+      "weight": 0.2381632840028672
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-TEMPERATURE-3-DEGC",
+      "lag": 1,
+      "weight": -0.3460188332441613
+    },
+    {
+      "target": "THERM-AMBIENT-4-DEGC",
+      "source": "THERM-TEMPERATURE-23-DEGC",
+      "lag": 1,
+      "weight": -0.40182144817559057
+    }
+  ],
+  "found": 10,
+  "declared": 51,
+  "invented": 175
+}

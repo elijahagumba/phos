@@ -1,7 +1,7 @@
 [project]
 name = "phos"
 version = "0.1.0"
-description = "PHOS — behavioural cybersecurity systems (Atlas, Sentiel, PHOS Intelligence)"
+description = "Phos: research into telling a broken plant from a tampered one"
 readme = "README.md"
 requires-python = "==3.12.*"
 dependencies = [
@@ -11,6 +11,7 @@ dependencies = [
     "pydantic==2.12.3",
     "pypdf==6.1.1",
     "scikit-learn==1.9.0",
+    "torch==2.15.0",
 ]
 
 [project.scripts]
@@ -80,7 +81,8 @@ line-length = 100
 src = ["src", "tests", "scripts"]
 target-version = "py312"
 # Experiment folders keep the exact files that were scored, byte for byte (ADR 0096).
-extend-exclude = ["experiments"]
+# The brand folder holds drawing code, not engine code.
+extend-exclude = ["experiments", "brand"]
 
 [tool.ruff.lint]
 select = [
@@ -136,6 +138,18 @@ ignore_missing_imports = true
 # to plain floats immediately, so no untyped value reaches a signature or a stored field.
 module = ["sklearn.*"]
 ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+# The four deep baselines are the torch boundary. Their public functions return numpy
+# scores, and the alert budget never sees a tensor. Torch's stubs do not cover the
+# surface those modules use.
+module = [
+    "phos.evaluation.usad",
+    "phos.evaluation.tranad",
+    "phos.evaluation.gdn",
+    "phos.evaluation.anomaly_transformer",
+]
+ignore_errors = true
 
 [[tool.mypy.overrides]]
 # The ICSSim harness (ADR 0122) runs in ICSSim's own interpreter and patches ICSSim's untyped

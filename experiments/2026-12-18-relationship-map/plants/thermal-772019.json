@@ -1,0 +1,854 @@
+{
+  "family": "thermal",
+  "seed": 772019,
+  "plant_id": "thermal-772019",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": 0.12748480657186284
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": 0.10664252116193099
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 0,
+      "weight": 0.2702400778965626
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 0,
+      "weight": -0.03186036430520831
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 0,
+      "weight": 0.07154169392279301
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": -0.05417842739793498
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.TA.03.PV",
+      "lag": 0,
+      "weight": -0.13769547499762952
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": 0.1162320971388494
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": 0.08746269259078554
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": 0.15387568202573834
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 1,
+      "weight": 0.04256849701189881
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 1,
+      "weight": 0.31332163213347236
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": -0.06244663842060906
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 1,
+      "weight": 0.05286864978020312
+    },
+    {
+      "target": "HT.FT.01.PV",
+      "source": "HT.TA.03.PV",
+      "lag": 1,
+      "weight": -0.1906920403516737
+    },
+    {
+      "target": "HT.TT.01.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": -0.08590934514752006
+    },
+    {
+      "target": "HT.TT.01.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 0,
+      "weight": 0.4516413038970985
+    },
+    {
+      "target": "HT.TT.01.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": 0.09047003008731923
+    },
+    {
+      "target": "HT.TT.01.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.06375590214102902
+    },
+    {
+      "target": "HT.TT.01.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.4928213791410787
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 0,
+      "weight": 0.05642054059950401
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": 0.5238265437351447
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": -0.3224454010255125
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.21021142537688392
+    },
+    {
+      "target": "HT.YC.01.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 1,
+      "weight": 0.43220955214752
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 0,
+      "weight": 0.1428132097022444
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 0,
+      "weight": 0.1428132097022408
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 0,
+      "weight": 0.14281320970223943
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 1,
+      "weight": 0.14281320970218822
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 1,
+      "weight": 0.1428132097021854
+    },
+    {
+      "target": "HT.TC.01.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 1,
+      "weight": 0.14281320970220815
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": -0.10925399273233417
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 0,
+      "weight": 0.05321748405679797
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": 0.1691019384537754
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 0,
+      "weight": 0.4046380122527088
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.1767562234339296
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": -0.14535399379171296
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.0713282828535312
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": 0.529640885187695
+    },
+    {
+      "target": "HT.TT.02.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 1,
+      "weight": -0.09688663875113725
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 0,
+      "weight": -0.14074170501410463
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 0,
+      "weight": 0.11697624737280878
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.5355381804831493
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": -0.08382676552865174
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": -0.5640746907295691
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.12219517457086919
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": 0.36740633783145116
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 1,
+      "weight": 0.3795856833743102
+    },
+    {
+      "target": "HT.YC.02.PV",
+      "source": "HT.TA.03.PV",
+      "lag": 1,
+      "weight": 0.06001805295478021
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 0,
+      "weight": 0.1428132097022461
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 0,
+      "weight": 0.14281320970220154
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 0,
+      "weight": 0.1428132097022082
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 1,
+      "weight": 0.14281320970217204
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 1,
+      "weight": 0.14281320970222378
+    },
+    {
+      "target": "HT.TC.02.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 1,
+      "weight": 0.14281320970225678
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 0,
+      "weight": 0.2959311829823344
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 0,
+      "weight": 0.03406996215289836
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": 0.07843527566091095
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 0,
+      "weight": -0.05625709289923082
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": 0.05113153601757326
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 0,
+      "weight": -0.12182371676546931
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": 0.06495414169370993
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 0,
+      "weight": 0.0945777905850599
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.03302423121844123
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TA.03.PV",
+      "lag": 0,
+      "weight": -0.10865780113063399
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 1,
+      "weight": 0.22478072756098286
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": 0.04504312223449486
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 1,
+      "weight": 0.0679676295796773
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.04777219332304658
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": 0.04207296670706338
+    },
+    {
+      "target": "HT.FT.11.PV",
+      "source": "HT.TA.03.PV",
+      "lag": 1,
+      "weight": -0.27888757724752483
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 0,
+      "weight": 0.4185803075143443
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": 0.20786421531852733
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": -0.07229028739620035
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": 0.5539367794838915
+    },
+    {
+      "target": "HT.TT.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": -0.11308948792670959
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": 0.5497878151157599
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 0,
+      "weight": 0.0657511443286033
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": 0.23553999884530777
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": 0.4196233107631833
+    },
+    {
+      "target": "HT.YC.11.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": -0.2900967949514535
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 0,
+      "weight": 0.14281320970222913
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 0,
+      "weight": 0.1428132097022106
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 0,
+      "weight": 0.14281320970218753
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 1,
+      "weight": 0.1428132097021704
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 1,
+      "weight": 0.1428132097021704
+    },
+    {
+      "target": "HT.TC.11.PV",
+      "source": "HT.TC.12.PV",
+      "lag": 1,
+      "weight": 0.14281320970229847
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 0,
+      "weight": 0.4033017986706951
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": 0.128174243612286
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": -0.09999954776949092
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.050519163071733666
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.TA.03.PV",
+      "lag": 0,
+      "weight": 0.05957298133106437
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": 0.05877847204813872
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": 0.06186741774814592
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": 0.4935484594429579
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 1,
+      "weight": -0.10275339437449074
+    },
+    {
+      "target": "HT.TT.12.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": -0.14553608315970756
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 0,
+      "weight": 0.09320188199911232
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": 0.5507922153320017
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 0,
+      "weight": 0.19899822846782023
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": 0.3473363703257446
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 1,
+      "weight": 0.3568891189209195
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": -0.09470870220430516
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 1,
+      "weight": -0.12409668380210251
+    },
+    {
+      "target": "HT.YC.12.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": -0.6075898223103487
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 0,
+      "weight": 0.14281320970224298
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 0,
+      "weight": 0.14281320970222453
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 0,
+      "weight": 0.14281320970220152
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.01.PV",
+      "lag": 1,
+      "weight": 0.14281320970218442
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.02.PV",
+      "lag": 1,
+      "weight": 0.14281320970218442
+    },
+    {
+      "target": "HT.TC.12.PV",
+      "source": "HT.TC.11.PV",
+      "lag": 1,
+      "weight": 0.1428132097022496
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 0,
+      "weight": -0.2588005432854755
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 0,
+      "weight": -0.03415057467711336
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 0,
+      "weight": 0.15974848927653879
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 0,
+      "weight": -0.0372703422397826
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 0,
+      "weight": 0.09799678310159249
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 0,
+      "weight": -0.3032198153282953
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 0,
+      "weight": -0.14936607952959555
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.YC.11.PV",
+      "lag": 0,
+      "weight": 0.1332794073568547
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 0,
+      "weight": 0.15484361082138198
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.YC.12.PV",
+      "lag": 0,
+      "weight": 0.0514399351659131
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.01.PV",
+      "lag": 1,
+      "weight": -0.28422838418725466
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.01.PV",
+      "lag": 1,
+      "weight": 0.13640038055821713
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.YC.01.PV",
+      "lag": 1,
+      "weight": 0.10297848949411532
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.02.PV",
+      "lag": 1,
+      "weight": 0.0429794729466134
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.YC.02.PV",
+      "lag": 1,
+      "weight": 0.13918183203620188
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.FT.11.PV",
+      "lag": 1,
+      "weight": -0.27043188870319734
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.11.PV",
+      "lag": 1,
+      "weight": 0.08806895162579881
+    },
+    {
+      "target": "HT.TA.03.PV",
+      "source": "HT.TT.12.PV",
+      "lag": 1,
+      "weight": 0.13642439162677422
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "HT.TT.01.PV",
+      "drivers": [
+        "HT.FT.01.PV",
+        "HT.TA.03.PV",
+        "HT.YC.01.PV"
+      ]
+    },
+    {
+      "driven": "HT.TT.02.PV",
+      "drivers": [
+        "HT.FT.01.PV",
+        "HT.TA.03.PV",
+        "HT.TT.01.PV",
+        "HT.YC.02.PV"
+      ]
+    },
+    {
+      "driven": "HT.TT.11.PV",
+      "drivers": [
+        "HT.FT.11.PV",
+        "HT.TA.03.PV",
+        "HT.YC.11.PV"
+      ]
+    },
+    {
+      "driven": "HT.TT.12.PV",
+      "drivers": [
+        "HT.FT.11.PV",
+        "HT.TA.03.PV",
+        "HT.TT.11.PV",
+        "HT.YC.12.PV"
+      ]
+    },
+    {
+      "driven": "HT.YC.01.PV",
+      "drivers": [
+        "HT.TC.01.PV",
+        "HT.TT.01.PV"
+      ]
+    },
+    {
+      "driven": "HT.YC.02.PV",
+      "drivers": [
+        "HT.TC.02.PV",
+        "HT.TT.02.PV"
+      ]
+    },
+    {
+      "driven": "HT.YC.11.PV",
+      "drivers": [
+        "HT.TC.11.PV",
+        "HT.TT.11.PV"
+      ]
+    },
+    {
+      "driven": "HT.YC.12.PV",
+      "drivers": [
+        "HT.TC.12.PV",
+        "HT.TT.12.PV"
+      ]
+    }
+  ],
+  "declared": 22,
+  "found": 9,
+  "invented": 73,
+  "no_ground_truth": false
+}

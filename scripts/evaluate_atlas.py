@@ -386,7 +386,7 @@ def run_three_way(
 
 
 def render(reports: Sequence[EvaluationReport]) -> str:
-    """Render the reports as a markdown table, in the shape PROGRESS.md uses."""
+    """Render the reports as a markdown table."""
     header = (
         "| Corpus | Detector | Recall | FPs | FP/normal-hr | Precision | Latency | ECE | Brier |\n"
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"

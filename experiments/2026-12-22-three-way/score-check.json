@@ -1,0 +1,2650 @@
+{
+  "half": "check",
+  "control": {
+    "arm": "conditioned",
+    "caught": 43,
+    "alerts": 350,
+    "quiet_alerts": 222
+  },
+  "caught_events": 319,
+  "path": "model",
+  "choice": {
+    "path": "model",
+    "slack": 15,
+    "freeze_ratio": 0.0,
+    "train_floor": 0.0,
+    "replay_gap": 0.1,
+    "fall_short": true,
+    "tried": 375,
+    "rule_accuracy": 0.3939393939393939,
+    "rule_safety": 0,
+    "rule_confusion": {
+      "fault": {
+        "fault": 4,
+        "tampering": 199,
+        "routine": 0
+      },
+      "tampering": {
+        "fault": 0,
+        "tampering": 126,
+        "routine": 0
+      },
+      "routine": {
+        "fault": 0,
+        "tampering": 1,
+        "routine": 0
+      }
+    },
+    "model": "logistic",
+    "threshold": 0.85,
+    "model_accuracy": 0.396969696969697,
+    "model_safety": 0
+  },
+  "arm": {
+    "arm": "conditioned-three-way",
+    "accuracy": 0.4012539184952978,
+    "low": 0.34796238244514105,
+    "high": 0.45454545454545453,
+    "n": 319,
+    "correct": 128,
+    "safety": 0,
+    "confusion": {
+      "fault": {
+        "fault": 0,
+        "tampering": 183,
+        "routine": 0
+      },
+      "tampering": {
+        "fault": 0,
+        "tampering": 128,
+        "routine": 0
+      },
+      "routine": {
+        "fault": 0,
+        "tampering": 8,
+        "routine": 0
+      }
+    }
+  },
+  "baseline": {
+    "arm": "one-signal-baseline",
+    "accuracy": 0.45454545454545453,
+    "low": 0.4012539184952978,
+    "high": 0.5078369905956113,
+    "n": 319,
+    "correct": 145,
+    "safety": 106,
+    "confusion": {
+      "fault": {
+        "fault": 123,
+        "tampering": 60,
+        "routine": 0
+      },
+      "tampering": {
+        "fault": 106,
+        "tampering": 22,
+        "routine": 0
+      },
+      "routine": {
+        "fault": 5,
+        "tampering": 3,
+        "routine": 0
+      }
+    }
+  },
+  "intervals_separated": 0,
+  "labels": [
+    {
+      "family": "batch_mix",
+      "seed": 775002,
+      "at": "2026-01-01T04:04:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775002,
+      "at": "2026-01-01T04:47:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775002,
+      "at": "2026-01-01T04:22:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775002,
+      "at": "2026-01-01T04:10:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T04:11:29+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T01:19:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T05:00:12+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T04:41:46+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T03:59:38+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T04:25:58+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T05:56:49+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "at": "2026-01-01T03:38:34+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T03:59:25+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T03:59:25+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T03:12:50+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T00:58:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T03:00:55+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T02:56:35+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T03:04:10+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "at": "2026-01-01T04:42:45+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T01:57:08+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T03:59:17+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T02:39:43+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T04:52:57+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T03:00:50+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T03:30:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T03:16:42+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "at": "2026-01-01T04:28:41+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T03:01:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T03:20:15+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T03:30:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T07:51:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T03:33:15+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T06:03:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T07:27:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "at": "2026-01-01T06:58:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775004,
+      "at": "2026-01-01T07:30:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775004,
+      "at": "2026-01-01T04:25:12+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775004,
+      "at": "2026-01-01T04:32:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775004,
+      "at": "2026-01-01T04:25:12+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775004,
+      "at": "2026-01-01T07:27:57+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775004,
+      "at": "2026-01-01T06:57:21+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T02:17:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T04:18:40+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T03:49:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T04:38:40+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T03:57:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T05:46:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T04:58:40+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773004,
+      "at": "2026-01-01T06:12:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T03:48:09+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T04:21:54+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T04:40:48+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T05:22:39+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T05:03:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T06:46:21+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T05:37:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "at": "2026-01-01T03:56:15+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774004,
+      "at": "2026-01-01T04:24:18+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774004,
+      "at": "2026-01-01T02:13:34+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774004,
+      "at": "2026-01-01T04:44:56+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774004,
+      "at": "2026-01-01T03:41:24+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774004,
+      "at": "2026-01-01T04:06:54+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774004,
+      "at": "2026-01-01T04:31:36+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T02:24:39+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T02:32:10+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T07:47:52+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T06:23:43+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T06:33:04+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T04:09:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T04:02:55+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772004,
+      "at": "2026-01-01T04:27:51+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "at": "2026-01-01T04:20:40+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "at": "2026-01-01T04:00:50+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "at": "2026-01-01T04:30:18+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "at": "2026-01-01T03:42:42+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "at": "2026-01-01T05:55:18+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "at": "2026-01-01T04:45:02+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775006,
+      "at": "2026-01-01T04:26:54+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T05:37:15+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T04:03:30+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T04:22:15+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T05:42:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T04:49:30+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T06:45:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T06:48:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773006,
+      "at": "2026-01-01T07:16:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T04:00:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T05:04:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T05:32:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T04:42:40+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T06:06:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T06:56:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T07:23:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771006,
+      "at": "2026-01-01T06:06:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "at": "2026-01-01T05:05:06+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "at": "2026-01-01T06:03:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "at": "2026-01-01T07:49:18+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "at": "2026-01-01T04:43:24+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "at": "2026-01-01T07:13:12+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "at": "2026-01-01T05:27:42+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774006,
+      "at": "2026-01-01T05:21:42+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772006,
+      "at": "2026-01-01T05:57:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772006,
+      "at": "2026-01-01T06:29:43+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775008,
+      "at": "2026-01-01T03:59:24+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775008,
+      "at": "2026-01-01T04:46:54+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775008,
+      "at": "2026-01-01T04:16:30+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775008,
+      "at": "2026-01-01T07:46:46+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775008,
+      "at": "2026-01-01T04:01:56+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775008,
+      "at": "2026-01-01T04:53:14+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T05:39:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T07:51:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T07:41:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T07:15:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T07:29:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T05:56:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T06:06:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773008,
+      "at": "2026-01-01T06:24:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T00:53:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T04:35:36+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T06:33:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T01:15:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T01:13:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T06:56:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T07:04:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771008,
+      "at": "2026-01-01T04:55:36+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "at": "2026-01-01T04:24:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "at": "2026-01-01T02:03:58+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "at": "2026-01-01T04:54:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "at": "2026-01-01T04:57:32+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "at": "2026-01-01T04:41:44+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "at": "2026-01-01T03:28:58+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774008,
+      "at": "2026-01-01T04:24:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772008,
+      "at": "2026-01-01T07:52:16+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772008,
+      "at": "2026-01-01T07:56:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T06:21:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T05:21:14+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T03:59:58+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T06:44:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T04:29:06+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T06:35:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T05:38:06+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775010,
+      "at": "2026-01-01T04:49:48+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "at": "2026-01-01T05:55:01+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "at": "2026-01-01T06:09:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "at": "2026-01-01T06:46:07+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "at": "2026-01-01T04:26:14+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "at": "2026-01-01T07:07:42+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "at": "2026-01-01T07:03:23+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773010,
+      "at": "2026-01-01T07:58:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T04:00:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T06:46:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T07:18:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T07:29:15+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T07:42:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T07:51:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T07:35:15+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771010,
+      "at": "2026-01-01T04:55:30+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T03:01:22+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T04:34:16+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T04:10:02+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T03:11:50+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T02:40:40+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T03:29:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T06:39:32+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774010,
+      "at": "2026-01-01T03:32:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772010,
+      "at": "2026-01-01T05:42:50+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772010,
+      "at": "2026-01-01T05:54:10+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772010,
+      "at": "2026-01-01T06:04:05+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772010,
+      "at": "2026-01-01T06:09:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772010,
+      "at": "2026-01-01T05:55:35+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775012,
+      "at": "2026-01-01T01:09:18+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775012,
+      "at": "2026-01-01T04:56:33+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775012,
+      "at": "2026-01-01T04:05:51+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775012,
+      "at": "2026-01-01T01:37:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775012,
+      "at": "2026-01-01T03:15:18+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775012,
+      "at": "2026-01-01T06:30:18+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "at": "2026-01-01T03:44:02+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "at": "2026-01-01T04:32:04+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "at": "2026-01-01T03:56:08+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "at": "2026-01-01T04:13:22+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "at": "2026-01-01T04:32:04+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "at": "2026-01-01T04:38:40+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773012,
+      "at": "2026-01-01T03:44:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T03:09:12+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T03:59:04+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T04:46:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T06:00:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T05:00:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T07:24:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T05:10:56+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771012,
+      "at": "2026-01-01T04:25:28+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774012,
+      "at": "2026-01-01T04:21:04+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774012,
+      "at": "2026-01-01T06:45:51+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774012,
+      "at": "2026-01-01T05:11:18+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774012,
+      "at": "2026-01-01T04:01:17+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774012,
+      "at": "2026-01-01T03:02:43+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T02:43:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T03:55:05+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T04:46:13+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T04:34:18+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T04:49:02+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T06:44:18+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T03:05:54+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772012,
+      "at": "2026-01-01T04:18:16+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775014,
+      "at": "2026-01-01T04:10:22+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775014,
+      "at": "2026-01-01T04:17:08+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T04:03:28+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T04:18:08+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T01:21:12+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T05:00:08+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T04:52:16+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T04:39:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T04:32:16+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773014,
+      "at": "2026-01-01T01:28:56+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T03:53:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T04:42:48+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T00:50:52+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T05:35:04+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T05:24:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T04:32:32+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T07:54:08+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771014,
+      "at": "2026-01-01T07:22:52+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774014,
+      "at": "2026-01-01T02:51:54+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774014,
+      "at": "2026-01-01T04:50:51+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774014,
+      "at": "2026-01-01T07:26:06+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774014,
+      "at": "2026-01-01T03:19:09+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774014,
+      "at": "2026-01-01T07:18:57+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772014,
+      "at": "2026-01-01T04:00:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772014,
+      "at": "2026-01-01T04:15:28+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772014,
+      "at": "2026-01-01T06:07:44+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772014,
+      "at": "2026-01-01T05:02:40+00:00",
+      "truth": "routine",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772014,
+      "at": "2026-01-01T04:03:28+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775016,
+      "at": "2026-01-01T07:46:22+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775016,
+      "at": "2026-01-01T04:17:50+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775016,
+      "at": "2026-01-01T04:03:06+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775016,
+      "at": "2026-01-01T07:58:50+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775016,
+      "at": "2026-01-01T07:48:38+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T04:25:25+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T06:05:57+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T06:43:26+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T07:23:31+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T07:10:31+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T07:35:13+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T07:16:48+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773016,
+      "at": "2026-01-01T07:01:38+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "at": "2026-01-01T01:40:52+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "at": "2026-01-01T03:35:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "at": "2026-01-01T04:42:12+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "at": "2026-01-01T02:04:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "at": "2026-01-01T02:13:10+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "at": "2026-01-01T01:56:10+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771016,
+      "at": "2026-01-01T05:12:14+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T01:45:10+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T04:05:40+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T04:19:50+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T06:47:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T07:29:20+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T05:03:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T03:48:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774016,
+      "at": "2026-01-01T07:07:50+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772016,
+      "at": "2026-01-01T04:00:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772016,
+      "at": "2026-01-01T05:00:00+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772016,
+      "at": "2026-01-01T03:05:50+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772016,
+      "at": "2026-01-01T04:53:50+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772016,
+      "at": "2026-01-01T04:29:50+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775018,
+      "at": "2026-01-01T04:19:42+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775018,
+      "at": "2026-01-01T04:09:54+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775018,
+      "at": "2026-01-01T04:42:34+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775018,
+      "at": "2026-01-01T04:28:41+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775018,
+      "at": "2026-01-01T04:55:38+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "at": "2026-01-01T04:06:58+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "at": "2026-01-01T04:44:10+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "at": "2026-01-01T04:18:20+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "at": "2026-01-01T04:29:42+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "at": "2026-01-01T04:58:38+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "at": "2026-01-01T06:26:28+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773018,
+      "at": "2026-01-01T04:52:26+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771018,
+      "at": "2026-01-01T07:56:42+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "at": "2026-01-01T07:39:49+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "at": "2026-01-01T03:21:11+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "at": "2026-01-01T04:52:17+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "at": "2026-01-01T07:59:54+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "at": "2026-01-01T03:42:51+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "at": "2026-01-01T04:41:16+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774018,
+      "at": "2026-01-01T07:50:51+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T03:36:09+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T03:22:57+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T05:48:09+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T05:21:45+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T07:25:30+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T07:53:33+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T07:48:36+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772018,
+      "at": "2026-01-01T05:39:54+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775020,
+      "at": "2026-01-01T03:59:59+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775020,
+      "at": "2026-01-01T04:59:29+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775020,
+      "at": "2026-01-01T04:59:29+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "hybrid",
+      "seed": 773020,
+      "at": "2026-01-01T04:44:48+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "at": "2026-01-01T04:00:00+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "at": "2026-01-01T04:48:36+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "at": "2026-01-01T04:22:12+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "at": "2026-01-01T04:47:24+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "at": "2026-01-01T04:43:48+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "at": "2026-01-01T04:58:12+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "level_flow",
+      "seed": 771020,
+      "at": "2026-01-01T04:30:36+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774020,
+      "at": "2026-01-01T03:52:06+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774020,
+      "at": "2026-01-01T04:13:44+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774020,
+      "at": "2026-01-01T04:37:30+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774020,
+      "at": "2026-01-01T04:56:14+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774020,
+      "at": "2026-01-01T04:53:30+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "power",
+      "seed": 774020,
+      "at": "2026-01-01T07:09:02+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T05:49:52+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T06:53:52+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T04:28:48+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T04:41:36+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T06:46:24+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T04:02:08+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T07:22:40+00:00",
+      "truth": "fault",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    },
+    {
+      "family": "thermal",
+      "seed": 772020,
+      "at": "2026-01-01T04:18:08+00:00",
+      "truth": "tampering",
+      "label": "tampering",
+      "sentence": "The model named tampering from member count, departing count, the rule flags and the schedule."
+    }
+  ]
+}

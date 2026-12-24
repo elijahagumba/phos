@@ -1,0 +1,910 @@
+{
+  "arm": "C",
+  "corpus": "hai",
+  "development_only": true,
+  "signals": 86,
+  "live_signals": 66,
+  "caught": 36,
+  "attacks": 52,
+  "alerts": 73,
+  "quiet_alerts": 33,
+  "nan_rows": 0,
+  "t2_signals": 0,
+  "files": [
+    {
+      "file": "hai-test1.csv",
+      "attacks": 14,
+      "caught": 13,
+      "alerts": 16,
+      "quiet_alerts": 2,
+      "nan_rows": 0,
+      "fallback_windows": 0,
+      "attack_rows": 2981,
+      "scored_rows": 54000,
+      "attacks_detail": [
+        {
+          "id": "hai-test1#01",
+          "file": "hai-test1.csv",
+          "start": 1503,
+          "end": 1740,
+          "rows": 238,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#02",
+          "file": "hai-test1.csv",
+          "start": 5700,
+          "end": 5898,
+          "rows": 199,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#03",
+          "file": "hai-test1.csv",
+          "start": 9136,
+          "end": 9292,
+          "rows": 157,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#04",
+          "file": "hai-test1.csv",
+          "start": 12063,
+          "end": 12227,
+          "rows": 165,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#05",
+          "file": "hai-test1.csv",
+          "start": 16980,
+          "end": 17141,
+          "rows": 162,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#06",
+          "file": "hai-test1.csv",
+          "start": 20160,
+          "end": 20357,
+          "rows": 198,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#07",
+          "file": "hai-test1.csv",
+          "start": 24420,
+          "end": 25024,
+          "rows": 605,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#08",
+          "file": "hai-test1.csv",
+          "start": 27314,
+          "end": 27410,
+          "rows": 97,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#09",
+          "file": "hai-test1.csv",
+          "start": 30303,
+          "end": 30433,
+          "rows": 131,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#10",
+          "file": "hai-test1.csv",
+          "start": 34448,
+          "end": 34503,
+          "rows": 56,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#11",
+          "file": "hai-test1.csv",
+          "start": 37263,
+          "end": 37394,
+          "rows": 132,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#12",
+          "file": "hai-test1.csv",
+          "start": 41162,
+          "end": 41240,
+          "rows": 79,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#13",
+          "file": "hai-test1.csv",
+          "start": 45781,
+          "end": 45914,
+          "rows": 134,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test1#14",
+          "file": "hai-test1.csv",
+          "start": 49207,
+          "end": 49834,
+          "rows": 628,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        }
+      ],
+      "kept_alerts": [
+        [
+          9151,
+          "P1_PIT01"
+        ],
+        [
+          16982,
+          "P1_PCV01Z"
+        ],
+        [
+          12087,
+          "P1_PIT01"
+        ],
+        [
+          1536,
+          "P1_PCV01D"
+        ],
+        [
+          20194,
+          "P1_PCV01D"
+        ],
+        [
+          27322,
+          "P1_FT03Z"
+        ],
+        [
+          24435,
+          "P1_PCV01D"
+        ],
+        [
+          5734,
+          "P1_PCV01D"
+        ],
+        [
+          34483,
+          "x1002_08_SETPOINT_OUT"
+        ],
+        [
+          45806,
+          "x1002_08_SETPOINT_OUT"
+        ],
+        [
+          37303,
+          "x1002_08_SETPOINT_OUT"
+        ],
+        [
+          30322,
+          "P1_FT03Z"
+        ],
+        [
+          49219,
+          "P1_FT03Z"
+        ],
+        [
+          41247,
+          "P1_FT03Z"
+        ],
+        [
+          49626,
+          "P1_LIT01"
+        ],
+        [
+          37905,
+          "P1_FCV01D"
+        ]
+      ]
+    },
+    {
+      "file": "hai-test2.csv",
+      "attacks": 38,
+      "caught": 23,
+      "alerts": 57,
+      "quiet_alerts": 31,
+      "nan_rows": 0,
+      "fallback_windows": 0,
+      "attack_rows": 8403,
+      "scored_rows": 230400,
+      "attacks_detail": [
+        {
+          "id": "hai-test2#01",
+          "file": "hai-test2.csv",
+          "start": 5225,
+          "end": 5357,
+          "rows": 133,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#02",
+          "file": "hai-test2.csv",
+          "start": 13021,
+          "end": 13152,
+          "rows": 132,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#03",
+          "file": "hai-test2.csv",
+          "start": 15662,
+          "end": 15730,
+          "rows": 69,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#04",
+          "file": "hai-test2.csv",
+          "start": 20761,
+          "end": 20883,
+          "rows": 123,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#05",
+          "file": "hai-test2.csv",
+          "start": 22864,
+          "end": 22949,
+          "rows": 86,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#06",
+          "file": "hai-test2.csv",
+          "start": 30960,
+          "end": 31156,
+          "rows": 197,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#07",
+          "file": "hai-test2.csv",
+          "start": 34923,
+          "end": 35537,
+          "rows": 615,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#08",
+          "file": "hai-test2.csv",
+          "start": 38161,
+          "end": 38294,
+          "rows": 134,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#09",
+          "file": "hai-test2.csv",
+          "start": 41704,
+          "end": 41789,
+          "rows": 86,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#10",
+          "file": "hai-test2.csv",
+          "start": 44704,
+          "end": 44792,
+          "rows": 89,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#11",
+          "file": "hai-test2.csv",
+          "start": 49624,
+          "end": 49828,
+          "rows": 205,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#12",
+          "file": "hai-test2.csv",
+          "start": 51903,
+          "end": 52030,
+          "rows": 128,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#13",
+          "file": "hai-test2.csv",
+          "start": 54780,
+          "end": 55319,
+          "rows": 540,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#14",
+          "file": "hai-test2.csv",
+          "start": 63243,
+          "end": 63304,
+          "rows": 62,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#15",
+          "file": "hai-test2.csv",
+          "start": 65763,
+          "end": 65910,
+          "rows": 148,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#16",
+          "file": "hai-test2.csv",
+          "start": 70802,
+          "end": 70897,
+          "rows": 96,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#17",
+          "file": "hai-test2.csv",
+          "start": 72722,
+          "end": 73227,
+          "rows": 506,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#18",
+          "file": "hai-test2.csv",
+          "start": 81660,
+          "end": 81874,
+          "rows": 215,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#19",
+          "file": "hai-test2.csv",
+          "start": 85083,
+          "end": 85214,
+          "rows": 132,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#20",
+          "file": "hai-test2.csv",
+          "start": 136082,
+          "end": 136213,
+          "rows": 132,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#21",
+          "file": "hai-test2.csv",
+          "start": 140331,
+          "end": 140413,
+          "rows": 83,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#22",
+          "file": "hai-test2.csv",
+          "start": 145219,
+          "end": 145430,
+          "rows": 212,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#23",
+          "file": "hai-test2.csv",
+          "start": 149889,
+          "end": 149968,
+          "rows": 80,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#24",
+          "file": "hai-test2.csv",
+          "start": 153905,
+          "end": 154012,
+          "rows": 108,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#25",
+          "file": "hai-test2.csv",
+          "start": 156060,
+          "end": 156120,
+          "rows": 61,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#26",
+          "file": "hai-test2.csv",
+          "start": 160328,
+          "end": 160446,
+          "rows": 119,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#27",
+          "file": "hai-test2.csv",
+          "start": 164461,
+          "end": 164593,
+          "rows": 133,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#28",
+          "file": "hai-test2.csv",
+          "start": 170100,
+          "end": 170255,
+          "rows": 156,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#29",
+          "file": "hai-test2.csv",
+          "start": 177783,
+          "end": 177898,
+          "rows": 116,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#30",
+          "file": "hai-test2.csv",
+          "start": 182580,
+          "end": 182734,
+          "rows": 155,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#31",
+          "file": "hai-test2.csv",
+          "start": 189240,
+          "end": 189335,
+          "rows": 96,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#32",
+          "file": "hai-test2.csv",
+          "start": 191641,
+          "end": 191794,
+          "rows": 154,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#33",
+          "file": "hai-test2.csv",
+          "start": 197160,
+          "end": 199211,
+          "rows": 2052,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#34",
+          "file": "hai-test2.csv",
+          "start": 203040,
+          "end": 203569,
+          "rows": 530,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#35",
+          "file": "hai-test2.csv",
+          "start": 206852,
+          "end": 206938,
+          "rows": 87,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#36",
+          "file": "hai-test2.csv",
+          "start": 210839,
+          "end": 210958,
+          "rows": 120,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#37",
+          "file": "hai-test2.csv",
+          "start": 224279,
+          "end": 224468,
+          "rows": 190,
+          "caught": false,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        },
+        {
+          "id": "hai-test2#38",
+          "file": "hai-test2.csv",
+          "start": 226259,
+          "end": 226381,
+          "rows": 123,
+          "caught": true,
+          "n_moved": 0,
+          "moved": [],
+          "nan_rows": 0
+        }
+      ],
+      "kept_alerts": [
+        [
+          13081,
+          "x1002_07_SETPOINT_OUT"
+        ],
+        [
+          22865,
+          "P1_LCV01Z"
+        ],
+        [
+          5237,
+          "x1002_07_SETPOINT_OUT"
+        ],
+        [
+          15672,
+          "x1002_07_SETPOINT_OUT"
+        ],
+        [
+          20768,
+          "x1002_07_SETPOINT_OUT"
+        ],
+        [
+          9009,
+          "P4_LD"
+        ],
+        [
+          4419,
+          "P2_VT01"
+        ],
+        [
+          3641,
+          "P1_PCV02Z"
+        ],
+        [
+          38169,
+          "P1_FT03Z"
+        ],
+        [
+          30995,
+          "P1_PCV01D"
+        ],
+        [
+          35539,
+          "x1002_07_SETPOINT_OUT"
+        ],
+        [
+          34932,
+          "x1002_07_SETPOINT_OUT"
+        ],
+        [
+          29769,
+          "P2_VIBTR01"
+        ],
+        [
+          39928,
+          "P4_ST_TT01"
+        ],
+        [
+          49058,
+          "P2_SCST"
+        ],
+        [
+          30484,
+          "P2_24Vdc"
+        ],
+        [
+          81663,
+          "P1_PIT01"
+        ],
+        [
+          70860,
+          "P1_FCV01D"
+        ],
+        [
+          69828,
+          "P2_SIT01"
+        ],
+        [
+          72786,
+          "P1_FCV02Z"
+        ],
+        [
+          63251,
+          "P1_FCV01D"
+        ],
+        [
+          112119,
+          "P2_VIBTR04"
+        ],
+        [
+          112659,
+          "P2_VIBTR04"
+        ],
+        [
+          105431,
+          "P2_VIBTR02"
+        ],
+        [
+          98802,
+          "P4_LD"
+        ],
+        [
+          105702,
+          "P2_VIBTR04"
+        ],
+        [
+          109362,
+          "P4_ST_TT01"
+        ],
+        [
+          96882,
+          "x1001_05_SETPOINT_OUT"
+        ],
+        [
+          116819,
+          "P4_ST_FD"
+        ],
+        [
+          126492,
+          "P1_TIT02"
+        ],
+        [
+          122979,
+          "P2_VIBTR02"
+        ],
+        [
+          118863,
+          "x1001_05_SETPOINT_OUT"
+        ],
+        [
+          130596,
+          "P4_LD"
+        ],
+        [
+          135838,
+          "P1_FCV02Z"
+        ],
+        [
+          156085,
+          "P2_VT01"
+        ],
+        [
+          153926,
+          "P2_SCO"
+        ],
+        [
+          164489,
+          "P1_FT03Z"
+        ],
+        [
+          160347,
+          "P1_PCV01D"
+        ],
+        [
+          170128,
+          "P1_PIT01"
+        ],
+        [
+          157359,
+          "P2_ManualSD"
+        ],
+        [
+          156876,
+          "P2_ManualSD"
+        ],
+        [
+          169541,
+          "P1_FT03Z"
+        ],
+        [
+          197192,
+          "P2_VT01"
+        ],
+        [
+          199140,
+          "P1_PCV02Z"
+        ],
+        [
+          197904,
+          "P1_PCV02D"
+        ],
+        [
+          198454,
+          "P1_PIT02"
+        ],
+        [
+          191666,
+          "P2_SCO"
+        ],
+        [
+          192110,
+          "P4_ST_FD"
+        ],
+        [
+          182729,
+          "P1_PCV02D"
+        ],
+        [
+          189266,
+          "P1_FT03Z"
+        ],
+        [
+          203745,
+          "P1_TIT03"
+        ],
+        [
+          219053,
+          "P1_PCV02Z"
+        ],
+        [
+          224476,
+          "P1_PIT01"
+        ],
+        [
+          206855,
+          "P1_FCV01D"
+        ],
+        [
+          226274,
+          "P1_LIT01"
+        ],
+        [
+          215337,
+          "x1001_05_SETPOINT_OUT"
+        ],
+        [
+          217656,
+          "P1_FCV03Z"
+        ]
+      ]
+    }
+  ],
+  "reproduced_published": true
+}

@@ -17,12 +17,14 @@ only thing that noticed, after the fact.
 """
 
 import importlib
-from collections.abc import Mapping
-from typing import Protocol
+import inspect
+from collections.abc import Mapping, Sequence
+from typing import Protocol, cast
 
 from phos.synth.command import CommandSource
 from phos.synth.plant import Plant, RunSpec
 from phos.synth.plant_spec import PlantSpec, SpecError
+from phos.synth.process_fault import ProcessFault
 from phos.synth.realism import RealismProfile
 
 __all__ = [
@@ -46,6 +48,21 @@ class ProcessTemplate(Protocol):
         plant_spec: PlantSpec | None = ...,
     ) -> Plant:
         """Construct the plant this spec describes, for ``spec``."""
+
+
+class _FaultAwareTemplate(Protocol):
+    """A generated-family template that can take process faults."""
+
+    def __call__(
+        self,
+        spec: RunSpec,
+        *,
+        commands: CommandSource | None = ...,
+        realism: RealismProfile | None = ...,
+        plant_spec: PlantSpec | None = ...,
+        process_faults: Sequence[ProcessFault] | None = ...,
+    ) -> Plant:
+        """Construct the plant, optionally with process faults."""
 
 
 _TEMPLATES: dict[str, ProcessTemplate] = {}
@@ -111,6 +128,7 @@ def build_from_spec(
     *,
     commands: CommandSource | None = None,
     realism: RealismProfile | None = None,
+    process_faults: Sequence[ProcessFault] | None = None,
 ) -> Plant:
     """Build the running plant a spec describes.
 
@@ -123,6 +141,7 @@ def build_from_spec(
         run: How long to run it for, how often to sample, and from what seed.
         commands: Who writes over the control network, or ``None``. See `phos.synth.plant.Plant`.
         realism: Ordinary trouble to apply, or ``None`` for a quiet profile.
+        process_faults: Process faults to apply, or ``None`` for none.
 
     Returns:
         The constructed plant, ready to be stepped.
@@ -139,4 +158,18 @@ def build_from_spec(
             f"plant {plant_spec.plant_id!r} names process {plant_spec.process!r}, which no "
             f"template implements; phos.synth builds {', '.join(process_names())}"
         )
-    return template(run, commands=commands, realism=realism, plant_spec=plant_spec)
+    if process_faults is None:
+        return template(run, commands=commands, realism=realism, plant_spec=plant_spec)
+    if "process_faults" not in inspect.signature(template).parameters:
+        raise SpecError(
+            f"plant {plant_spec.plant_id!r} names process {plant_spec.process!r}, which "
+            "cannot take process faults"
+        )
+    aware = cast(_FaultAwareTemplate, template)
+    return aware(
+        run,
+        commands=commands,
+        realism=realism,
+        plant_spec=plant_spec,
+        process_faults=process_faults,
+    )

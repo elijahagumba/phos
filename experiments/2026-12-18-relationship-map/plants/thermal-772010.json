@@ -1,0 +1,830 @@
+{
+  "family": "thermal",
+  "seed": 772010,
+  "plant_id": "thermal-772010",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-YC-01",
+      "lag": 0,
+      "weight": -0.09394545746166169
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-FT-11",
+      "lag": 0,
+      "weight": 0.12936320810841076
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TT-11",
+      "lag": 0,
+      "weight": 0.13693412395009005
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": -0.1414430596309197
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TT-12",
+      "lag": 0,
+      "weight": 0.06279633632708538
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-YC-12",
+      "lag": 0,
+      "weight": -0.08075888726235886
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TA-03",
+      "lag": 0,
+      "weight": -0.23553159079140684
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TT-01",
+      "lag": 1,
+      "weight": -0.17832117507192946
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-YC-01",
+      "lag": 1,
+      "weight": 0.05710779531275
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TT-02",
+      "lag": 1,
+      "weight": -0.06734287961138222
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-YC-02",
+      "lag": 1,
+      "weight": 0.08102925461321667
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-FT-11",
+      "lag": 1,
+      "weight": 0.07318056233513537
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": -0.061661993569287435
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TT-12",
+      "lag": 1,
+      "weight": -0.07800038356850594
+    },
+    {
+      "target": "THERM-FT-01",
+      "source": "THERM-TA-03",
+      "lag": 1,
+      "weight": -0.4563335032899845
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-YC-01",
+      "lag": 0,
+      "weight": 0.35746899515660235
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-TT-11",
+      "lag": 0,
+      "weight": 0.42387886668528213
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": -0.11421376706980703
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-TA-03",
+      "lag": 0,
+      "weight": 0.049182786425357686
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-YC-01",
+      "lag": 1,
+      "weight": 0.06840214802388274
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": 0.4433997764992493
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-YC-11",
+      "lag": 1,
+      "weight": -0.15862056904689067
+    },
+    {
+      "target": "THERM-TT-01",
+      "source": "THERM-TA-03",
+      "lag": 1,
+      "weight": -0.0533453208133504
+    },
+    {
+      "target": "THERM-YC-01",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": 0.9682373538990642
+    },
+    {
+      "target": "THERM-YC-01",
+      "source": "THERM-TT-01",
+      "lag": 1,
+      "weight": -1.317266567292511
+    },
+    {
+      "target": "THERM-YC-01",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": 1.2913113519556427
+    },
+    {
+      "target": "THERM-TC-01",
+      "source": "THERM-TC-02",
+      "lag": 0,
+      "weight": 0.14279556974923058
+    },
+    {
+      "target": "THERM-TC-01",
+      "source": "THERM-TC-11",
+      "lag": 0,
+      "weight": 0.14279556974921362
+    },
+    {
+      "target": "THERM-TC-01",
+      "source": "THERM-TC-12",
+      "lag": 0,
+      "weight": 0.1427955697492239
+    },
+    {
+      "target": "THERM-TC-01",
+      "source": "THERM-TC-02",
+      "lag": 1,
+      "weight": 0.14279556974919355
+    },
+    {
+      "target": "THERM-TC-01",
+      "source": "THERM-TC-11",
+      "lag": 1,
+      "weight": 0.1427955697491669
+    },
+    {
+      "target": "THERM-TC-01",
+      "source": "THERM-TC-12",
+      "lag": 1,
+      "weight": 0.1427955697491852
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-FT-01",
+      "lag": 0,
+      "weight": -0.0866451729544977
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-TT-01",
+      "lag": 0,
+      "weight": 0.08847551209572986
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-YC-02",
+      "lag": 0,
+      "weight": 0.5722146223986625
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-FT-11",
+      "lag": 0,
+      "weight": 0.08704503723107565
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-TT-11",
+      "lag": 0,
+      "weight": 0.2250842341110813
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": -0.084692764721427
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-YC-12",
+      "lag": 0,
+      "weight": -0.18439107394665988
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-TA-03",
+      "lag": 0,
+      "weight": 0.4592525774044511
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-YC-01",
+      "lag": 1,
+      "weight": 0.1096410691231233
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-YC-02",
+      "lag": 1,
+      "weight": 0.39174278170589727
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": 0.07781531651097183
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-TT-12",
+      "lag": 1,
+      "weight": -0.12560769017538073
+    },
+    {
+      "target": "THERM-TT-02",
+      "source": "THERM-TA-03",
+      "lag": 1,
+      "weight": -0.25840957406615656
+    },
+    {
+      "target": "THERM-YC-02",
+      "source": "THERM-YC-01",
+      "lag": 0,
+      "weight": -0.12520148418475047
+    },
+    {
+      "target": "THERM-YC-02",
+      "source": "THERM-TT-02",
+      "lag": 0,
+      "weight": 0.4437608263730336
+    },
+    {
+      "target": "THERM-YC-02",
+      "source": "THERM-TT-11",
+      "lag": 0,
+      "weight": -0.2137756685792678
+    },
+    {
+      "target": "THERM-YC-02",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": 0.14896734125756209
+    },
+    {
+      "target": "THERM-YC-02",
+      "source": "THERM-FT-01",
+      "lag": 1,
+      "weight": -0.08499610186930957
+    },
+    {
+      "target": "THERM-YC-02",
+      "source": "THERM-YC-01",
+      "lag": 1,
+      "weight": -0.07286469988538907
+    },
+    {
+      "target": "THERM-YC-02",
+      "source": "THERM-TT-02",
+      "lag": 1,
+      "weight": -0.6315892932435451
+    },
+    {
+      "target": "THERM-TC-02",
+      "source": "THERM-TC-01",
+      "lag": 0,
+      "weight": 0.14279556974919208
+    },
+    {
+      "target": "THERM-TC-02",
+      "source": "THERM-TC-11",
+      "lag": 0,
+      "weight": 0.14279556974919982
+    },
+    {
+      "target": "THERM-TC-02",
+      "source": "THERM-TC-12",
+      "lag": 0,
+      "weight": 0.14279556974919383
+    },
+    {
+      "target": "THERM-TC-02",
+      "source": "THERM-TC-01",
+      "lag": 1,
+      "weight": 0.14279556974924643
+    },
+    {
+      "target": "THERM-TC-02",
+      "source": "THERM-TC-11",
+      "lag": 1,
+      "weight": 0.1427955697492263
+    },
+    {
+      "target": "THERM-TC-02",
+      "source": "THERM-TC-12",
+      "lag": 1,
+      "weight": 0.14279556974919536
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-FT-01",
+      "lag": 0,
+      "weight": 0.12893215294887259
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-TT-01",
+      "lag": 0,
+      "weight": 0.10929217732116264
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-YC-01",
+      "lag": 0,
+      "weight": -0.16002261980566795
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-TT-11",
+      "lag": 0,
+      "weight": -0.06954442272894591
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-TA-03",
+      "lag": 0,
+      "weight": -0.6171760411151657
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-FT-01",
+      "lag": 1,
+      "weight": 0.0973459694546659
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-TT-01",
+      "lag": 1,
+      "weight": -0.07879098937942326
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": -0.11089904378384263
+    },
+    {
+      "target": "THERM-FT-11",
+      "source": "THERM-TA-03",
+      "lag": 1,
+      "weight": -0.07435928910374813
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-FT-01",
+      "lag": 0,
+      "weight": 0.05013631153860099
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-TT-01",
+      "lag": 0,
+      "weight": 0.4023288193121654
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-YC-01",
+      "lag": 0,
+      "weight": -0.17904378481951233
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-TT-02",
+      "lag": 0,
+      "weight": 0.06203098517624158
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-YC-02",
+      "lag": 0,
+      "weight": -0.10569181774299613
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": 0.41296418459822926
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-TA-03",
+      "lag": 0,
+      "weight": -0.06254447994082526
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-TT-01",
+      "lag": 1,
+      "weight": 0.39280505171084223
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-YC-01",
+      "lag": 1,
+      "weight": -0.24624470586841243
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-TT-02",
+      "lag": 1,
+      "weight": -0.0605044739371147
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-YC-02",
+      "lag": 1,
+      "weight": -0.043345511442745475
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-YC-11",
+      "lag": 1,
+      "weight": 0.14634566909356206
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-YC-12",
+      "lag": 1,
+      "weight": -0.08473144096914462
+    },
+    {
+      "target": "THERM-TT-11",
+      "source": "THERM-TA-03",
+      "lag": 1,
+      "weight": 0.04241696268908048
+    },
+    {
+      "target": "THERM-YC-11",
+      "source": "THERM-YC-01",
+      "lag": 0,
+      "weight": 0.9357670486355518
+    },
+    {
+      "target": "THERM-YC-11",
+      "source": "THERM-TT-01",
+      "lag": 1,
+      "weight": 1.2627410568102628
+    },
+    {
+      "target": "THERM-YC-11",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": -1.3096717753076264
+    },
+    {
+      "target": "THERM-TC-11",
+      "source": "THERM-TC-01",
+      "lag": 0,
+      "weight": 0.1427955697491253
+    },
+    {
+      "target": "THERM-TC-11",
+      "source": "THERM-TC-02",
+      "lag": 0,
+      "weight": 0.1427955697491679
+    },
+    {
+      "target": "THERM-TC-11",
+      "source": "THERM-TC-12",
+      "lag": 0,
+      "weight": 0.14279556974918214
+    },
+    {
+      "target": "THERM-TC-11",
+      "source": "THERM-TC-01",
+      "lag": 1,
+      "weight": 0.14279556974921037
+    },
+    {
+      "target": "THERM-TC-11",
+      "source": "THERM-TC-02",
+      "lag": 1,
+      "weight": 0.1427955697492104
+    },
+    {
+      "target": "THERM-TC-11",
+      "source": "THERM-TC-12",
+      "lag": 1,
+      "weight": 0.14279556974927665
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-FT-01",
+      "lag": 0,
+      "weight": 0.07819057716239089
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-YC-02",
+      "lag": 0,
+      "weight": -0.13781937747064577
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": 0.11335643291556909
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-YC-12",
+      "lag": 0,
+      "weight": 0.4342875841380818
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-TA-03",
+      "lag": 0,
+      "weight": -0.5397299494605395
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-FT-01",
+      "lag": 1,
+      "weight": -0.08732875944490828
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-TT-02",
+      "lag": 1,
+      "weight": -0.11922678123934058
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-YC-12",
+      "lag": 1,
+      "weight": 0.2694062607376872
+    },
+    {
+      "target": "THERM-TT-12",
+      "source": "THERM-TA-03",
+      "lag": 1,
+      "weight": 0.16607827006933215
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-FT-01",
+      "lag": 0,
+      "weight": -0.08276404821631175
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": -0.13176154042985194
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-TT-12",
+      "lag": 0,
+      "weight": 0.42696873934454815
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-TT-01",
+      "lag": 1,
+      "weight": -0.19908312497176492
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-YC-01",
+      "lag": 1,
+      "weight": 0.14926732298009326
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": -0.1385458846305857
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-YC-11",
+      "lag": 1,
+      "weight": -0.06573216806922609
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-TT-12",
+      "lag": 1,
+      "weight": -0.6294400767241684
+    },
+    {
+      "target": "THERM-YC-12",
+      "source": "THERM-TA-03",
+      "lag": 1,
+      "weight": -0.17923846948919173
+    },
+    {
+      "target": "THERM-TC-12",
+      "source": "THERM-TC-01",
+      "lag": 0,
+      "weight": 0.14279556974914318
+    },
+    {
+      "target": "THERM-TC-12",
+      "source": "THERM-TC-02",
+      "lag": 0,
+      "weight": 0.14279556974918592
+    },
+    {
+      "target": "THERM-TC-12",
+      "source": "THERM-TC-11",
+      "lag": 0,
+      "weight": 0.14279556974920016
+    },
+    {
+      "target": "THERM-TC-12",
+      "source": "THERM-TC-01",
+      "lag": 1,
+      "weight": 0.1427955697492283
+    },
+    {
+      "target": "THERM-TC-12",
+      "source": "THERM-TC-02",
+      "lag": 1,
+      "weight": 0.14279556974922833
+    },
+    {
+      "target": "THERM-TC-12",
+      "source": "THERM-TC-11",
+      "lag": 1,
+      "weight": 0.14279556974920654
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-FT-01",
+      "lag": 0,
+      "weight": -0.24062726468467738
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-YC-01",
+      "lag": 0,
+      "weight": -0.09334336367043716
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-TT-02",
+      "lag": 0,
+      "weight": 0.027533906611095428
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-FT-11",
+      "lag": 0,
+      "weight": -0.2414588978631012
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-YC-11",
+      "lag": 0,
+      "weight": -0.09600528357711768
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-YC-12",
+      "lag": 0,
+      "weight": -0.05079529887124647
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-FT-01",
+      "lag": 1,
+      "weight": -0.2260467216189669
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-TT-01",
+      "lag": 1,
+      "weight": -0.10650464641175601
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-FT-11",
+      "lag": 1,
+      "weight": -0.21936716555581887
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-TT-11",
+      "lag": 1,
+      "weight": -0.1522641403962124
+    },
+    {
+      "target": "THERM-TA-03",
+      "source": "THERM-TT-12",
+      "lag": 1,
+      "weight": -0.0691851516256961
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "THERM-TT-01",
+      "drivers": [
+        "THERM-FT-01",
+        "THERM-TA-03",
+        "THERM-YC-01"
+      ]
+    },
+    {
+      "driven": "THERM-TT-02",
+      "drivers": [
+        "THERM-FT-01",
+        "THERM-TA-03",
+        "THERM-TT-01",
+        "THERM-YC-02"
+      ]
+    },
+    {
+      "driven": "THERM-TT-11",
+      "drivers": [
+        "THERM-FT-11",
+        "THERM-TA-03",
+        "THERM-YC-11"
+      ]
+    },
+    {
+      "driven": "THERM-TT-12",
+      "drivers": [
+        "THERM-FT-11",
+        "THERM-TA-03",
+        "THERM-TT-11",
+        "THERM-YC-12"
+      ]
+    },
+    {
+      "driven": "THERM-YC-01",
+      "drivers": [
+        "THERM-TC-01",
+        "THERM-TT-01"
+      ]
+    },
+    {
+      "driven": "THERM-YC-02",
+      "drivers": [
+        "THERM-TC-02",
+        "THERM-TT-02"
+      ]
+    },
+    {
+      "driven": "THERM-YC-11",
+      "drivers": [
+        "THERM-TC-11",
+        "THERM-TT-11"
+      ]
+    },
+    {
+      "driven": "THERM-YC-12",
+      "drivers": [
+        "THERM-TC-12",
+        "THERM-TT-12"
+      ]
+    }
+  ],
+  "declared": 22,
+  "found": 14,
+  "invented": 68,
+  "no_ground_truth": false
+}

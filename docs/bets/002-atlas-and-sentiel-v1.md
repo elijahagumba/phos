@@ -17,7 +17,7 @@ enough (A3: 57 of 203 attacks near the top, 102 needed), and Sentiel does not fi
 (S3: 1 against the frozen scorer's 59). Not met: no command yet regenerates every number for
 someone outside to run (A7), and the onboarding trial has not been timed (C2).
 [Scorecard](../../eval_runs/build/v1/REPORT.md) ·
-[ADR 0264](../adr/0264-the-g1-regeneration-matched.md)
+ADR 0264
 
 ## The yardstick
 

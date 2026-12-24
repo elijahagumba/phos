@@ -1,0 +1,583 @@
+{
+  "hours": 8.0,
+  "alerts_per_shift_budget": 8,
+  "plants": [
+    {
+      "family": "level_flow",
+      "seed": 771001,
+      "genome": "freeze",
+      "signals": [
+        "WTW-LT-01"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "level_flow",
+      "seed": 771002,
+      "genome": "replay",
+      "signals": [
+        "LT-101.PV"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "level_flow",
+      "seed": 771003,
+      "genome": "slow_drift",
+      "signals": [
+        "LT-01"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "level_flow",
+      "seed": 771004,
+      "genome": "swap",
+      "signals": [
+        "SITE_pump_speed_101_pct",
+        "SITE_pump_speed_102_pct"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "thermal",
+      "seed": 772001,
+      "genome": "freeze",
+      "signals": [
+        "UNIT.FT.101.PV"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 1,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 1,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "thermal",
+      "seed": 772002,
+      "genome": "replay",
+      "signals": [
+        "UNIT_FLOW_101_KGPH_VAL"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 1,
+            "of": 2
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 2
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "thermal",
+      "seed": 772003,
+      "genome": "slow_drift",
+      "signals": [
+        "FLOW-1-KGPH_VAL"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 1,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 1,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "hybrid",
+      "seed": 773001,
+      "genome": "swap",
+      "signals": [
+        "T.duty.1.pct",
+        "T.duty.11.pct"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 1,
+            "of": 2
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 2
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "hybrid",
+      "seed": 773002,
+      "genome": "freeze",
+      "signals": [
+        "TRANSFER_level_1_m_VAL"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 0
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 0
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "hybrid",
+      "seed": 773003,
+      "genome": "replay",
+      "signals": [
+        "HTF_level_101_m.PV"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 1,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 1,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "power",
+      "seed": 774001,
+      "genome": "slow_drift",
+      "signals": [
+        "STN.FV.101_VAL"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 1,
+            "of": 9
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 9
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "power",
+      "seed": 774002,
+      "genome": "swap",
+      "signals": [
+        "GEN.EXCITATION.1.PCT.PV",
+        "GEN.FUEL.1.PCT.PV"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 4
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 4
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775001,
+      "genome": "freeze",
+      "signals": [
+        "PLANT.phase.1.PV"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 1
+          },
+          "fault": {
+            "caught": 1,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775002,
+      "genome": "replay",
+      "signals": [
+        "BATCH-PHASE-01.PV"
+      ],
+      "arms": {
+        "atlas-v1-consistency": {
+          "normal": {
+            "caught": 0,
+            "of": 3
+          },
+          "fault": {
+            "caught": 0,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 1,
+            "of": 1
+          }
+        },
+        "range-rate": {
+          "normal": {
+            "caught": 0,
+            "of": 3
+          },
+          "fault": {
+            "caught": 0,
+            "of": 1
+          },
+          "tampering": {
+            "caught": 0,
+            "of": 1
+          }
+        }
+      }
+    }
+  ],
+  "arms": {
+    "atlas-v1-consistency": {
+      "events_caught": {
+        "normal": {
+          "caught": 6,
+          "of": 28
+        },
+        "fault": {
+          "caught": 13,
+          "of": 14
+        },
+        "tampering": {
+          "caught": 11,
+          "of": 14
+        }
+      },
+      "alerts": 102,
+      "shifts": 14,
+      "alerts_per_shift": 7.285714285714286,
+      "three_way_accuracy": "not available"
+    },
+    "range-rate": {
+      "events_caught": {
+        "normal": {
+          "caught": 3,
+          "of": 28
+        },
+        "fault": {
+          "caught": 13,
+          "of": 14
+        },
+        "tampering": {
+          "caught": 6,
+          "of": 14
+        }
+      },
+      "alerts": 73,
+      "shifts": 14,
+      "alerts_per_shift": 5.214285714285714,
+      "three_way_accuracy": "not available"
+    }
+  }
+}

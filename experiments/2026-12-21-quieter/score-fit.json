@@ -1,0 +1,973 @@
+{
+  "half": "fit",
+  "base": {
+    "caught": 40,
+    "attacks": 50,
+    "alerts": 350,
+    "quiet_alerts": 224,
+    "false_alerts": 21,
+    "normal_shifts": 21.344201388888887,
+    "false_alerts_per_normal_shift": 0.9838737752414543,
+    "scheduled_hits": 24,
+    "scheduled_events": 137
+  },
+  "tried": [
+    {
+      "arm": "conditioned-persist30s",
+      "persist_seconds": 30,
+      "merge_seconds": 0,
+      "context": false,
+      "score": {
+        "caught": 38,
+        "attacks": 50,
+        "alerts": 333,
+        "quiet_alerts": 198,
+        "false_alerts": 14,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.6559158501609694,
+        "scheduled_hits": 21,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.6559158501609694,
+        "scheduled_hit_ratio_vs_base": 0.875,
+        "tamper_windows_lost": 2,
+        "lost": [
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist60s",
+      "persist_seconds": 60,
+      "merge_seconds": 0,
+      "context": false,
+      "score": {
+        "caught": 36,
+        "attacks": 50,
+        "alerts": 310,
+        "quiet_alerts": 180,
+        "false_alerts": 10,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.46851132154354963,
+        "scheduled_hits": 21,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.46851132154354963,
+        "scheduled_hit_ratio_vs_base": 0.875,
+        "tamper_windows_lost": 4,
+        "lost": [
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          },
+          {
+            "family": "level_flow",
+            "seed": 771019
+          },
+          {
+            "family": "power",
+            "seed": 774019
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist120s",
+      "persist_seconds": 120,
+      "merge_seconds": 0,
+      "context": false,
+      "score": {
+        "caught": 35,
+        "attacks": 50,
+        "alerts": 264,
+        "quiet_alerts": 151,
+        "false_alerts": 3,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.1405533964630649,
+        "scheduled_hits": 18,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.1405533964630649,
+        "scheduled_hit_ratio_vs_base": 0.75,
+        "tamper_windows_lost": 5,
+        "lost": [
+          {
+            "family": "power",
+            "seed": 774003
+          },
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          },
+          {
+            "family": "level_flow",
+            "seed": 771019
+          },
+          {
+            "family": "power",
+            "seed": 774019
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist300s",
+      "persist_seconds": 300,
+      "merge_seconds": 0,
+      "context": false,
+      "score": {
+        "caught": 32,
+        "attacks": 50,
+        "alerts": 220,
+        "quiet_alerts": 121,
+        "false_alerts": 2,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.09370226430870993,
+        "scheduled_hits": 16,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.09370226430870993,
+        "scheduled_hit_ratio_vs_base": 0.6666666666666666,
+        "tamper_windows_lost": 9,
+        "lost": [
+          {
+            "family": "batch_mix",
+            "seed": 775003
+          },
+          {
+            "family": "power",
+            "seed": 774003
+          },
+          {
+            "family": "power",
+            "seed": 774011
+          },
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          },
+          {
+            "family": "hybrid",
+            "seed": 773017
+          },
+          {
+            "family": "batch_mix",
+            "seed": 775019
+          },
+          {
+            "family": "level_flow",
+            "seed": 771019
+          },
+          {
+            "family": "power",
+            "seed": 774019
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist600s",
+      "persist_seconds": 600,
+      "merge_seconds": 0,
+      "context": false,
+      "score": {
+        "caught": 30,
+        "attacks": 50,
+        "alerts": 187,
+        "quiet_alerts": 100,
+        "false_alerts": 3,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.1405533964630649,
+        "scheduled_hits": 14,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.1405533964630649,
+        "scheduled_hit_ratio_vs_base": 0.5833333333333334,
+        "tamper_windows_lost": 11,
+        "lost": [
+          {
+            "family": "batch_mix",
+            "seed": 775003
+          },
+          {
+            "family": "power",
+            "seed": 774003
+          },
+          {
+            "family": "batch_mix",
+            "seed": 775007
+          },
+          {
+            "family": "power",
+            "seed": 774007
+          },
+          {
+            "family": "batch_mix",
+            "seed": 775011
+          },
+          {
+            "family": "power",
+            "seed": 774011
+          },
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          },
+          {
+            "family": "hybrid",
+            "seed": 773017
+          },
+          {
+            "family": "batch_mix",
+            "seed": 775019
+          },
+          {
+            "family": "level_flow",
+            "seed": 771019
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-merge30s",
+      "persist_seconds": 0,
+      "merge_seconds": 30,
+      "context": false,
+      "score": {
+        "caught": 40,
+        "attacks": 50,
+        "alerts": 339,
+        "quiet_alerts": 218,
+        "false_alerts": 19,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hits": 24,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hit_ratio_vs_base": 1.0,
+        "tamper_windows_lost": 0,
+        "lost": []
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-merge60s",
+      "persist_seconds": 0,
+      "merge_seconds": 60,
+      "context": false,
+      "score": {
+        "caught": 40,
+        "attacks": 50,
+        "alerts": 334,
+        "quiet_alerts": 216,
+        "false_alerts": 19,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hits": 24,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hit_ratio_vs_base": 1.0,
+        "tamper_windows_lost": 0,
+        "lost": []
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-merge120s",
+      "persist_seconds": 0,
+      "merge_seconds": 120,
+      "context": false,
+      "score": {
+        "caught": 40,
+        "attacks": 50,
+        "alerts": 327,
+        "quiet_alerts": 213,
+        "false_alerts": 19,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hits": 24,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hit_ratio_vs_base": 1.0,
+        "tamper_windows_lost": 0,
+        "lost": []
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-merge300s",
+      "persist_seconds": 0,
+      "merge_seconds": 300,
+      "context": false,
+      "score": {
+        "caught": 40,
+        "attacks": 50,
+        "alerts": 309,
+        "quiet_alerts": 203,
+        "false_alerts": 19,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hits": 24,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hit_ratio_vs_base": 1.0,
+        "tamper_windows_lost": 0,
+        "lost": []
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-merge600s",
+      "persist_seconds": 0,
+      "merge_seconds": 600,
+      "context": false,
+      "score": {
+        "caught": 40,
+        "attacks": 50,
+        "alerts": 272,
+        "quiet_alerts": 182,
+        "false_alerts": 19,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hits": 23,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.8901715109327443,
+        "scheduled_hit_ratio_vs_base": 0.9583333333333334,
+        "tamper_windows_lost": 0,
+        "lost": []
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist30s-merge30s",
+      "persist_seconds": 30,
+      "merge_seconds": 30,
+      "context": false,
+      "score": {
+        "caught": 38,
+        "attacks": 50,
+        "alerts": 321,
+        "quiet_alerts": 192,
+        "false_alerts": 12,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hits": 21,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hit_ratio_vs_base": 0.875,
+        "tamper_windows_lost": 2,
+        "lost": [
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist30s-merge60s",
+      "persist_seconds": 30,
+      "merge_seconds": 60,
+      "context": false,
+      "score": {
+        "caught": 38,
+        "attacks": 50,
+        "alerts": 315,
+        "quiet_alerts": 190,
+        "false_alerts": 12,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hits": 21,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hit_ratio_vs_base": 0.875,
+        "tamper_windows_lost": 2,
+        "lost": [
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist30s-merge120s",
+      "persist_seconds": 30,
+      "merge_seconds": 120,
+      "context": false,
+      "score": {
+        "caught": 38,
+        "attacks": 50,
+        "alerts": 304,
+        "quiet_alerts": 185,
+        "false_alerts": 12,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hits": 21,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hit_ratio_vs_base": 0.875,
+        "tamper_windows_lost": 2,
+        "lost": [
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist30s-merge300s",
+      "persist_seconds": 30,
+      "merge_seconds": 300,
+      "context": false,
+      "score": {
+        "caught": 38,
+        "attacks": 50,
+        "alerts": 287,
+        "quiet_alerts": 176,
+        "false_alerts": 12,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hits": 21,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hit_ratio_vs_base": 0.875,
+        "tamper_windows_lost": 2,
+        "lost": [
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist30s-merge600s",
+      "persist_seconds": 30,
+      "merge_seconds": 600,
+      "context": false,
+      "score": {
+        "caught": 38,
+        "attacks": 50,
+        "alerts": 246,
+        "quiet_alerts": 152,
+        "false_alerts": 12,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hits": 21,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hit_ratio_vs_base": 0.875,
+        "tamper_windows_lost": 2,
+        "lost": [
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-context",
+      "persist_seconds": 0,
+      "merge_seconds": 0,
+      "context": true,
+      "score": {
+        "caught": 35,
+        "attacks": 50,
+        "alerts": 288,
+        "quiet_alerts": 181,
+        "false_alerts": 20,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.9370226430870993,
+        "scheduled_hits": 0,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.9370226430870993,
+        "scheduled_hit_ratio_vs_base": 0.0,
+        "tamper_windows_lost": 5,
+        "lost": [
+          {
+            "family": "hybrid",
+            "seed": 773001
+          },
+          {
+            "family": "hybrid",
+            "seed": 773003
+          },
+          {
+            "family": "thermal",
+            "seed": 772005
+          },
+          {
+            "family": "hybrid",
+            "seed": 773013
+          },
+          {
+            "family": "level_flow",
+            "seed": 771017
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist30s-context",
+      "persist_seconds": 30,
+      "merge_seconds": 0,
+      "context": true,
+      "score": {
+        "caught": 34,
+        "attacks": 50,
+        "alerts": 272,
+        "quiet_alerts": 160,
+        "false_alerts": 14,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.6559158501609694,
+        "scheduled_hits": 0,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.6559158501609694,
+        "scheduled_hit_ratio_vs_base": 0.0,
+        "tamper_windows_lost": 6,
+        "lost": [
+          {
+            "family": "hybrid",
+            "seed": 773003
+          },
+          {
+            "family": "thermal",
+            "seed": 772005
+          },
+          {
+            "family": "hybrid",
+            "seed": 773013
+          },
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          },
+          {
+            "family": "level_flow",
+            "seed": 771017
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-merge600s-context",
+      "persist_seconds": 0,
+      "merge_seconds": 600,
+      "context": true,
+      "score": {
+        "caught": 35,
+        "attacks": 50,
+        "alerts": 225,
+        "quiet_alerts": 149,
+        "false_alerts": 18,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.8433203787783893,
+        "scheduled_hits": 0,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.8433203787783893,
+        "scheduled_hit_ratio_vs_base": 0.0,
+        "tamper_windows_lost": 5,
+        "lost": [
+          {
+            "family": "hybrid",
+            "seed": 773001
+          },
+          {
+            "family": "hybrid",
+            "seed": 773003
+          },
+          {
+            "family": "thermal",
+            "seed": 772005
+          },
+          {
+            "family": "hybrid",
+            "seed": 773013
+          },
+          {
+            "family": "level_flow",
+            "seed": 771017
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    },
+    {
+      "arm": "conditioned-persist30s-merge30s-context",
+      "persist_seconds": 30,
+      "merge_seconds": 30,
+      "context": true,
+      "score": {
+        "caught": 34,
+        "attacks": 50,
+        "alerts": 264,
+        "quiet_alerts": 155,
+        "false_alerts": 12,
+        "normal_shifts": 21.344201388888887,
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hits": 0,
+        "scheduled_events": 137
+      },
+      "gate": {
+        "false_alerts_per_normal_shift": 0.5622135858522596,
+        "scheduled_hit_ratio_vs_base": 0.0,
+        "tamper_windows_lost": 6,
+        "lost": [
+          {
+            "family": "hybrid",
+            "seed": 773003
+          },
+          {
+            "family": "thermal",
+            "seed": 772005
+          },
+          {
+            "family": "hybrid",
+            "seed": 773013
+          },
+          {
+            "family": "level_flow",
+            "seed": 771015
+          },
+          {
+            "family": "power",
+            "seed": 774015
+          },
+          {
+            "family": "level_flow",
+            "seed": 771017
+          }
+        ]
+      },
+      "meets_fit_bars": false
+    }
+  ],
+  "chosen": {
+    "arm": "conditioned-persist30s-merge30s",
+    "persist_seconds": 30,
+    "merge_seconds": 30,
+    "context": false,
+    "score": {
+      "caught": 38,
+      "attacks": 50,
+      "alerts": 321,
+      "quiet_alerts": 192,
+      "false_alerts": 12,
+      "normal_shifts": 21.344201388888887,
+      "false_alerts_per_normal_shift": 0.5622135858522596,
+      "scheduled_hits": 21,
+      "scheduled_events": 137
+    },
+    "gate": {
+      "false_alerts_per_normal_shift": 0.5622135858522596,
+      "scheduled_hit_ratio_vs_base": 0.875,
+      "tamper_windows_lost": 2,
+      "lost": [
+        {
+          "family": "level_flow",
+          "seed": 771015
+        },
+        {
+          "family": "power",
+          "seed": 774015
+        }
+      ]
+    },
+    "meets_fit_bars": false
+  },
+  "plants": [
+    {
+      "family": "batch_mix",
+      "seed": 775001
+    },
+    {
+      "family": "hybrid",
+      "seed": 773001
+    },
+    {
+      "family": "level_flow",
+      "seed": 771001
+    },
+    {
+      "family": "power",
+      "seed": 774001
+    },
+    {
+      "family": "thermal",
+      "seed": 772001
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775003
+    },
+    {
+      "family": "hybrid",
+      "seed": 773003
+    },
+    {
+      "family": "level_flow",
+      "seed": 771003
+    },
+    {
+      "family": "power",
+      "seed": 774003
+    },
+    {
+      "family": "thermal",
+      "seed": 772003
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775005
+    },
+    {
+      "family": "hybrid",
+      "seed": 773005
+    },
+    {
+      "family": "level_flow",
+      "seed": 771005
+    },
+    {
+      "family": "power",
+      "seed": 774005
+    },
+    {
+      "family": "thermal",
+      "seed": 772005
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775007
+    },
+    {
+      "family": "hybrid",
+      "seed": 773007
+    },
+    {
+      "family": "level_flow",
+      "seed": 771007
+    },
+    {
+      "family": "power",
+      "seed": 774007
+    },
+    {
+      "family": "thermal",
+      "seed": 772007
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775009
+    },
+    {
+      "family": "hybrid",
+      "seed": 773009
+    },
+    {
+      "family": "level_flow",
+      "seed": 771009
+    },
+    {
+      "family": "power",
+      "seed": 774009
+    },
+    {
+      "family": "thermal",
+      "seed": 772009
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775011
+    },
+    {
+      "family": "hybrid",
+      "seed": 773011
+    },
+    {
+      "family": "level_flow",
+      "seed": 771011
+    },
+    {
+      "family": "power",
+      "seed": 774011
+    },
+    {
+      "family": "thermal",
+      "seed": 772011
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775013
+    },
+    {
+      "family": "hybrid",
+      "seed": 773013
+    },
+    {
+      "family": "level_flow",
+      "seed": 771013
+    },
+    {
+      "family": "power",
+      "seed": 774013
+    },
+    {
+      "family": "thermal",
+      "seed": 772013
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775015
+    },
+    {
+      "family": "hybrid",
+      "seed": 773015
+    },
+    {
+      "family": "level_flow",
+      "seed": 771015
+    },
+    {
+      "family": "power",
+      "seed": 774015
+    },
+    {
+      "family": "thermal",
+      "seed": 772015
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775017
+    },
+    {
+      "family": "hybrid",
+      "seed": 773017
+    },
+    {
+      "family": "level_flow",
+      "seed": 771017
+    },
+    {
+      "family": "power",
+      "seed": 774017
+    },
+    {
+      "family": "thermal",
+      "seed": 772017
+    },
+    {
+      "family": "batch_mix",
+      "seed": 775019
+    },
+    {
+      "family": "hybrid",
+      "seed": 773019
+    },
+    {
+      "family": "level_flow",
+      "seed": 771019
+    },
+    {
+      "family": "power",
+      "seed": 774019
+    },
+    {
+      "family": "thermal",
+      "seed": 772019
+    }
+  ]
+}

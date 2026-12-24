@@ -1,0 +1,49 @@
+{
+  "arm": "deep-baselines",
+  "corpus": "hai-23.05",
+  "development_only": true,
+  "arms_scored": 4,
+  "caught": 36,
+  "attacks": 52,
+  "alerts": 73,
+  "quiet_alerts": 33,
+  "seed": 20261211,
+  "models": [
+    {
+      "name": "gdn",
+      "caught": 13,
+      "attacks": 52,
+      "alerts": 142,
+      "quiet_alerts": 39,
+      "epochs": 12,
+      "detail": "SWaT row: window 5, embedding 64, top-k 15, hidden 64, Adam learning rate 0.001, betas 0.9 and 0.99, patience 10, at most 50 epochs. Kept epoch 12. No candidate prior. Score is the max robust-normalised error. The paper's moving average has no published length, so it is not applied. Validation is the last 20 percent of each training file."
+    },
+    {
+      "name": "anomaly-transformer",
+      "caught": 9,
+      "attacks": 52,
+      "alerts": 111,
+      "quiet_alerts": 50,
+      "epochs": 4,
+      "detail": "Window 100, non-overlapping, 3 layers, d_model 512, 8 heads, lambda 3, Adam learning rate 0.0001, batch 32. Early stop kept epoch 4 within 10. The window score is the last timestamp's equation-6 score, placed on that row. No point-adjust and no anomaly-ratio threshold."
+    },
+    {
+      "name": "usad",
+      "caught": 9,
+      "attacks": 52,
+      "alerts": 476,
+      "quiet_alerts": 31,
+      "epochs": 70,
+      "detail": "SWaT row: window 12, latent 40, 70 epochs, Adam learning rate 0.001. No downsampling. Alpha 0.5, not chosen on test labels. Decoder widths are the reverse of appendix A.4.1."
+    },
+    {
+      "name": "tranad",
+      "caught": 6,
+      "attacks": 52,
+      "alerts": 78,
+      "quiet_alerts": 12,
+      "epochs": 2,
+      "detail": "Window 10, one encoder layer, feed-forward width 64, dropout 0.1, heads equal to the 66 columns. AdamW learning rate 0.01, meta learning rate 0.02, AdamW learning rate halved each epoch. Early stop kept epoch 2 on an 80/20 time split. Reconstruction weight is 1/n because the paper does not publish epsilon. Not the released code's 5 epochs or learning rate 0.0001."
+    }
+  ]
+}

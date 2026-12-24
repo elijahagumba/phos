@@ -222,7 +222,14 @@ class TestNoPhenomenonIsPlannedWithoutAnEffect:
     )
     def test_a_phenomenon_with_no_physics_is_refused_at_construction(self, field: str) -> None:
         with pytest.raises(ValidationError, match="no implemented effect"):
-            RealismProfile(**{field: 1})
+            if field == "startup_transitions":
+                RealismProfile(startup_transitions=1)
+            elif field == "grade_changes":
+                RealismProfile(grade_changes=1)
+            elif field == "operator_interventions":
+                RealismProfile(operator_interventions=1)
+            else:
+                raise AssertionError(field)
 
     def test_the_refusal_names_every_unimplemented_phenomenon_at_once(self) -> None:
         with pytest.raises(ValidationError) as raised:

@@ -1,21 +1,19 @@
 cff-version: 1.2.0
 message: "If you refer to PHOS in academic work, please cite it as below."
-title: "PHOS: a declared-law operator page for industrial plants"
+title: "Phos: telling a broken industrial plant from a tampered one"
 abstract: >-
-  PHOS is a behavioural cybersecurity research project. Atlas, the engine for industrial
-  plants, reads a plant's own declared laws and reports the ones that no longer hold, at
-  most eight a shift, with no score, no rank and no named cause. Where the plant's own
-  record cannot settle what happened, Atlas reports that it cannot and stops. This is a
-  research pre-release. It has never run on a live plant, and the measurements published
-  with it include the ones that failed and the detectors that were refused.
+  Phos is independent research into one question: when an industrial plant goes wrong, is it
+  broken, or has someone tampered with it? Atlas, its engine, learns how a plant's signals
+  imply one another and reports where they stop agreeing, at most eight alerts a shift. It
+  cannot yet separate a changed plant from a wrong reading, and the measurement that shows
+  this is published here with the others that failed. It has never run on a live plant.
 type: software
 authors:
-  - given-names: Elijah
-    name-particle: A.
+  - given-names: Elijah Agumba
     family-names: Edoigiawerie
     email: elijahagumba.research@proton.me
 version: 0.1.0
-date-released: "2026-10-27"
+date-released: "2026-12-24"
 license: PolyForm-Noncommercial-1.0.0
 repository-code: "https://github.com/elijahagumba/phos"
 keywords:
@@ -23,4 +21,4 @@ keywords:
   - operational technology security
   - anomaly detection
   - critical infrastructure
-  - behavioural analytics
+  - fault diagnosis

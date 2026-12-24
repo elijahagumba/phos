@@ -1,0 +1,4080 @@
+{
+  "family": "level_flow",
+  "seed": 771002,
+  "plant_id": "level-flow-771002",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1
+  ],
+  "edges": [
+    {
+      "target": "LT-101.PV",
+      "source": "FT-101.PV",
+      "lag": 0,
+      "weight": 0.14547839804419166
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.3181834238210079
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.03610458329750422
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-301.PV",
+      "lag": 0,
+      "weight": -0.06434424648056174
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": -0.10102913536677939
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": -0.11187218407523056
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": 0.04530344928208747
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": -0.04108683963329768
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": 0.06764109575636244
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": -0.07705615136981431
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": 0.0791034771651796
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": 0.2365181438058405
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": -0.16779779828753222
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": 0.06687470453598562
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": -0.0653320017113663
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": 0.0837810440219063
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": -0.057264356480501266
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": -0.17577966243797416
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": -0.04379966631558801
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": 0.08440312890382798
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": -0.050332740808433155
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": -0.0458534401158484
+    },
+    {
+      "target": "LT-101.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": -0.046218479212612414
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": 0.430653149254422
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": 0.3687439813021861
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": -0.2655144276987752
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": 0.11300462708066222
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": -0.05567730672307612
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": 0.12772266572560068
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "SC-302.PV",
+      "lag": 0,
+      "weight": 0.08791769818968162
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": -0.10168248868711198
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": -0.053493575927980576
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": 0.05152563870171448
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.09348196020308552
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": 0.41627787056611276
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": 0.4742184443030626
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": -0.05424646950373874
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.11248811503291242
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": 0.17975067370901585
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.10947398672189497
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": -0.05259232215728915
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": 0.1250873654536682
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": 0.13691304453602224
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": -0.11225270496521485
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": 0.06863980828727387
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": 0.050825444941736374
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": 0.062460823522992835
+    },
+    {
+      "target": "FT-101.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.12125877159491591
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": -0.3682228676466794
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-101.PV",
+      "lag": 0,
+      "weight": 0.3642140195426802
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": -0.06974822060113131
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": 0.057198425399708
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": -0.13402035134788595
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.062482479296969075
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": -0.04124400284089911
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": -0.055337990935064064
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.10236905166463833
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": -0.12857272528189245
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": 0.0775100344790459
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-203.PV",
+      "lag": 0,
+      "weight": -0.10666631681070962
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.11836348417704702
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": -0.1438277658506006
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": 0.05527514588341969
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.11969328764569749
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.38894691705238643
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": 0.16286139853427975
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": 0.1654871134372051
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": -0.06403924703458966
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": -0.10938895334993934
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.06089508504036083
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": -0.08191997256447241
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": -0.15012034212830286
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": -0.06052550926266459
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": -0.11386449820337564
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": -0.06810201554652394
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": 0.0803592921141298
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": -0.09052644176753122
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": -0.1062061772473442
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": -0.12553747388034345
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": 0.046883317561690244
+    },
+    {
+      "target": "SC-101.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.12296591748841977
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": 0.9817221436225102
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": 1.6156467390366818
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": 0.20654321007460913
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.37332949876797744
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-301.PV",
+      "lag": 0,
+      "weight": 0.41300375186184596
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.3485662470729262
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": 0.4706377729261413
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": -0.2639043551546871
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": 0.24545128825424647
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": 0.1712426863726462
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": -0.28908785364402534
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": -0.22461672681539685
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": 0.3707460580818651
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": 0.20450994166343034
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": 0.8204669931021388
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": 0.9890993874723212
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": -0.5980827279507176
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": 0.23445450054150968
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": 0.24968095822405867
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": 0.3556776428896076
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": 0.4711838440746622
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": 0.1740344896392024
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": 0.3963904714957668
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": -0.2161703521377419
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": 0.21929999523325777
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": 0.33378412380384465
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": -0.2046140953427553
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": 0.3313013184989066
+    },
+    {
+      "target": "LC-101.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": 0.8177587929613818
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.025496982498064206
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": -0.051607444819418154
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": -0.029325474417331555
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": 0.09415923546231215
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": 0.19144835298375487
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.05225547012583714
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": -0.05035943746100353
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": 0.06774151705678902
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": -0.06836502687532424
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": 0.02354996687155664
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-203.PV",
+      "lag": 0,
+      "weight": 0.1625849070176084
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.050938386233875886
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": -0.05164794965456665
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": -0.04673165127176567
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.061263968104844
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.021305570664076245
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": -0.05521658272661437
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": -0.03230817591004605
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": -0.04631580083841859
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": 0.027639956555204057
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.04989087433547213
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": 0.10301889500875736
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": -0.023322536726520644
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": 0.03702184136218523
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": 0.17429459172844763
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": -0.051754974574118116
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": -0.050806972974841096
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": -0.037483799487807265
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": -0.02332942721880649
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-103.PV",
+      "lag": 1,
+      "weight": 0.0239461830918925
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": 0.1514741258819112
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-203.PV",
+      "lag": 1,
+      "weight": 0.02234038740066793
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": -0.06962176160678513
+    },
+    {
+      "target": "LT-201.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.07246504107431942
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.030272170764665974
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": -0.027657809278310127
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.23092158843146862
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": -0.028005390421646705
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.18680526946952503
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": 0.055064013745454984
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.03378361171651422
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": -0.031919566486695486
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": 0.24386782638601603
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": 0.02731714806029661
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": -0.03318258340418714
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": -0.0319868342664765
+    },
+    {
+      "target": "FT-201.PV",
+      "source": "FT-203.PV",
+      "lag": 1,
+      "weight": 0.19548427768564994
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.03239181115690085
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": 0.0333859746407263
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.03996324029089604
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": 0.18541635878778473
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.04760031818030216
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": 0.1950466947513486
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.03675228147116144
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": -0.050484487110211036
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": 0.1784650243360407
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": 0.1866499759053021
+    },
+    {
+      "target": "SC-201.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.0398086477983936
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-301.PV",
+      "lag": 0,
+      "weight": 0.0666558145567276
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-102.PV",
+      "lag": 0,
+      "weight": 0.06665581455671649
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-202.PV",
+      "lag": 0,
+      "weight": 0.06665581455666912
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-302.PV",
+      "lag": 0,
+      "weight": 0.06665581455670634
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-103.PV",
+      "lag": 0,
+      "weight": 0.06665581455667226
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-203.PV",
+      "lag": 0,
+      "weight": 0.06665581455668067
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-303.PV",
+      "lag": 0,
+      "weight": 0.06665581455681173
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-301.PV",
+      "lag": 1,
+      "weight": 0.06665581455681176
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-102.PV",
+      "lag": 1,
+      "weight": 0.06665581455681173
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-202.PV",
+      "lag": 1,
+      "weight": 0.06665581455681173
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-302.PV",
+      "lag": 1,
+      "weight": 0.06665581455681173
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-103.PV",
+      "lag": 1,
+      "weight": 0.06665581455681174
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-203.PV",
+      "lag": 1,
+      "weight": 0.06665581455681173
+    },
+    {
+      "target": "LC-201.PV",
+      "source": "LC-303.PV",
+      "lag": 1,
+      "weight": 0.06665581455677065
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": -0.06005591154504606
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.026023287469276145
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.058542692871990605
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": -0.030236462606402042
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": 0.1764584930772806
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-203.PV",
+      "lag": 0,
+      "weight": -0.052644997165077895
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": 0.21663448809037023
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": -0.02983361221296323
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.04690605338770643
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.05947554831590756
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": 0.02869798004025396
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": 0.06777786432526617
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": 0.06238648019889938
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": 0.17394064387972716
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": -0.03550842013409902
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": 0.23687567301239318
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": -0.04634809622625597
+    },
+    {
+      "target": "LT-301.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.046076184037050355
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": 0.09598457506565701
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-101.PV",
+      "lag": 0,
+      "weight": -0.2370211098533764
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.05506028625984188
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": -0.09160744698996248
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": -0.07191293750676818
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.04277221343998217
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-301.PV",
+      "lag": 0,
+      "weight": 0.09410034460149251
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": -0.08764375772501737
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": -0.05424414328044755
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": -0.0422182745484103
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": -0.09944101188646179
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": 0.15636937812515397
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-302.PV",
+      "lag": 0,
+      "weight": 0.20588341777343167
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": -0.05843368369764007
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": -0.1315233984038892
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": 0.06457918408751201
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": 0.14686674821786308
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": 0.051018957873429055
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": 0.1178782574775489
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": -0.0922715023198861
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": 0.09250033346384642
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": 0.06764575132672634
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": -0.1042026390253094
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": 0.05718242001738315
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": 0.040353090439389214
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": 0.07673553702932384
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": 0.06323881923350329
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": 0.13891490355224742
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": 0.3649940369078142
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": 0.037402873346240324
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": 0.32675926669181754
+    },
+    {
+      "target": "FT-301.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": 0.043975576291504045
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": -0.030464363126307497
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "SC-302.PV",
+      "lag": 0,
+      "weight": 0.2465547093716514
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": 0.25232434319401936
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.02980689270193123
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": -0.06569253156093194
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.02809951021450172
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": 0.23175609288754095
+    },
+    {
+      "target": "SC-301.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": 0.23622846757732452
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-201.PV",
+      "lag": 0,
+      "weight": 0.06665581455675558
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-102.PV",
+      "lag": 0,
+      "weight": 0.06665581455674527
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-202.PV",
+      "lag": 0,
+      "weight": 0.0666558145567146
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-302.PV",
+      "lag": 0,
+      "weight": 0.06665581455674663
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-103.PV",
+      "lag": 0,
+      "weight": 0.06665581455671066
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-203.PV",
+      "lag": 0,
+      "weight": 0.06665581455671822
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-303.PV",
+      "lag": 0,
+      "weight": 0.06665581455677907
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-201.PV",
+      "lag": 1,
+      "weight": 0.06665581455677909
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-102.PV",
+      "lag": 1,
+      "weight": 0.06665581455677909
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-202.PV",
+      "lag": 1,
+      "weight": 0.06665581455677909
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-302.PV",
+      "lag": 1,
+      "weight": 0.06665581455677906
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-103.PV",
+      "lag": 1,
+      "weight": 0.06665581455677912
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-203.PV",
+      "lag": 1,
+      "weight": 0.06665581455677914
+    },
+    {
+      "target": "LC-301.PV",
+      "source": "LC-303.PV",
+      "lag": 1,
+      "weight": 0.06665581455673958
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": 0.07902784978383522
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": -0.05206317400517943
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": 0.06770126028332508
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "SC-102.PV",
+      "lag": 0,
+      "weight": -0.14157752758745729
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": -0.05865998732856118
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": 0.1749443323556992
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": 0.0430755492626666
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": -0.17749140135521432
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": -0.020027013043638967
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.02646194098270471
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.029767919273390755
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": 0.03335877369678711
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": 0.03258940910237625
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": 0.053035125176258247
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": -0.07047696190839227
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.06743840816772394
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": -0.1614336283561738
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": -0.0582114466238662
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": -0.03336307305096853
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": 0.18132035519520223
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": 0.04788415214039689
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "SC-103.PV",
+      "lag": 1,
+      "weight": -0.1948115197729354
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": -0.08909299352607711
+    },
+    {
+      "target": "LT-102.PV",
+      "source": "FT-203.PV",
+      "lag": 1,
+      "weight": -0.026624835531108105
+    },
+    {
+      "target": "FT-102.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": -0.05431592511633945
+    },
+    {
+      "target": "FT-102.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": 0.04374985554632211
+    },
+    {
+      "target": "FT-102.PV",
+      "source": "SC-102.PV",
+      "lag": 0,
+      "weight": 0.0676958986419093
+    },
+    {
+      "target": "FT-102.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": 0.3989832829009722
+    },
+    {
+      "target": "FT-102.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.05654583817417382
+    },
+    {
+      "target": "FT-102.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": 0.09649470526112267
+    },
+    {
+      "target": "FT-102.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": 0.43410716391716164
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": -0.06549555571129603
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": 0.06403391697125882
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": -0.0689887515468991
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": 0.10110586057512728
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": 0.26163817380014104
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": -0.11037401448069971
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": -0.06296061216956549
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": 0.05689743262250251
+    },
+    {
+      "target": "SC-102.PV",
+      "source": "SC-103.PV",
+      "lag": 1,
+      "weight": 0.25671087334638976
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-201.PV",
+      "lag": 0,
+      "weight": 0.06665581455675122
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-301.PV",
+      "lag": 0,
+      "weight": 0.06665581455673683
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-202.PV",
+      "lag": 0,
+      "weight": 0.06665581455670734
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-302.PV",
+      "lag": 0,
+      "weight": 0.06665581455674005
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-103.PV",
+      "lag": 0,
+      "weight": 0.06665581455670437
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-203.PV",
+      "lag": 0,
+      "weight": 0.06665581455671199
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-303.PV",
+      "lag": 0,
+      "weight": 0.06665581455677294
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-201.PV",
+      "lag": 1,
+      "weight": 0.06665581455677294
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-301.PV",
+      "lag": 1,
+      "weight": 0.06665581455677294
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-202.PV",
+      "lag": 1,
+      "weight": 0.06665581455677294
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-302.PV",
+      "lag": 1,
+      "weight": 0.06665581455677294
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-103.PV",
+      "lag": 1,
+      "weight": 0.06665581455677298
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-203.PV",
+      "lag": 1,
+      "weight": 0.066655814556773
+    },
+    {
+      "target": "LC-102.PV",
+      "source": "LC-303.PV",
+      "lag": 1,
+      "weight": 0.06665581455678253
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": 0.061377826285860956
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": 0.20300200767095938
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": -0.05766844322119952
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": -0.02168623584820139
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": -0.026432971913660716
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.04785835107082175
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": -0.07420602330778665
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": -0.028821118333507742
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": 0.03273993520089373
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": -0.023869926447508252
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-203.PV",
+      "lag": 0,
+      "weight": 0.1401802395575004
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": -0.08222732499283515
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.13309108223024335
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": -0.032037130650656026
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": -0.050201207616149116
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": 0.15982945742574164
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": -0.0612231239513174
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": -0.022141381346833362
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.028003887117417744
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": -0.021567285903641844
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.0490069221831527
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": 0.02305191142086953
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": 0.034508688361659115
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": -0.067323032744418
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": -0.0407722825287992
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": 0.03101406069625702
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": 0.17169358328542217
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-203.PV",
+      "lag": 1,
+      "weight": 0.04917772618405146
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": -0.08559973682865821
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": -0.024810717358521216
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": -0.025359355825616776
+    },
+    {
+      "target": "LT-202.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.13933102873578224
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": 0.2194990380204792
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.038275237980390224
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": 0.032331867623079054
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.2336760354409074
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": 0.02634740397198182
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": 0.17936590649917813
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": 0.04642012480513368
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.028884515566141345
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": 0.04292958936705474
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "FT-203.PV",
+      "lag": 1,
+      "weight": 0.20685509979048672
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": 0.028045678281673626
+    },
+    {
+      "target": "FT-202.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": 0.02757733415685231
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.030097075431485404
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.19187578314985834
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": -0.02285940950365454
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.03695065264575294
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.052204147574184116
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": 0.21546802610978805
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.04664804078566094
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": 0.18225520903600112
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": -0.046268747875469404
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": 0.20577923834468925
+    },
+    {
+      "target": "SC-202.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.047397344248945664
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-201.PV",
+      "lag": 0,
+      "weight": 0.06665581455677766
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-301.PV",
+      "lag": 0,
+      "weight": 0.06665581455675856
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-102.PV",
+      "lag": 0,
+      "weight": 0.06665581455676214
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-302.PV",
+      "lag": 0,
+      "weight": 0.0666558145567647
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-103.PV",
+      "lag": 0,
+      "weight": 0.06665581455673386
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-203.PV",
+      "lag": 0,
+      "weight": 0.06665581455674381
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-303.PV",
+      "lag": 0,
+      "weight": 0.06665581455674922
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-201.PV",
+      "lag": 1,
+      "weight": 0.06665581455674925
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-301.PV",
+      "lag": 1,
+      "weight": 0.06665581455674922
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-102.PV",
+      "lag": 1,
+      "weight": 0.06665581455674925
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-302.PV",
+      "lag": 1,
+      "weight": 0.06665581455674924
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-103.PV",
+      "lag": 1,
+      "weight": 0.06665581455674925
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-203.PV",
+      "lag": 1,
+      "weight": 0.06665581455674927
+    },
+    {
+      "target": "LC-202.PV",
+      "source": "LC-303.PV",
+      "lag": 1,
+      "weight": 0.06665581455676914
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": -0.0340847730648291
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-101.PV",
+      "lag": 0,
+      "weight": 0.0480666962630494
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": 0.025674937897062922
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": 0.05709521258982216
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": 0.023371358394038796
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-301.PV",
+      "lag": 0,
+      "weight": 0.17544515382276113
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.12233535818487203
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": -0.034569260984038334
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": -0.06603341266989426
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-102.PV",
+      "lag": 0,
+      "weight": 0.02394586049728464
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": -0.028085291331659153
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-302.PV",
+      "lag": 0,
+      "weight": -0.052967086418021114
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": 0.03738265887012028
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.022635634748892124
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": 0.14511069114442654
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": -0.025022377901168846
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.05411610312685347
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.045000767351212806
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": 0.056100645961074835
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": -0.028112208958989676
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": 0.04044081657204354
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": 0.17281991303703867
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": -0.05532663568284783
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": -0.045365951685177784
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.030931350167489036
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": 0.02152567602426775
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": -0.08680305728700594
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": -0.021750652907354697
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": 0.13799838530201014
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": -0.022737510127563487
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": 0.21494197319578165
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": -0.07076038553888013
+    },
+    {
+      "target": "LT-302.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.03266056176397314
+    },
+    {
+      "target": "SC-302.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.04371532380365019
+    },
+    {
+      "target": "SC-302.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": 0.2330125760748182
+    },
+    {
+      "target": "SC-302.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": 0.22277585381666462
+    },
+    {
+      "target": "SC-302.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": 0.02660835406421818
+    },
+    {
+      "target": "SC-302.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": 0.22746697150107437
+    },
+    {
+      "target": "SC-302.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": -0.062252565649168964
+    },
+    {
+      "target": "SC-302.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": 0.21847656719416378
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-201.PV",
+      "lag": 0,
+      "weight": 0.06665581455677362
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-301.PV",
+      "lag": 0,
+      "weight": 0.06665581455675473
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-102.PV",
+      "lag": 0,
+      "weight": 0.06665581455675823
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-202.PV",
+      "lag": 0,
+      "weight": 0.06665581455676407
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-103.PV",
+      "lag": 0,
+      "weight": 0.0666558145567308
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-203.PV",
+      "lag": 0,
+      "weight": 0.06665581455674076
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-303.PV",
+      "lag": 0,
+      "weight": 0.06665581455674997
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-201.PV",
+      "lag": 1,
+      "weight": 0.06665581455674999
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-301.PV",
+      "lag": 1,
+      "weight": 0.06665581455674997
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-102.PV",
+      "lag": 1,
+      "weight": 0.06665581455675
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-202.PV",
+      "lag": 1,
+      "weight": 0.06665581455675
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-103.PV",
+      "lag": 1,
+      "weight": 0.06665581455675003
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-203.PV",
+      "lag": 1,
+      "weight": 0.06665581455675001
+    },
+    {
+      "target": "LC-302.PV",
+      "source": "LC-303.PV",
+      "lag": 1,
+      "weight": 0.0666558145567795
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": 0.03157861193574347
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-101.PV",
+      "lag": 0,
+      "weight": -0.03106671453514986
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": 0.04696126522324081
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LC-101.PV",
+      "lag": 0,
+      "weight": -0.026868185150289936
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": -0.05989819335343383
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": -0.05191082138407094
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": 0.1850401002435676
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": 0.05664340960871648
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-102.PV",
+      "lag": 0,
+      "weight": -0.15555426836274608
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": 0.027718929629750075
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": -0.025167411637348768
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": 0.03699547381582071
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": 0.08857151943807544
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": -0.17229490268176276
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-203.PV",
+      "lag": 0,
+      "weight": 0.03558842239677764
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": 0.07682812413910303
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": -0.033274540303797784
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": 0.024272548508812105
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": -0.09491221950554841
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": 0.03282978573698325
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": 0.022080771898789098
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": 0.1918063322645669
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.045019356296152654
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": -0.16384839793849948
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": -0.024966513850877125
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": 0.021028799566603144
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": 0.021874871149885178
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": 0.05715669410995925
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "SC-103.PV",
+      "lag": 1,
+      "weight": -0.16430005422939586
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": 0.03325066661435694
+    },
+    {
+      "target": "LT-103.PV",
+      "source": "FT-203.PV",
+      "lag": 1,
+      "weight": -0.03815302751982499
+    },
+    {
+      "target": "FT-103.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": 0.3721716047078174
+    },
+    {
+      "target": "FT-103.PV",
+      "source": "SC-102.PV",
+      "lag": 0,
+      "weight": 0.11259750308457853
+    },
+    {
+      "target": "FT-103.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": 0.045450469673446785
+    },
+    {
+      "target": "FT-103.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": 0.09278417185894833
+    },
+    {
+      "target": "FT-103.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.33035807478986107
+    },
+    {
+      "target": "FT-103.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": 0.11536114572275215
+    },
+    {
+      "target": "FT-103.PV",
+      "source": "SC-103.PV",
+      "lag": 1,
+      "weight": 0.10013338764005432
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": -0.09099108497483041
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "SC-102.PV",
+      "lag": 0,
+      "weight": 0.28519262330008305
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": -0.07863104916745133
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": 0.09446779823379933
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": -0.08101791845893586
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": 0.2759926290833335
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": -0.11183625623545354
+    },
+    {
+      "target": "SC-103.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": 0.04108252106240125
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-201.PV",
+      "lag": 0,
+      "weight": 0.06665581455680089
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-301.PV",
+      "lag": 0,
+      "weight": 0.06665581455678185
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-102.PV",
+      "lag": 0,
+      "weight": 0.06665581455678529
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-202.PV",
+      "lag": 0,
+      "weight": 0.0666558145567912
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-302.PV",
+      "lag": 0,
+      "weight": 0.06665581455676514
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-203.PV",
+      "lag": 0,
+      "weight": 0.0666558145567693
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-303.PV",
+      "lag": 0,
+      "weight": 0.0666558145567255
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-201.PV",
+      "lag": 1,
+      "weight": 0.06665581455672548
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-301.PV",
+      "lag": 1,
+      "weight": 0.06665581455672549
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-102.PV",
+      "lag": 1,
+      "weight": 0.0666558145567255
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-202.PV",
+      "lag": 1,
+      "weight": 0.06665581455672552
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-302.PV",
+      "lag": 1,
+      "weight": 0.06665581455672552
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-203.PV",
+      "lag": 1,
+      "weight": 0.06665581455672553
+    },
+    {
+      "target": "LC-103.PV",
+      "source": "LC-303.PV",
+      "lag": 1,
+      "weight": 0.0666558145567795
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.11322222627696306
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LC-101.PV",
+      "lag": 0,
+      "weight": -0.027537921634469473
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": 0.21164135419069932
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": 0.05915308026084331
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": -0.05556636197812369
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-301.PV",
+      "lag": 0,
+      "weight": -0.061472882565729726
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.06806621834785301
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": 0.1741274879182914
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.02868646653328627
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": -0.04540287715392869
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-103.PV",
+      "lag": 0,
+      "weight": 0.05472633263361486
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": -0.026152184897125872
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": -0.05597501032384108
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": 0.02922443690572061
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": -0.025054929964444216
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.08138242777431658
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": -0.027724207192509724
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": 0.04833039087073371
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": 0.15729279420474732
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": 0.027971092005636473
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": -0.06461027582667642
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "FT-301.PV",
+      "lag": 1,
+      "weight": -0.09212087384851346
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": -0.09853480088361623
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": 0.22511380197012892
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": -0.05760151422064558
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "LT-103.PV",
+      "lag": 1,
+      "weight": 0.02838203857054301
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": -0.04677677505875684
+    },
+    {
+      "target": "LT-203.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.09793224549401426
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": 0.027059662297682287
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": 0.2007706979402078
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.051898822754760814
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.26036066602630503
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": 0.052957901400988446
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": 0.041888635953446635
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": 0.032911555790868886
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": 0.1310250670647586
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": 0.04566623050661018
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": 0.19287973890773877
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": 0.05566666573342835
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": 0.052713355319534534
+    },
+    {
+      "target": "FT-203.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": 0.03268091903636278
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.03514113429327238
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": 0.2119271223311235
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": -0.030204353995335036
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": 0.2267458347952429
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.04550298439106707
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.05072523473976936
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": -0.024976422468413997
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": 0.20150205563903978
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": 0.21430959984571232
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": -0.03481575987403655
+    },
+    {
+      "target": "SC-203.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.05298613872580309
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-201.PV",
+      "lag": 0,
+      "weight": 0.06665581455676976
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-301.PV",
+      "lag": 0,
+      "weight": 0.06665581455675093
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-102.PV",
+      "lag": 0,
+      "weight": 0.06665581455675432
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-202.PV",
+      "lag": 0,
+      "weight": 0.06665581455676031
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-302.PV",
+      "lag": 0,
+      "weight": 0.06665581455673425
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-103.PV",
+      "lag": 0,
+      "weight": 0.06665581455672835
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-303.PV",
+      "lag": 0,
+      "weight": 0.06665581455674967
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-201.PV",
+      "lag": 1,
+      "weight": 0.06665581455674972
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-301.PV",
+      "lag": 1,
+      "weight": 0.06665581455674972
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-102.PV",
+      "lag": 1,
+      "weight": 0.06665581455674974
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-202.PV",
+      "lag": 1,
+      "weight": 0.06665581455674972
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-302.PV",
+      "lag": 1,
+      "weight": 0.06665581455674972
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-103.PV",
+      "lag": 1,
+      "weight": 0.06665581455674972
+    },
+    {
+      "target": "LC-203.PV",
+      "source": "LC-303.PV",
+      "lag": 1,
+      "weight": 0.06665581455679263
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": -0.04275149724885972
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-301.PV",
+      "lag": 0,
+      "weight": 0.20895217209304445
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.04737655451833466
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": -0.030638678449264226
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": -0.021865543563273773
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": 0.14432955581132106
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-302.PV",
+      "lag": 0,
+      "weight": -0.03066065415656307
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-103.PV",
+      "lag": 0,
+      "weight": -0.05499512539046315
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": -0.022371499537639918
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-203.PV",
+      "lag": 0,
+      "weight": 0.029545487364205897
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": -0.020994110747026708
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": -0.04137556871818076
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-401.PV",
+      "lag": 0,
+      "weight": -0.06907854843381674
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": -0.052990065614928535
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": 0.04536201565074134
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": 0.03723236729244407
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": -0.10121908423308373
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": 0.024357087901140016
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": 0.18890708365881567
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": -0.06012680343500177
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-102.PV",
+      "lag": 1,
+      "weight": -0.07600948161427011
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.07456129809691711
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": -0.060720947330885344
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": 0.14172915099934819
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": -0.04047892606246156
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-103.PV",
+      "lag": 1,
+      "weight": 0.04331364355192531
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": -0.024521919411186095
+    },
+    {
+      "target": "LT-303.PV",
+      "source": "FT-401.PV",
+      "lag": 1,
+      "weight": -0.05223714189460078
+    },
+    {
+      "target": "SC-303.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.03955710407425925
+    },
+    {
+      "target": "SC-303.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": 0.23715091524155246
+    },
+    {
+      "target": "SC-303.PV",
+      "source": "SC-302.PV",
+      "lag": 0,
+      "weight": 0.22142081755049434
+    },
+    {
+      "target": "SC-303.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": 0.22658766410670655
+    },
+    {
+      "target": "SC-303.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": 0.21338419296685124
+    },
+    {
+      "target": "SC-303.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": -0.06603139087271244
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-201.PV",
+      "lag": 0,
+      "weight": 0.06665581455677008
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-301.PV",
+      "lag": 0,
+      "weight": 0.06665581455675201
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-102.PV",
+      "lag": 0,
+      "weight": 0.06665581455675512
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-202.PV",
+      "lag": 0,
+      "weight": 0.06665581455675665
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-302.PV",
+      "lag": 0,
+      "weight": 0.06665581455673066
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-103.PV",
+      "lag": 0,
+      "weight": 0.06665581455672473
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-203.PV",
+      "lag": 0,
+      "weight": 0.06665581455667216
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-201.PV",
+      "lag": 1,
+      "weight": 0.06665581455676302
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-301.PV",
+      "lag": 1,
+      "weight": 0.06665581455676302
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-102.PV",
+      "lag": 1,
+      "weight": 0.066655814556763
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-202.PV",
+      "lag": 1,
+      "weight": 0.06665581455676303
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-302.PV",
+      "lag": 1,
+      "weight": 0.06665581455676302
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-103.PV",
+      "lag": 1,
+      "weight": 0.06665581455676302
+    },
+    {
+      "target": "LC-303.PV",
+      "source": "LC-203.PV",
+      "lag": 1,
+      "weight": 0.06665581455679591
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-101.PV",
+      "lag": 0,
+      "weight": 0.09091854584991835
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-101.PV",
+      "lag": 0,
+      "weight": -0.06884419726684637
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-101.PV",
+      "lag": 0,
+      "weight": -0.19727749197380373
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-201.PV",
+      "lag": 0,
+      "weight": -0.12308082687685416
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-201.PV",
+      "lag": 0,
+      "weight": 0.10663666008242745
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-201.PV",
+      "lag": 0,
+      "weight": -0.21524230342376327
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-301.PV",
+      "lag": 0,
+      "weight": -0.07753232878973233
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-301.PV",
+      "lag": 0,
+      "weight": 0.08786368950185165
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-301.PV",
+      "lag": 0,
+      "weight": -0.02835035327265672
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-102.PV",
+      "lag": 0,
+      "weight": -0.04218849369106172
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-102.PV",
+      "lag": 0,
+      "weight": 0.08253315403024963
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-102.PV",
+      "lag": 0,
+      "weight": 0.03609969946025113
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-202.PV",
+      "lag": 0,
+      "weight": -0.24307121397953718
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-202.PV",
+      "lag": 0,
+      "weight": 0.14561461717512145
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-202.PV",
+      "lag": 0,
+      "weight": -0.25571036608878084
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-302.PV",
+      "lag": 0,
+      "weight": -0.07503058139906611
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-302.PV",
+      "lag": 0,
+      "weight": -0.08059717932619402
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-103.PV",
+      "lag": 0,
+      "weight": -0.03634615201263044
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-203.PV",
+      "lag": 0,
+      "weight": -0.12898309275583905
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-203.PV",
+      "lag": 0,
+      "weight": 0.16572237986909757
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-203.PV",
+      "lag": 0,
+      "weight": -0.2665587997753322
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-303.PV",
+      "lag": 0,
+      "weight": -0.11600662434099351
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-303.PV",
+      "lag": 0,
+      "weight": -0.04998083546015748
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-101.PV",
+      "lag": 1,
+      "weight": 0.07050944559899054
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-101.PV",
+      "lag": 1,
+      "weight": -0.07617825038520859
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-101.PV",
+      "lag": 1,
+      "weight": -0.0339710648198935
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LC-101.PV",
+      "lag": 1,
+      "weight": 0.11098124174152237
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-201.PV",
+      "lag": 1,
+      "weight": -0.14821744526824274
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-201.PV",
+      "lag": 1,
+      "weight": 0.044606055016626976
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-201.PV",
+      "lag": 1,
+      "weight": -0.17202806368187615
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-301.PV",
+      "lag": 1,
+      "weight": -0.08023508000808552
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-301.PV",
+      "lag": 1,
+      "weight": -0.06544169916356865
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-102.PV",
+      "lag": 1,
+      "weight": 0.10508528720154481
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-102.PV",
+      "lag": 1,
+      "weight": 0.05383990104141796
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-202.PV",
+      "lag": 1,
+      "weight": -0.25232839490423203
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-202.PV",
+      "lag": 1,
+      "weight": 0.07582709799520827
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-202.PV",
+      "lag": 1,
+      "weight": -0.2169233827452072
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-302.PV",
+      "lag": 1,
+      "weight": -0.07826412651970988
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-302.PV",
+      "lag": 1,
+      "weight": -0.12133698919721331
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-203.PV",
+      "lag": 1,
+      "weight": -0.131879641245499
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "FT-203.PV",
+      "lag": 1,
+      "weight": 0.07933259463484647
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-203.PV",
+      "lag": 1,
+      "weight": -0.2371088391109556
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "LT-303.PV",
+      "lag": 1,
+      "weight": -0.05172202265637495
+    },
+    {
+      "target": "FT-401.PV",
+      "source": "SC-303.PV",
+      "lag": 1,
+      "weight": -0.10960405381098769
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "FT-101.PV",
+      "drivers": [
+        "SC-101.PV"
+      ]
+    },
+    {
+      "driven": "FT-102.PV",
+      "drivers": [
+        "SC-102.PV"
+      ]
+    },
+    {
+      "driven": "FT-103.PV",
+      "drivers": [
+        "SC-103.PV"
+      ]
+    },
+    {
+      "driven": "FT-201.PV",
+      "drivers": [
+        "SC-201.PV"
+      ]
+    },
+    {
+      "driven": "FT-202.PV",
+      "drivers": [
+        "SC-202.PV"
+      ]
+    },
+    {
+      "driven": "FT-203.PV",
+      "drivers": [
+        "SC-203.PV"
+      ]
+    },
+    {
+      "driven": "FT-301.PV",
+      "drivers": [
+        "SC-301.PV"
+      ]
+    },
+    {
+      "driven": "LT-101.PV",
+      "drivers": [
+        "FT-101.PV",
+        "FT-201.PV"
+      ]
+    },
+    {
+      "driven": "LT-102.PV",
+      "drivers": [
+        "FT-102.PV",
+        "FT-202.PV"
+      ]
+    },
+    {
+      "driven": "LT-103.PV",
+      "drivers": [
+        "FT-103.PV",
+        "FT-203.PV"
+      ]
+    },
+    {
+      "driven": "LT-201.PV",
+      "drivers": [
+        "FT-201.PV",
+        "FT-301.PV"
+      ]
+    },
+    {
+      "driven": "LT-202.PV",
+      "drivers": [
+        "FT-202.PV",
+        "SC-302.PV"
+      ]
+    },
+    {
+      "driven": "LT-203.PV",
+      "drivers": [
+        "FT-203.PV",
+        "SC-303.PV"
+      ]
+    },
+    {
+      "driven": "LT-301.PV",
+      "drivers": [
+        "FT-301.PV",
+        "FT-401.PV"
+      ]
+    },
+    {
+      "driven": "LT-302.PV",
+      "drivers": [
+        "FT-401.PV",
+        "SC-302.PV"
+      ]
+    },
+    {
+      "driven": "LT-303.PV",
+      "drivers": [
+        "FT-401.PV",
+        "SC-303.PV"
+      ]
+    },
+    {
+      "driven": "SC-101.PV",
+      "drivers": [
+        "LC-101.PV",
+        "LT-101.PV"
+      ]
+    },
+    {
+      "driven": "SC-102.PV",
+      "drivers": [
+        "LC-102.PV",
+        "LT-102.PV"
+      ]
+    },
+    {
+      "driven": "SC-103.PV",
+      "drivers": [
+        "LC-103.PV",
+        "LT-103.PV"
+      ]
+    },
+    {
+      "driven": "SC-201.PV",
+      "drivers": [
+        "LC-201.PV",
+        "LT-201.PV"
+      ]
+    },
+    {
+      "driven": "SC-202.PV",
+      "drivers": [
+        "LC-202.PV",
+        "LT-202.PV"
+      ]
+    },
+    {
+      "driven": "SC-203.PV",
+      "drivers": [
+        "LC-203.PV",
+        "LT-203.PV"
+      ]
+    },
+    {
+      "driven": "SC-301.PV",
+      "drivers": [
+        "LC-301.PV",
+        "LT-301.PV"
+      ]
+    },
+    {
+      "driven": "SC-302.PV",
+      "drivers": [
+        "LC-302.PV",
+        "LT-302.PV"
+      ]
+    },
+    {
+      "driven": "SC-303.PV",
+      "drivers": [
+        "LC-303.PV",
+        "LT-303.PV"
+      ]
+    }
+  ],
+  "declared": 43,
+  "found": 32,
+  "invented": 357,
+  "no_ground_truth": false
+}

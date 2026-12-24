@@ -61,6 +61,13 @@ from phos.synth.command import (
 )
 from phos.synth.injection import Injection, NoInjection
 from phos.synth.process import clamp
+from phos.synth.process_fault import (
+    ProcessFault,
+    heat_factor,
+    leak_share,
+    stick_targets,
+    wear_factor,
+)
 from phos.synth.realism import RealismPlan, RealismProfile, plan_realism
 
 __all__ = [
@@ -839,6 +846,7 @@ class Plant(ABC):
         *,
         commands: CommandSource | None = None,
         realism: RealismProfile | None = None,
+        process_faults: Sequence[ProcessFault] | None = None,
     ) -> None:
         """Prepare a plant to be stepped through ``spec``.
 
@@ -869,6 +877,9 @@ class Plant(ABC):
                 The planner is never shown the attack schedule or the scenario — the structural
                 refusal `phos.synth.realism` documents and `tests/synth/test_anti_bias.py` pins —
                 so a benign phenomenon cannot be placed to coincide with, or to avoid, an attack.
+            process_faults: Process faults that change the physics, or ``None`` for none.
+                Sensors still report the true state. ``None`` is byte-identical to an empty
+                sequence.
         """
         description = self.description
         self._spec = spec
@@ -903,6 +914,9 @@ class Plant(ABC):
             for key, total in self._realism.ageing.items()
         }
 
+        self._process_faults = tuple(process_faults or ())
+        self._stuck_at: dict[str, float] = {}
+        self._step_clock = spec.start
         self._state: dict[str, float] = dict(self.initial_state())
         self._events = tuple(self.schedule_events(setup, spec))
         self._check_events()
@@ -1014,6 +1028,41 @@ class Plant(ABC):
         """
 
     @property
+    def process_faults(self) -> tuple[ProcessFault, ...]:
+        """The process faults this run was given, in the order they were supplied."""
+        return self._process_faults
+
+    def wear_factor(self, target: str) -> float:
+        """Return the delivery multiplier for ``target`` at the current step."""
+        return wear_factor(self._process_faults, self._step_clock, target)
+
+    def leak_share(self, target: str) -> float:
+        """Return the leak fraction leaving ``target`` at the current step."""
+        return leak_share(self._process_faults, self._step_clock, target)
+
+    def heat_factor(self, target: str) -> float:
+        """Return the heat-transfer multiplier for ``target`` at the current step."""
+        return heat_factor(self._process_faults, self._step_clock, target)
+
+    def _stick_actuators(self, clock: datetime, commanded: Mapping[str, float]) -> dict[str, float]:
+        """Hold a stuck actuator at the position it had when the fault began."""
+        held = dict(commanded)
+        live = set(stick_targets(self._process_faults, clock))
+        for key in list(self._stuck_at):
+            if key not in live:
+                del self._stuck_at[key]
+        for key in live:
+            if key not in self._actuator_keys:
+                raise KeyError(
+                    f"process fault names {key!r}, which is not a declared actuator of "
+                    f"plant {self.description.plant_id!r}"
+                )
+            if key not in self._stuck_at:
+                self._stuck_at[key] = float(self._state[key])
+            held[key] = self._stuck_at[key]
+        return held
+
+    @property
     def spec(self) -> RunSpec:
         """The run this plant was constructed for."""
         return self._spec
@@ -1043,6 +1092,7 @@ class Plant(ABC):
         hook = NoInjection() if injection is None else injection
         index = self._index
         clock = self._spec.instant(index)
+        self._step_clock = clock
         elapsed_hours = index * self._spec.interval_seconds / _SECONDS_PER_HOUR
         dt_seconds = self._spec.interval_seconds
 
@@ -1063,8 +1113,9 @@ class Plant(ABC):
         )
 
         commanded = dict(self.control(self._report, active, elapsed_hours, dt_seconds))
+        held = self._stick_actuators(clock, commanded)
         actuators = self._override(
-            commanded, hook.actuator_overrides(clock, commanded), self._actuator_keys, "actuator"
+            held, hook.actuator_overrides(clock, held), self._actuator_keys, "actuator"
         )
 
         self._state = dict(self.advance(self._state, actuators, active, elapsed_hours, dt_seconds))

@@ -1,7 +1,6 @@
 """PHOS — a family of behavioural cybersecurity systems.
 
-Subpackages are introduced one build PART at a time; see ``PROGRESS.md`` at the repository root
-for what currently exists.
+What the engines have been shown to do is recorded in ``FINDINGS.md``.
 """
 
 __all__: list[str] = []

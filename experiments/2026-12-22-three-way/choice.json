@@ -1,0 +1,32 @@
+{
+  "path": "model",
+  "slack": 15,
+  "freeze_ratio": 0.0,
+  "train_floor": 0.0,
+  "replay_gap": 0.1,
+  "fall_short": true,
+  "tried": 375,
+  "rule_accuracy": 0.3939393939393939,
+  "rule_safety": 0,
+  "rule_confusion": {
+    "fault": {
+      "fault": 4,
+      "tampering": 199,
+      "routine": 0
+    },
+    "tampering": {
+      "fault": 0,
+      "tampering": 126,
+      "routine": 0
+    },
+    "routine": {
+      "fault": 0,
+      "tampering": 1,
+      "routine": 0
+    }
+  },
+  "model": "logistic",
+  "threshold": 0.85,
+  "model_accuracy": 0.396969696969697,
+  "model_safety": 0
+}

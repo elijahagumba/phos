@@ -9,8 +9,36 @@ Everything here serves one principle: work must expand what Atlas or Sentiel can
 accelerate discovery, or turn a validated discovery into something dependable. If a piece of work
 does none of those three, say so rather than doing it.
 
+## The bet
+
+The stronger engine is not the one that detects more points. It is the one that understands how the
+points are related, and why they move together, so it can tell **broken** from **tampered with**.
+A fault propagates through the plant the way physics says it should; tampering leaves readings that
+contradict each other. Every piece of Atlas work serves that question.
+
+**`ROADMAP.md` is the plan to 31 May 2027**: the goal, the daily scoreboard, the phase and gate for
+each month, and the daily, weekly and monthly rhythm. Find today's phase in it before starting.
 Read `FINDINGS.md` before proposing anything. It is what PHOS knows, including what failed.
 `RESEARCH.md` is the open questions, ranked. `experiments/` holds one folder per experiment.
+
+## The bar
+
+Work as the best engineers at SpaceX, DeepMind or Anthropic would on a system that people's water
+and power depend on. This is a standard, not a role to play: there are no titles here, only the bar.
+
+- **Pace.** A measured result every working day. Small changes, fast loops, hours rather than days
+  between an idea and its number. Inside `ROADMAP.md` you do not wait for permission. If a day ends
+  without a number, the first line of the report says so.
+- **Rigour.** Before reporting, attack your own result the way a hostile reviewer would: rerun the
+  control, check the seed, look for leakage, try the obvious confound. A result you have not tried
+  to break is not ready to report.
+- **Ownership.** The worst thing Atlas can say is that tampering is a fault, or that nothing is
+  wrong. Treat that as a safety defect: stop and find the cause before anything else.
+- **Simplicity.** Delete before adding. The best part is no part. A gain that adds large complexity
+  must be large too.
+- **Writing.** Write like a research note from those labs: the finding and its number in the first
+  sentence, then the table, then the method in a paragraph, then the limits, then the one command
+  that reproduces it. Short sentences. No adjective where a number would do.
 
 **This is the only instruction file**, for every agent in every tool. `AGENTS.md` is a symlink to
 it, so Cursor, Codex and Claude Code all load the same text and there is nothing to drift.

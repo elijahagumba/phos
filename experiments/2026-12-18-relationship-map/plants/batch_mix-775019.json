@@ -1,0 +1,718 @@
+{
+  "family": "batch_mix",
+  "seed": 775019,
+  "plant_id": "batch-mix-9273769701793788156",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    3,
+    6,
+    12
+  ],
+  "edges": [
+    {
+      "target": "PLANT-SI-1",
+      "source": "PLANT-WI-1",
+      "lag": 0,
+      "weight": -5.743398939321681
+    },
+    {
+      "target": "PLANT-SI-1",
+      "source": "PLANT-WI-1",
+      "lag": 1,
+      "weight": -4.158484988230495
+    },
+    {
+      "target": "PLANT-SI-1",
+      "source": "PLANT-WI-1",
+      "lag": 3,
+      "weight": -1.2258035691907037
+    },
+    {
+      "target": "PLANT-SI-1",
+      "source": "PLANT-WI-1",
+      "lag": 6,
+      "weight": 2.6219803629779257
+    },
+    {
+      "target": "PLANT-SI-1",
+      "source": "PLANT-WI-1",
+      "lag": 12,
+      "weight": 9.032575837149036
+    },
+    {
+      "target": "PLANT-WI-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": 1.5755273062379402
+    },
+    {
+      "target": "PLANT-WI-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": 1.2472501860981304
+    },
+    {
+      "target": "PLANT-WI-1",
+      "source": "PLANT-TT-1",
+      "lag": 3,
+      "weight": 0.5829261792082845
+    },
+    {
+      "target": "PLANT-WI-1",
+      "source": "PLANT-TT-1",
+      "lag": 6,
+      "weight": -0.4445508143762216
+    },
+    {
+      "target": "PLANT-WI-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": -2.8074406452418
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-WI-1",
+      "lag": 0,
+      "weight": -1.17861164237343
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-YC-1",
+      "lag": 0,
+      "weight": -0.4959956173233831
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-SC-1",
+      "lag": 0,
+      "weight": 0.3526019957850004
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-WI-1",
+      "lag": 1,
+      "weight": -0.9061472451457618
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-YC-1",
+      "lag": 1,
+      "weight": -0.26201312516175485
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-SC-1",
+      "lag": 1,
+      "weight": 0.31042984869944124
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-WI-1",
+      "lag": 3,
+      "weight": -0.3725853420861003
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-YC-1",
+      "lag": 3,
+      "weight": -0.22355325649389873
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-SC-1",
+      "lag": 3,
+      "weight": 0.3041234288341646
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-WI-1",
+      "lag": 6,
+      "weight": 0.42872000516871717
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-YC-1",
+      "lag": 6,
+      "weight": -0.2232783630117657
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-SC-1",
+      "lag": 6,
+      "weight": 0.26623907474835323
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-WI-1",
+      "lag": 12,
+      "weight": 2.048127946142921
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-TC-1",
+      "lag": 12,
+      "weight": -0.2469424543160765
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-TJ-1",
+      "lag": 12,
+      "weight": 0.36654132914356413
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-YC-1",
+      "lag": 12,
+      "weight": -0.47988165754531004
+    },
+    {
+      "target": "PLANT-TT-1",
+      "source": "PLANT-SC-1",
+      "lag": 12,
+      "weight": 0.22333753430991676
+    },
+    {
+      "target": "PLANT-QT-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": -3.7358810591698957
+    },
+    {
+      "target": "PLANT-QT-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": -2.9383180321377957
+    },
+    {
+      "target": "PLANT-QT-1",
+      "source": "PLANT-TT-1",
+      "lag": 3,
+      "weight": -1.299086667833413
+    },
+    {
+      "target": "PLANT-QT-1",
+      "source": "PLANT-TT-1",
+      "lag": 6,
+      "weight": 1.2696455028213953
+    },
+    {
+      "target": "PLANT-QT-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": 6.8575270337630885
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-WI-1",
+      "lag": 0,
+      "weight": -0.39162379045305945
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": 1.0834039415817394
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-QT-1",
+      "lag": 0,
+      "weight": 0.30970769280882293
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-YC-1",
+      "lag": 0,
+      "weight": 1.0771369618326296
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-FE-1",
+      "lag": 0,
+      "weight": 0.16544711570880546
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-SC-1",
+      "lag": 0,
+      "weight": -0.9423801967711809
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-WI-1",
+      "lag": 1,
+      "weight": -0.3187241529555826
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": 0.8993675217821195
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-YC-1",
+      "lag": 1,
+      "weight": 0.5734805799599832
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-SC-1",
+      "lag": 1,
+      "weight": -0.8148462596526854
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-JI-1",
+      "lag": 1,
+      "weight": 0.22255018879600505
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-TT-1",
+      "lag": 3,
+      "weight": 0.47012050825112073
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-QT-1",
+      "lag": 3,
+      "weight": -0.17605860449438707
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-YC-1",
+      "lag": 3,
+      "weight": 0.43732696916868835
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-SC-1",
+      "lag": 3,
+      "weight": -0.8164490175008
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-JI-1",
+      "lag": 3,
+      "weight": 0.30322632457437126
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-TT-1",
+      "lag": 6,
+      "weight": -0.1588372801854332
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-YC-1",
+      "lag": 6,
+      "weight": 0.46908887770814434
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-SC-1",
+      "lag": 6,
+      "weight": -0.7641509927538751
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-JI-1",
+      "lag": 6,
+      "weight": 0.30373479346429516
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-WI-1",
+      "lag": 12,
+      "weight": 0.5933628943530775
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": -1.533139066377939
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-TJ-1",
+      "lag": 12,
+      "weight": -0.19177079606825223
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-YC-1",
+      "lag": 12,
+      "weight": 0.8427042175704169
+    },
+    {
+      "target": "PLANT-TC-1",
+      "source": "PLANT-SC-1",
+      "lag": 12,
+      "weight": -0.810674666159904
+    },
+    {
+      "target": "PLANT-TJ-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": 1.9789138954153822
+    },
+    {
+      "target": "PLANT-TJ-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": 1.5640098579114423
+    },
+    {
+      "target": "PLANT-TJ-1",
+      "source": "PLANT-TT-1",
+      "lag": 3,
+      "weight": 0.7101420790012638
+    },
+    {
+      "target": "PLANT-TJ-1",
+      "source": "PLANT-TT-1",
+      "lag": 6,
+      "weight": -0.5694679139964073
+    },
+    {
+      "target": "PLANT-TJ-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": -3.143866317001582
+    },
+    {
+      "target": "PLANT-TJ-1",
+      "source": "PLANT-YC-1",
+      "lag": 12,
+      "weight": 0.4197340027650075
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": -0.49732072574926495
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-QT-1",
+      "lag": 0,
+      "weight": -0.5103386592631796
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TJ-1",
+      "lag": 0,
+      "weight": 1.888017949811798
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-FE-1",
+      "lag": 0,
+      "weight": -0.26435682759224344
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-SC-1",
+      "lag": 0,
+      "weight": 0.2843550272252039
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-JI-1",
+      "lag": 0,
+      "weight": 0.3554439474676035
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": -0.3627328020434238
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TC-1",
+      "lag": 1,
+      "weight": 0.2902619199068944
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TJ-1",
+      "lag": 1,
+      "weight": 1.3309037404045927
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TJ-1",
+      "lag": 3,
+      "weight": 0.4444942437312837
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TJ-1",
+      "lag": 6,
+      "weight": -0.6535897748997995
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": 0.6547878557788208
+    },
+    {
+      "target": "PLANT-YC-1",
+      "source": "PLANT-TJ-1",
+      "lag": 12,
+      "weight": -2.314630335785454
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-WI-1",
+      "lag": 0,
+      "weight": 6.7400523115533115
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": -2.0190166996809458
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-QT-1",
+      "lag": 0,
+      "weight": -2.0601438413814246
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-YC-1",
+      "lag": 0,
+      "weight": -1.4564344520049044
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-WI-1",
+      "lag": 1,
+      "weight": 4.876449454609869
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": -1.4263058962591315
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-WI-1",
+      "lag": 3,
+      "weight": 1.5952718033618738
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-WI-1",
+      "lag": 6,
+      "weight": -2.6988089057069753
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-WI-1",
+      "lag": 12,
+      "weight": -10.026033990818396
+    },
+    {
+      "target": "PLANT-FE-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": 2.847391924685994
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-WI-1",
+      "lag": 0,
+      "weight": 0.7559732211296747
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": 0.15638318833063533
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-YC-1",
+      "lag": 0,
+      "weight": 0.6587718173160755
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-JI-1",
+      "lag": 0,
+      "weight": 0.3029223252065779
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-WI-1",
+      "lag": 1,
+      "weight": 0.5738944743755864
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": 0.12964839159116337
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-TC-1",
+      "lag": 1,
+      "weight": -0.2088793875463877
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-WI-1",
+      "lag": 3,
+      "weight": 0.2554910003820777
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-WI-1",
+      "lag": 6,
+      "weight": -0.24939864908265033
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-WI-1",
+      "lag": 12,
+      "weight": -1.1980888433103452
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": -0.13766420605194019
+    },
+    {
+      "target": "PLANT-SC-1",
+      "source": "PLANT-TC-1",
+      "lag": 12,
+      "weight": 0.1490792126191748
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-WI-1",
+      "lag": 0,
+      "weight": 2.525632132991688
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-TT-1",
+      "lag": 0,
+      "weight": 1.6003529560404706
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-SC-1",
+      "lag": 0,
+      "weight": 0.43967483344134306
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-WI-1",
+      "lag": 1,
+      "weight": 1.9020891681077505
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-TT-1",
+      "lag": 1,
+      "weight": 1.2294545989322232
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-WI-1",
+      "lag": 3,
+      "weight": 0.6939887412244399
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-TT-1",
+      "lag": 3,
+      "weight": 0.5068603594540272
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-WI-1",
+      "lag": 6,
+      "weight": -1.0373908040675328
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-TT-1",
+      "lag": 6,
+      "weight": -0.5389999130865673
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-WI-1",
+      "lag": 12,
+      "weight": -4.298463858502088
+    },
+    {
+      "target": "PLANT-JI-1",
+      "source": "PLANT-TT-1",
+      "lag": 12,
+      "weight": -2.6308058070187816
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "PLANT-JI-1",
+      "drivers": [
+        "PLANT-QT-1",
+        "PLANT-SC-1",
+        "PLANT-WI-1"
+      ]
+    },
+    {
+      "driven": "PLANT-QT-1",
+      "drivers": [
+        "PLANT-TT-1"
+      ]
+    },
+    {
+      "driven": "PLANT-TJ-1",
+      "drivers": [
+        "PLANT-YC-1"
+      ]
+    },
+    {
+      "driven": "PLANT-TT-1",
+      "drivers": [
+        "PLANT-QT-1",
+        "PLANT-TJ-1",
+        "PLANT-WI-1"
+      ]
+    },
+    {
+      "driven": "PLANT-WI-1",
+      "drivers": [
+        "PLANT-FE-1",
+        "PLANT-SI-1"
+      ]
+    },
+    {
+      "driven": "PLANT-YC-1",
+      "drivers": [
+        "PLANT-TC-1",
+        "PLANT-TJ-1",
+        "PLANT-TT-1"
+      ]
+    }
+  ],
+  "declared": 13,
+  "found": 9,
+  "invented": 28,
+  "no_ground_truth": false
+}

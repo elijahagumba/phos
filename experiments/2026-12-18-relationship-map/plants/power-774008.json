@@ -1,0 +1,2115 @@
+{
+  "family": "power",
+  "seed": 774008,
+  "plant_id": "generation-774008",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    3,
+    8,
+    15,
+    30
+  ],
+  "edges": [
+    {
+      "target": "STN_FV_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": 0.13857911485952695
+    },
+    {
+      "target": "STN_FV_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": 1.2661151263117485
+    },
+    {
+      "target": "STN_FV_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": 0.1449369873047131
+    },
+    {
+      "target": "STN_FV_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": -0.7181373706971909
+    },
+    {
+      "target": "STN_FV_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": 0.13312269372622046
+    },
+    {
+      "target": "STN_FV_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.21172607868203644
+    },
+    {
+      "target": "STN_FV_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.25586531185661393
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.49467029825807285
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": 0.49997246405914475
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.11482930836174514
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": -0.12859633401341922
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.25238236152162896
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": -0.2259911086788197
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.05585078017393721
+    },
+    {
+      "target": "STN_JT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.10835035582484961
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": -2.0343168620707273
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": 8.2044803712899
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 4.926502602387955
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": -4.290950491279484
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 1.120412882980613
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -5.199114894660511
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.9323151787612298
+    },
+    {
+      "target": "STN_SQ_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -3.6426307238285442
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.2044248543356576
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 0,
+      "weight": -0.04947037622439062
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.06504505297525853
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.14910402837313888
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.2626814268784689
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.2974182174941849
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": -0.04278839073967191
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.16064079211836366
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": -0.08771851874056252
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.11489500333437098
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.1267166711180066
+    },
+    {
+      "target": "STN_EX_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.07343232481550335
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": -0.323762773716682
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 0,
+      "weight": 0.15245337631517614
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": 0.4152862588308628
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.183551280890635
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.2112419280943354
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": -0.7013778547111473
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": 0.33913987641334115
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": -1.1348641922738478
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": -0.18929031694305778
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": -0.2964120825731211
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": 0.23573588176658627
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": 0.7154699963469805
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": 0.16886099124157652
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": 0.26776977612013675
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": 0.19228594102718108
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": 0.2384938747381776
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": 0.25060260825287817
+    },
+    {
+      "target": "STN_ET_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": 0.4189747979380827
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.2746072887205991
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": 0.21734009510008928
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.45734685957842325
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.09802378240630114
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": 0.18661404363792222
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.13309944407284166
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": -0.18300469164304842
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 8,
+      "weight": 0.06994237083259083
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": -0.06850392657770986
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": -0.067840899036139
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 8,
+      "weight": -0.07910833509568194
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": -0.14425121548661804
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": 0.19577240949906952
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": -0.4192744403448593
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": 0.08547524427368419
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": -0.17557169387399799
+    },
+    {
+      "target": "STN_JC_01_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 30,
+      "weight": 0.05069096949287224
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": -0.2619349206960698
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": 0.5659271247477373
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_ET_01_VAL",
+      "lag": 0,
+      "weight": 0.1165596372597786
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": 0.36995647914124963
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": -0.2710196824947517
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": 0.5454565554899282
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_ET_01_VAL",
+      "lag": 3,
+      "weight": 0.11213888699137615
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.09179385517001842
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": -0.27353289247407087
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": 0.4507120961894957
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_ET_01_VAL",
+      "lag": 8,
+      "weight": 0.10618727778145591
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": 0.06316484863271894
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": -0.23991735867568362
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": 0.37456005332419756
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_ET_01_VAL",
+      "lag": 15,
+      "weight": 0.07510123744403581
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.06553036183557516
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": -0.3063247619441619
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": 0.1109393276670551
+    },
+    {
+      "target": "STN_EC_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.4142590367312896
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.2664556054771265
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": -0.0463078850831596
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.31785870652703085
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": -0.1147495657793993
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 0,
+      "weight": 0.051366004111429164
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": -0.1169027865347152
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.42877363375134586
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.20698891104483044
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.15827875798996122
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": 0.10955446909180498
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.1598891217289724
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": 0.09316667466925665
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.15735008267551118
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": -0.09365743433208033
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.07163202203835842
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 30,
+      "weight": -0.045558367654976374
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": 0.10094102077389806
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": 0.05847327932411008
+    },
+    {
+      "target": "STN_WT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": -0.04329951710071893
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.06145301603918823
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": 0.18916100143501868
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.050626514253394345
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.07791462634841993
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 3,
+      "weight": -0.07036707861835814
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": 0.12276580912574957
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.07996793702297224
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": -0.19644554734458813
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.28331818357631694
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 8,
+      "weight": -0.05453518316669662
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": -0.08923795322934087
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": 0.16928294862811677
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": 0.10633342025168216
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.37629415044867326
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 15,
+      "weight": -0.08780431033199854
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.3204957641993284
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": 0.22338566128187093
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.1329739585651762
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.11216597585724034
+    },
+    {
+      "target": "STN_IT_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": -0.1721922863094485
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": -0.19610797454948664
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 0,
+      "weight": 0.05392190615359442
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": -0.08701351576314795
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": 0.32514103523825555
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": -0.058162907424320384
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 0,
+      "weight": 0.11705759972786375
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 0,
+      "weight": 0.11682244018853478
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 0,
+      "weight": 0.13386273895536555
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.12478212904438928
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": -0.08075145061409052
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": -0.23323287452506877
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": -0.23833748838769156
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 3,
+      "weight": 0.08060061751550736
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 3,
+      "weight": 0.10556556210011417
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 3,
+      "weight": 0.0980097650148071
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": 0.22106505060279857
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": 0.2478448923543393
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 8,
+      "weight": 0.05333654922365579
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.24535210720492995
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 15,
+      "weight": 0.049914643801482396
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": -0.08352591802971496
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": 0.14550669522950213
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": 0.25098073949727173
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 15,
+      "weight": 0.04615877895378664
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.44668638156246543
+    },
+    {
+      "target": "STN_PF_01_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": -0.18844739076405062
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.4087750417874194
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": -0.06143589893970931
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.19078095753670224
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.1948938739613014
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_WT_03_VAL",
+      "lag": 0,
+      "weight": -0.04190139199029312
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_IT_04_VAL",
+      "lag": 0,
+      "weight": 0.04357110675277203
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.1138273226813544
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 3,
+      "weight": -0.07651785895604755
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": -0.16706880815494587
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.22272176760342774
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.07168166911379123
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": -0.26202386145590806
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.11970635112854823
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 15,
+      "weight": 0.04814420576665055
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": 0.34967341428190457
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": -0.0905831355315249
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.2085998030319653
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": -0.14606412154679205
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.35757565573032046
+    },
+    {
+      "target": "STN_WT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": 0.15666333744888336
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.17876268061682912
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.2607213963579788
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.8963074990250077
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": -0.30132370232613176
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.35183019826997547
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": -0.34331348231194453
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": 0.3746626598197956
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.2223557932009045
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": -0.10908731357030771
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.36589298963935474
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": -0.10143014751985473
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.24738922673226835
+    },
+    {
+      "target": "STN_IT_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": -0.3715127654955619
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": -0.11645475687494831
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 0,
+      "weight": 0.11344577229585585
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 0,
+      "weight": 0.10585674834757124
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 0,
+      "weight": 0.1051858597066343
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": -0.2944444209071164
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 3,
+      "weight": -0.06166601880037935
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.40232955970033435
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.3383709546998442
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 3,
+      "weight": 0.07555630860689398
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 3,
+      "weight": 0.08327106083009236
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 3,
+      "weight": 0.10886353737378346
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.06998427532860556
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 8,
+      "weight": 0.05804671225578038
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": -0.15442687446041053
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": -0.360160198959638
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 8,
+      "weight": 0.089387901061865
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 8,
+      "weight": 0.06693830210240816
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 8,
+      "weight": 0.052656279366181315
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.19543390139437025
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 15,
+      "weight": -0.06518527964944888
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.14407888479746883
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 15,
+      "weight": 0.05494754665207623
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 15,
+      "weight": 0.04794173430815514
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.11901846591257367
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": -0.05657501069632625
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.2392706491092427
+    },
+    {
+      "target": "STN_PF_02_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": 0.17989686860388748
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.27500857905357634
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 0,
+      "weight": -0.04507641737022768
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": 0.04774561804622346
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": 0.09196611684359549
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": -0.3305477755604345
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.19279904265773673
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.2993626816547528
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.07235734538199097
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.2121693888780607
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 8,
+      "weight": 0.04144820590099268
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": 0.1073366168016337
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": -0.4050448199760803
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": 0.25751312475823035
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": -0.11837415220117213
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": 0.31217603068542515
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": -0.07868683682048076
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.06661890381492885
+    },
+    {
+      "target": "STN_WT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.2797652113958627
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.18370659098625783
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": 0.07642225132980861
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.1048445453106867
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": -0.11645438119484929
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.21575032636369929
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.6063213217454577
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.13557986235231276
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": -0.17239458028815355
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": 0.20824071004942685
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.106679224371763
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.26312467122869565
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": 0.15825194806920095
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": 0.16708536141487784
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": -0.07611892079712998
+    },
+    {
+      "target": "STN_IT_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": -0.19540618499739962
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": -0.04490820346678684
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 0,
+      "weight": 0.05918213215047757
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 0,
+      "weight": 0.04074209572346377
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": -0.048181100705706796
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.1095650928898724
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.2936232763248616
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 0,
+      "weight": 0.11602265485880749
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 0,
+      "weight": 0.10166224775184833
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 0,
+      "weight": 0.1268437981305664
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": -0.18193452643154415
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": -0.04820818161458663
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": -0.045295923357453895
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.04673570936398981
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 3,
+      "weight": 0.07849063724665513
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 3,
+      "weight": 0.08775708040120189
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 3,
+      "weight": 0.09527305486608789
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 8,
+      "weight": 0.33866776942590493
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": 0.061464172269006946
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": 0.05815305403837298
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": -0.18227898789072688
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 8,
+      "weight": 0.06252579739676208
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 8,
+      "weight": 0.0636051785848059
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 8,
+      "weight": 0.0867274713069496
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": -0.03776294376374513
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.11658980374002872
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": -0.34142371494098206
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 15,
+      "weight": 0.04425509138782247
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": -0.13698842534987293
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": 0.22199214652141275
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": 0.15221654576301133
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 30,
+      "weight": 0.03763268758183351
+    },
+    {
+      "target": "STN_PF_03_VAL",
+      "source": "STN_PF_04_VAL",
+      "lag": 30,
+      "weight": 0.042759032277922215
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.31593265648590124
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_SQ_01_VAL",
+      "lag": 0,
+      "weight": -0.05927244376073256
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.09408741828838516
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.45466196157348693
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.1399701800637734
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.32321570758600726
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": -0.3754534294353124
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": -0.4283551281047256
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.13998705779209208
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": -0.07539372708423017
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": 0.13918499640493187
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": -0.16165564634754287
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": -0.139553204104101
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": 0.08410516978428362
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": 0.06576242980522684
+    },
+    {
+      "target": "STN_WT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": 0.1683488490305468
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.35166548272365333
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 0,
+      "weight": 0.12122670275193605
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.2625894979595314
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": -0.08859687150644967
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_WT_03_VAL",
+      "lag": 0,
+      "weight": 0.03582426633664126
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.1397702562749117
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": 0.1242812976726011
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.19177219686632935
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": 0.08440514754290303
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 8,
+      "weight": 0.04763886608512136
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": 0.08653288662789642
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 8,
+      "weight": 0.06062062141055481
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 8,
+      "weight": -0.03902720519758433
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 15,
+      "weight": 0.16238904512314545
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 15,
+      "weight": -0.07653743299784496
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": 0.03986233824433048
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.1654852761058231
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 30,
+      "weight": -0.22123906758972756
+    },
+    {
+      "target": "STN_IT_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": 0.16017405216620328
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 0,
+      "weight": 0.11612308010153578
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 0,
+      "weight": 0.050698297148255994
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 0,
+      "weight": -0.20752766506531256
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 0,
+      "weight": 0.07546168604615502
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 0,
+      "weight": 0.129654828089258
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 0,
+      "weight": 0.10055944332263979
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 0,
+      "weight": 0.12570788501978436
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_FV_01_VAL",
+      "lag": 3,
+      "weight": 0.17304698349150394
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 3,
+      "weight": -0.071180261576441
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 3,
+      "weight": 0.051262271879280445
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 3,
+      "weight": -0.117669445605404
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_PF_01_VAL",
+      "lag": 3,
+      "weight": 0.10144609773332494
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 3,
+      "weight": 0.10363924417512166
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_PF_03_VAL",
+      "lag": 3,
+      "weight": 0.08896033866475728
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_JT_01_VAL",
+      "lag": 8,
+      "weight": -0.05027512177418453
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 8,
+      "weight": -0.05954157892689107
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_PF_02_VAL",
+      "lag": 8,
+      "weight": 0.058079316132044104
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 15,
+      "weight": -0.09992522158886398
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 15,
+      "weight": -0.3982654403182625
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 15,
+      "weight": 0.31863223675049673
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EX_01_VAL",
+      "lag": 30,
+      "weight": -0.11745200266465981
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_JC_01_VAL",
+      "lag": 30,
+      "weight": 0.49575858225223424
+    },
+    {
+      "target": "STN_PF_04_VAL",
+      "source": "STN_EC_01_VAL",
+      "lag": 30,
+      "weight": -0.25725022857369867
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "STN_ET_01_VAL",
+      "drivers": [
+        "STN_EX_01_VAL",
+        "STN_IT_01_VAL",
+        "STN_IT_02_VAL",
+        "STN_IT_03_VAL",
+        "STN_IT_04_VAL"
+      ]
+    },
+    {
+      "driven": "STN_EX_01_VAL",
+      "drivers": [
+        "STN_EC_01_VAL",
+        "STN_ET_01_VAL"
+      ]
+    },
+    {
+      "driven": "STN_FV_01_VAL",
+      "drivers": [
+        "STN_JC_01_VAL",
+        "STN_SQ_01_VAL"
+      ]
+    },
+    {
+      "driven": "STN_IT_01_VAL",
+      "drivers": [
+        "STN_ET_01_VAL",
+        "STN_PF_01_VAL",
+        "STN_WT_01_VAL"
+      ]
+    },
+    {
+      "driven": "STN_IT_02_VAL",
+      "drivers": [
+        "STN_ET_01_VAL",
+        "STN_PF_02_VAL",
+        "STN_WT_02_VAL"
+      ]
+    },
+    {
+      "driven": "STN_IT_03_VAL",
+      "drivers": [
+        "STN_ET_01_VAL",
+        "STN_PF_03_VAL",
+        "STN_WT_03_VAL"
+      ]
+    },
+    {
+      "driven": "STN_IT_04_VAL",
+      "drivers": [
+        "STN_ET_01_VAL",
+        "STN_PF_04_VAL",
+        "STN_WT_04_VAL"
+      ]
+    },
+    {
+      "driven": "STN_JT_01_VAL",
+      "drivers": [
+        "STN_FV_01_VAL"
+      ]
+    },
+    {
+      "driven": "STN_SQ_01_VAL",
+      "drivers": [
+        "STN_JT_01_VAL",
+        "STN_WT_01_VAL",
+        "STN_WT_02_VAL",
+        "STN_WT_03_VAL",
+        "STN_WT_04_VAL"
+      ]
+    }
+  ],
+  "declared": 27,
+  "found": 4,
+  "invented": 98,
+  "no_ground_truth": false
+}

@@ -325,7 +325,7 @@ def _named(report: EvaluationReport, label: str) -> EvaluationReport:
 
 
 def render(results: Sequence[VerticalResult]) -> str:
-    """Render every report as a markdown table, in the shape PROGRESS.md uses."""
+    """Render every report as a markdown table."""
     header = (
         "| Corpus | Counted as | Alerts | Recall | FPs | FP/normal-hr | Precision | ECE |\n"
         "| --- | --- | --- | --- | --- | --- | --- | --- |"

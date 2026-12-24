@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Score a `GaussianBaseline` against every integrated real corpus and log the results.
 
-This is the script that turns a downloaded dataset into a number on the record. It exists so the
-numbers in `PROGRESS.md` can be re-created rather than trusted (Constitution §3.7): every run it
+This is the script that turns a downloaded dataset into a number on the record. Every run it
 performs is appended to ``eval_runs/log.jsonl`` stamped with the git commit and seed.
 
 Two protocols are run per corpus, because they answer different questions:
@@ -155,7 +154,7 @@ def run_prefix(name: str, manifest: dict[str, Any]) -> EvaluationReport | None:
 
 
 def render(reports: Sequence[EvaluationReport]) -> str:
-    """Render the reports as a markdown table, in the shape PROGRESS.md uses."""
+    """Render the reports as a markdown table."""
     header = (
         "| Corpus | Protocol | Recall | FPs | FP/normal-hr | Precision | Latency | ECE | Brier |\n"
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"

@@ -15,6 +15,7 @@ import numpy
 import pytest
 
 from phos.evaluation.baselines import (
+    DetectionCurve,
     detection_curve,
     joint_detector,
     marginal_detector,
@@ -31,11 +32,7 @@ from phos.evaluation.families.correlation_break import CorrelationBreakFamily, p
 # ------------------------------------------------------------------------------------------------
 
 
-def _curve(scores: list[float], abnormal: list[bool]) -> object:
-    from phos.evaluation.baselines import (
-        DetectionCurve,
-    )
-
+def _curve(scores: list[float], abnormal: list[bool]) -> DetectionCurve:
     return DetectionCurve(
         family="fixture",
         difficulty="easy",

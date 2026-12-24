@@ -1,0 +1,1765 @@
+{
+  "family": "power",
+  "seed": 774015,
+  "plant_id": "generation-774015",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    4,
+    8,
+    15
+  ],
+  "edges": [
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 0,
+      "weight": 0.23812854398931535
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": 0.08596912574144433
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 0,
+      "weight": 0.11717850546565925
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 1,
+      "weight": 0.13081526971813268
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 1,
+      "weight": -0.29661927656082365
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": 0.7792393876458812
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 4,
+      "weight": 0.12008434718745042
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": -0.30289501086423803
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 8,
+      "weight": 0.11872388869374896
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": -0.30421662456368914
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 15,
+      "weight": 0.11218382980873684
+    },
+    {
+      "target": "PWR_FV_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": -0.28922270944536727
+    },
+    {
+      "target": "PWR_JT_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": 0.5456138273925829
+    },
+    {
+      "target": "PWR_JT_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": 0.2668290397807976
+    },
+    {
+      "target": "PWR_JT_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 4,
+      "weight": 0.066067497294921
+    },
+    {
+      "target": "PWR_JT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": 0.09688710922940746
+    },
+    {
+      "target": "PWR_JT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": -0.07266431424914109
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": -3.6199609249305964
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 0,
+      "weight": 1.103828121099285
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": -1.6149372550426617
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": 5.8822628166855315
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 4,
+      "weight": -1.165280985910082
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": 1.0883470417614076
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 4,
+      "weight": 0.701025630349179
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": -2.1963647401082986
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 8,
+      "weight": 0.734712020550737
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 8,
+      "weight": 0.6767895164288447
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 15,
+      "weight": 1.2036739593206542
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 15,
+      "weight": 1.2658980706762053
+    },
+    {
+      "target": "PWR_SQ_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": -5.748028964675202
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": 0.1641301991597976
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": -0.027030990456969533
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 0,
+      "weight": 0.19286351470679158
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 0,
+      "weight": -0.0425801574626941
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 0,
+      "weight": 0.054092188030538564
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 0,
+      "weight": 0.08083434149552808
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 0,
+      "weight": -0.06035736836164208
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": 0.04248992954717806
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 1,
+      "weight": 0.04561670093448028
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 1,
+      "weight": -0.23938745427118724
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": -0.18869653539242115
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 1,
+      "weight": 0.24017526382812243
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 1,
+      "weight": 0.0402154260519859
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 4,
+      "weight": 0.04258814210125003
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 4,
+      "weight": 0.1696814329963974
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": 0.026288762381815586
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 4,
+      "weight": 0.06320343132041097
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 4,
+      "weight": 0.04601672756144212
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 4,
+      "weight": -0.06383367655482226
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 8,
+      "weight": 0.035507153704211786
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 8,
+      "weight": 0.1915446062491329
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": 0.07078460482054007
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 8,
+      "weight": 0.033220293113062
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 8,
+      "weight": -0.05365748537334169
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 15,
+      "weight": 0.24220479999452374
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": 0.12478604999795714
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 15,
+      "weight": 0.025919125320300496
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 15,
+      "weight": 0.07260231350022583
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 15,
+      "weight": -0.07984437930857365
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 15,
+      "weight": 0.03711301305938726
+    },
+    {
+      "target": "PWR_EX_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 15,
+      "weight": -0.03422426150760912
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": -0.07404102305589774
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 0,
+      "weight": 0.35545593578461043
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 0,
+      "weight": -0.10565609670508092
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 0,
+      "weight": -0.10105264354636552
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 0,
+      "weight": -0.11429016506942291
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 0,
+      "weight": -0.0662414874401998
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": 0.09386771070230071
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 1,
+      "weight": 0.2527270836246295
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": 0.14248952100821716
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 1,
+      "weight": 0.07265954514568229
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 1,
+      "weight": -0.07423965135593354
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 4,
+      "weight": 0.09868085903933907
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 4,
+      "weight": 0.05111730912022377
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 4,
+      "weight": 0.041375359580555535
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 8,
+      "weight": 0.03692746148603002
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 8,
+      "weight": 0.11905548443896158
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 8,
+      "weight": -0.0702186508944673
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 8,
+      "weight": 0.039692826265208946
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 8,
+      "weight": -0.052494307565813934
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 15,
+      "weight": 0.06578118271636679
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 15,
+      "weight": -0.04083880556232035
+    },
+    {
+      "target": "PWR_ET_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 15,
+      "weight": 0.03941141805251636
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": 0.23571462920089561
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 0,
+      "weight": 0.07868687087953202
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 0,
+      "weight": 0.072471243098177
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 0,
+      "weight": 0.08817946871914857
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 0,
+      "weight": 0.10553802747060904
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 0,
+      "weight": 0.12698807165908743
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": -0.07335600218712605
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 1,
+      "weight": 0.06585228946899298
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 1,
+      "weight": 0.14102738915528157
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 1,
+      "weight": -0.21677679499900165
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 1,
+      "weight": 0.1385405957478664
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 1,
+      "weight": -0.05613952610396285
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 1,
+      "weight": -0.057079164661998257
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 1,
+      "weight": 0.0884734733447491
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 1,
+      "weight": 0.10851414507031913
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 4,
+      "weight": -0.054931834859274956
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 4,
+      "weight": -0.17525204105980588
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 4,
+      "weight": 0.09165423599175146
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 4,
+      "weight": -0.07890445947149076
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 4,
+      "weight": 0.08018179963623615
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 4,
+      "weight": 0.10681661975261356
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 8,
+      "weight": -0.14443209209158442
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 8,
+      "weight": 0.09916775892723145
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 8,
+      "weight": -0.10158803386164672
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 8,
+      "weight": 0.08644206864790545
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 8,
+      "weight": 0.09524765181183133
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 15,
+      "weight": -0.05887141636801793
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 15,
+      "weight": -0.24998207634718478
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 15,
+      "weight": 0.05696150564929471
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 15,
+      "weight": 0.10598259475453228
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 15,
+      "weight": -0.47197636412274463
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 15,
+      "weight": -0.048822418236819036
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 15,
+      "weight": 0.11580500417753345
+    },
+    {
+      "target": "PWR_JC_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 15,
+      "weight": 0.11402869218794254
+    },
+    {
+      "target": "PWR_EC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 0,
+      "weight": 2.0689680852885663
+    },
+    {
+      "target": "PWR_EC_101_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 1,
+      "weight": 0.8969014790368423
+    },
+    {
+      "target": "PWR_EC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 4,
+      "weight": -0.2184759799869789
+    },
+    {
+      "target": "PWR_EC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 8,
+      "weight": -0.4693058308454219
+    },
+    {
+      "target": "PWR_EC_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 15,
+      "weight": -0.8284570100174848
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": 0.2109318380702753
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": -0.1402156169863461
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 0,
+      "weight": 0.06722410863660472
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 0,
+      "weight": -0.04864027132666282
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 0,
+      "weight": 0.33434367976167534
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 0,
+      "weight": 0.18725293064628207
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 0,
+      "weight": 0.14759295643702883
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": 0.08836635548716844
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 1,
+      "weight": 0.05650665338135115
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": -0.22393527144993197
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 1,
+      "weight": 0.05697364102659727
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 1,
+      "weight": 0.07225496123298308
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 1,
+      "weight": 0.03911522298403214
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 4,
+      "weight": 0.03485438249338439
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": 0.13510633255023544
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 4,
+      "weight": -0.055021922279218635
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 8,
+      "weight": 0.05244090812656077
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": 0.07562811769763438
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 8,
+      "weight": -0.037414066117920114
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": 0.06138873114366777
+    },
+    {
+      "target": "PWR_WT_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 15,
+      "weight": -0.03648759500454552
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": -0.05338656498467531
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 0,
+      "weight": -0.06383046575626986
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 0,
+      "weight": 0.047246111857681024
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 0,
+      "weight": 0.3034598333269555
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 0,
+      "weight": 0.14702360455419802
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 0,
+      "weight": 0.22177456666381024
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": -0.03358960677198352
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 1,
+      "weight": 0.08498851148204704
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 1,
+      "weight": 0.04732049748761003
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 1,
+      "weight": 0.10419020166869929
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": 0.07710607950224597
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 4,
+      "weight": 0.03799759811334021
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 4,
+      "weight": 0.03661735175340579
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 8,
+      "weight": 0.03532262020489896
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 15,
+      "weight": 0.038162479630648664
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": -0.07804036854362062
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 15,
+      "weight": -0.05762781936734648
+    },
+    {
+      "target": "PWR_IT_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 15,
+      "weight": 0.03578131531479713
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": 0.3134149408113101
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 0,
+      "weight": 0.12255039449596235
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": -0.0823724111573592
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 0,
+      "weight": -0.09734212716861854
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 0,
+      "weight": -0.18249932225705523
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 0,
+      "weight": 0.4589015642156507
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 0,
+      "weight": -0.500132462970547
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 0,
+      "weight": 0.23030112693142
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 0,
+      "weight": -0.2996431402038884
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_PF_201_VAL",
+      "lag": 0,
+      "weight": 0.10737742749916755
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": 0.2823420155839018
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 1,
+      "weight": -0.06717275884241389
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 1,
+      "weight": -0.1355023004824375
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": -0.5272101822212324
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 1,
+      "weight": 0.23012480600221988
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 1,
+      "weight": 0.4254609195986217
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 1,
+      "weight": -0.3880909965746489
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 1,
+      "weight": -0.21652047316822182
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_PF_201_VAL",
+      "lag": 1,
+      "weight": 0.08083147095693327
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 4,
+      "weight": 0.1787303766302505
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 4,
+      "weight": -0.28683170491916904
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": 0.11336180340797668
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 4,
+      "weight": 0.19742478935523833
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 4,
+      "weight": 0.34887610637418054
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 4,
+      "weight": -0.48672058996911727
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 4,
+      "weight": 0.17938941702976394
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 4,
+      "weight": -0.2694809686024969
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 8,
+      "weight": 0.2322063082215954
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 8,
+      "weight": -0.18494169936078778
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 8,
+      "weight": -0.12049818186644086
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": 0.19829662881773436
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 8,
+      "weight": -0.06682958968445821
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 8,
+      "weight": 0.29332932919597804
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 8,
+      "weight": -0.4870642314097937
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 8,
+      "weight": 0.07776852506504585
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 8,
+      "weight": -0.19764877731887662
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 15,
+      "weight": 0.07728956771806392
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 15,
+      "weight": 0.11685956438603176
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": 0.3225498080278354
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 15,
+      "weight": -0.17760468664098916
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 15,
+      "weight": 0.07668538488507672
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 15,
+      "weight": -0.28982819729093473
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 15,
+      "weight": 0.07941157584270762
+    },
+    {
+      "target": "PWR_PF_101_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 15,
+      "weight": -0.08054882124034794
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": 0.16761801574355079
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 0,
+      "weight": -0.0337435139474009
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": -0.08299484499159297
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 0,
+      "weight": 0.05278046776613274
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 0,
+      "weight": 0.3326878407632691
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 0,
+      "weight": 0.2893701912607642
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 0,
+      "weight": 0.1374441396609844
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 1,
+      "weight": -0.04417701704182314
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 1,
+      "weight": 0.03826937152693774
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 1,
+      "weight": 0.04320611258401621
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": -0.08870313155359799
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 1,
+      "weight": 0.09022772942541946
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 1,
+      "weight": 0.03981373240465427
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 4,
+      "weight": -0.040616853937576816
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 4,
+      "weight": 0.04353543862120415
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 4,
+      "weight": -0.04984703408398189
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 8,
+      "weight": 0.03365174282515967
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": 0.07536784764071093
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 8,
+      "weight": -0.043946822143943125
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 15,
+      "weight": 0.03978192594962847
+    },
+    {
+      "target": "PWR_WT_201_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 15,
+      "weight": 0.0385588140904768
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": -0.0629164419206801
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 0,
+      "weight": -0.05331574959647185
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 0,
+      "weight": 0.23162503820368052
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 0,
+      "weight": 0.36132791097374456
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 0,
+      "weight": 0.12099131152568529
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": 0.04182360904229962
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 1,
+      "weight": 0.03793601430409055
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 1,
+      "weight": 0.04411605290705475
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 1,
+      "weight": 0.13230340783733388
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 4,
+      "weight": -0.03706169423981576
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 4,
+      "weight": 0.03933981765268905
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 4,
+      "weight": 0.06196029713775837
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 8,
+      "weight": 0.03699211661296586
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 15,
+      "weight": 0.05460067690700555
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": -0.042743125542522395
+    },
+    {
+      "target": "PWR_IT_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 15,
+      "weight": 0.04057123999102458
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 0,
+      "weight": 0.6515461581384945
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 0,
+      "weight": 0.09660221641985263
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 0,
+      "weight": -0.3367505137386879
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_EX_101_VAL",
+      "lag": 0,
+      "weight": -0.5289382382713158
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 0,
+      "weight": 0.12587149042984788
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 0,
+      "weight": 0.23970896328343966
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 0,
+      "weight": -0.47253538458682615
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_PF_101_VAL",
+      "lag": 0,
+      "weight": 0.10018518687272075
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 0,
+      "weight": 0.26899088440846636
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 0,
+      "weight": -0.18792111745909135
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 1,
+      "weight": 0.2668380034680455
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 1,
+      "weight": 0.11675612038406075
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_ET_101_VAL",
+      "lag": 1,
+      "weight": -0.21167798776071148
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 1,
+      "weight": -0.8808619411013932
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 1,
+      "weight": 0.3216159890373423
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 1,
+      "weight": 0.242590698993692
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 1,
+      "weight": -0.46151198556080214
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 1,
+      "weight": 0.16312224738951905
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 1,
+      "weight": -0.2530687686066604
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 4,
+      "weight": 0.11768476118478394
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 4,
+      "weight": 0.35229569224984825
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 4,
+      "weight": -0.10360918969944471
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 4,
+      "weight": 0.32414648474546026
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 4,
+      "weight": -0.5945450221059131
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 4,
+      "weight": 0.10739212123088432
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 4,
+      "weight": -0.22660557747333937
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 8,
+      "weight": 0.10203166683513844
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_SQ_101_VAL",
+      "lag": 8,
+      "weight": 0.16111688685622894
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 8,
+      "weight": 0.10498911869004936
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 8,
+      "weight": 0.1184359682902232
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 8,
+      "weight": -0.2949888637715607
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_201_VAL",
+      "lag": 8,
+      "weight": 0.1190252191877129
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 8,
+      "weight": -0.22464733494029926
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_FV_101_VAL",
+      "lag": 15,
+      "weight": 0.1590295098774403
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JT_101_VAL",
+      "lag": 15,
+      "weight": -0.11024476011017786
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_JC_101_VAL",
+      "lag": 15,
+      "weight": 0.42612336769946485
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_EC_101_VAL",
+      "lag": 15,
+      "weight": -0.1953383799929945
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_WT_101_VAL",
+      "lag": 15,
+      "weight": 0.16822420209956868
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_101_VAL",
+      "lag": 15,
+      "weight": -0.2872934291778609
+    },
+    {
+      "target": "PWR_PF_201_VAL",
+      "source": "PWR_IT_201_VAL",
+      "lag": 15,
+      "weight": -0.09238559267030064
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "PWR_ET_101_VAL",
+      "drivers": [
+        "PWR_EX_101_VAL",
+        "PWR_IT_101_VAL",
+        "PWR_IT_201_VAL"
+      ]
+    },
+    {
+      "driven": "PWR_EX_101_VAL",
+      "drivers": [
+        "PWR_EC_101_VAL",
+        "PWR_ET_101_VAL"
+      ]
+    },
+    {
+      "driven": "PWR_FV_101_VAL",
+      "drivers": [
+        "PWR_JC_101_VAL",
+        "PWR_SQ_101_VAL"
+      ]
+    },
+    {
+      "driven": "PWR_IT_101_VAL",
+      "drivers": [
+        "PWR_ET_101_VAL",
+        "PWR_PF_101_VAL",
+        "PWR_WT_101_VAL"
+      ]
+    },
+    {
+      "driven": "PWR_IT_201_VAL",
+      "drivers": [
+        "PWR_ET_101_VAL",
+        "PWR_PF_201_VAL",
+        "PWR_WT_201_VAL"
+      ]
+    },
+    {
+      "driven": "PWR_JT_101_VAL",
+      "drivers": [
+        "PWR_FV_101_VAL"
+      ]
+    },
+    {
+      "driven": "PWR_SQ_101_VAL",
+      "drivers": [
+        "PWR_JT_101_VAL",
+        "PWR_WT_101_VAL",
+        "PWR_WT_201_VAL"
+      ]
+    }
+  ],
+  "declared": 17,
+  "found": 12,
+  "invented": 82,
+  "no_ground_truth": false
+}

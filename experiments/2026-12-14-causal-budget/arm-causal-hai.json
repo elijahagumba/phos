@@ -1,0 +1,33 @@
+{
+  "arm": "causal",
+  "corpus": "hai-23.05",
+  "development_only": true,
+  "status": "blocked",
+  "reason": "No training shift has 8 events, so there is no threshold prior.",
+  "training_files": [
+    {
+      "file": "hai-train1.csv",
+      "events": 36,
+      "busiest_shift": 6,
+      "shifts_with_eight": 0
+    },
+    {
+      "file": "hai-train2.csv",
+      "events": 19,
+      "busiest_shift": 4,
+      "shifts_with_eight": 0
+    },
+    {
+      "file": "hai-train3.csv",
+      "events": 7,
+      "busiest_shift": 4,
+      "shifts_with_eight": 0
+    },
+    {
+      "file": "hai-train4.csv",
+      "events": 15,
+      "busiest_shift": 4,
+      "shifts_with_eight": 0
+    }
+  ]
+}

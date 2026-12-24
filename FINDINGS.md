@@ -242,7 +242,7 @@ a caveat. The third column is the list of what PHOS needs from the world.
 
 | | Limit | Why | What would lift it |
 |---|---|---|---|
-| **L1** | Atlas has not been compared with a *deep* baseline | Classical multivariate opponents are now scored (PCA Q-statistic, windowed Mahalanobis, Isolation Forest, k-NN distance): on HAI 23.05 the champion's 36/52 beats 20 / 18 / 4 / 14, and on HAIEnd combined 48/52 beats 20 / 11 / 3 / 10, development only (`experiments/2026-12-08-modern-baselines/RESULTS.md`). The only *deep* opponents still absent are USAD, TranAD, GDN and the Anomaly Transformer. The simple ESORICS 2022 rules remain verified copies (ADR 0089, ADR 0090) | Run one current deep ICS detector on the same corpora at the same budget |
+| **L1** | On HAI 23.05 the four deep baselines catch fewer attacks than the champion | Classical opponents remain 20 / 18 / 4 / 14 against 36/52 (`experiments/2026-12-08-modern-baselines/RESULTS.md`). USAD, TranAD, GDN and the Anomaly Transformer catch 9, 6, 13 and 9 of 52 at the same 8-per-shift keep. Development only. Section 17. The ESORICS 2022 rules remain verified copies (ADR 0089, ADR 0090) | A held-out corpus, or a plant where one of them beats 36/52 at that budget |
 | **L2** | No corpus establishes the joint-modelling advantage | Every corpus whose abnormal periods are labelled also moves the readings' own ranges, so a per-signal detector could have done it | A corpus, or a construction, where the marginals hold and only the dependence moves. Partly built: ADR 0489 |
 | **L3** | Cannot tell an attacker from legitimate maintenance without work-order evidence | Both leave the same evidence on the wire and in the process. Only priors separate them | A CMMS export aligned to a capture |
 | **L4** | Cannot claim operational usefulness from synthetic data | It is our model, our adversary and our maintenance practice. A system cannot be validated against its own assumptions | Real plant data, or an operator running it |
@@ -522,7 +522,8 @@ version of it contributes nothing.
 - Erba and Tippenhauer. *No Need to Know Physics.* arXiv:2012.03586. The counter-argument: several
   published process detectors do not survive a sensor spoof built to keep the statistic they
   actually use inside its normal range. A law claim that has not been shown to break under that
-  construction has not answered this paper.
+  construction has not answered this paper. The catch rate of this champion under that
+  construction is section 11. Development only. It does not answer the paper for a law.
 - Kim, Choi, Choi, Lee, and Yoon. *Towards a Rigorous Evaluation of Time-Series Anomaly
   Detection.* AAAI 2022. Point-adjusted F1 lets an untrained score look like a result. PHOS
   reached the same conclusion on its own numbers. The diagnosis is not a PHOS finding. What this
@@ -578,7 +579,8 @@ prediction of that column, clipped to the training range. The champion's peak sc
 column fell from 0.70 to under 10^-15. The cooling law's absolute error, divided by the
 training 0.9999 quantile of that error, peaked at 0.60 before the spoof and 0.55 after. Both
 sit inside the training tail. The full alert path, which also detrends, was not re-run on the
-spoof. On the real attacks that path peaked at 0.61 and raised no alert.
+spoof. On the real attacks that path peaked at 0.61 and raised no alert. The alert-budget catch
+rate of the same kind of spoof, on the labelled attacks, is section 11.
 
 On a synthetic plant built so the command really does equal the setpoint inside a
 temperature band, the same spoof keeps the logged triple inside the law (error 0) and keeps the
@@ -595,7 +597,45 @@ Full write-ups: `experiments/2026-12-09-cooling-loop/RESULTS.md`,
 `experiments/2026-12-09-documented-loops/RESULTS.md`,
 `experiments/2026-12-09-consistent-spoof/RESULTS.md`.
 
-## 11. Where the evidence lives
+## 11. A consistent spoof barely moves the catch rate, and a roughness term does not earn its alerts
+
+**Refuted as a substantial cut, and refuted as a recovery at the same alert count. Development
+only.** HAI 23.05 and HAIEnd 23.05 are seen. Kelmarsh here is the development half, 2018 training
+and 2019-2022 scoring. Nothing in this section is held out.
+
+Scored 10 December 2026, at 8 alerts per 8-hour shift. The control reproduced the published rows
+before any other arm was trusted: HAI **36/52**, 73 alerts, 33 quiet; HAIEnd **48/52**, 73 alerts,
+17 quiet.
+
+The spoof replaces, inside each labelled attack only, the columns whose level actually moved.
+The replacement is the champion's own prediction of that column, clipped to the training range.
+Columns were chosen from the data, not from the attack's name. On HAI the catch falls from
+**36/52 to 33/52** (72 alerts, 35 quiet). On HAIEnd it falls from **48/52 to 47/52** (73 alerts,
+19 quiet). The prediction written before the labels were opened was 12/52 and 20/52. A range-only
+detector on the same spoofed recordings catches **1/52** and **4/52**, so the catches that remain
+are not range violations.
+
+On HAI the spoof removes four attacks the champion had caught (`hai-test1` 05 and 08, `hai-test2`
+17 and 32) and the budget then catches one the champion had missed (`hai-test2` 29). Three of
+those four stay hidden after a per-signal roughness term is added. The term, the lag-1
+autocorrelation of each signal's first difference over a declared 60-sample window, fused by
+taking the larger score at each sample, reaches **40/52** on the spoofed HAI recording at **78
+alerts**. The bar was 36/52 at no more than 73 alerts. On the unmodified recording the same term
+catches **37/52** at 78 alerts and 37 quiet, against 73 and 33. On Kelmarsh 2019-2022 it raises
+the champion's **74** alerts to **92**. The held-back 2023-2024 score of 29 was not reopened.
+2016 and 2017 are not on disk; the published development row trains on 2018, which is what this
+arm did, and the champion's 74 matches section 2.
+
+The noise follow-up was not run. Both kill bars on the term fired: the spoofed catch was not
+recovered at the control's alert count, and the term adds alerts on a real plant.
+
+The spoof edits the log after the fact. A live attacker has to inject values a PLC will act on.
+This construction is easier for the attacker than that.
+
+Full write-up: `experiments/2026-12-10-adaptive-spoof/RESULTS.md`. Where those 72 alerts sit
+is section 13.
+
+## 12. Where the evidence lives
 
 - `eval_runs/` — every measurement, by corpus and lane.
 - `experiments/` — one folder per experiment: its declaration, its code, its result.
@@ -605,3 +645,321 @@ Full write-ups: `experiments/2026-12-09-cooling-loop/RESULTS.md`,
   8 December 2026 and remain in git history: in the lab at tag `pre-reset-2026-12-main`, and
   in the public repository at the last export before that date. Nothing was erased, including
   every one summarised above.
+
+## 13. After the spoof, half the surviving catches are the budget reordering
+
+**Development only.** HAI 23.05 is seen. Scored 11 December 2026 by re-emitting the 10 December
+arms through the same loader and the same moved-column rule. The control reproduced **36/52**,
+73 alerts, 33 quiet. The spoof reproduced **33/52**, 72 alerts, 35 quiet.
+
+Of those 72 alerts, **50** were also kept by the control and sit on a column the moved-column
+rule left alone, **0** were also kept by the control and sit on a replaced column, and **22**
+were not kept by the control. The prediction written first was 40, 24 and 8. Every alert
+assigned. 33 of the 50 untouched alerts are quiet, and 2 of the 22 budget alerts are quiet.
+Of the 22, 10 sit on a replaced column and 10 sit on an untouched column inside an attack.
+That split was counted from the same lists after the three totals, and it is not a fourth
+category.
+
+Of the 33 catches, 16 contain only an untouched-column alert, 16 contain only a budget-moved
+alert, and `hai-test1#14` contains one of each. The four attacks the spoof removes
+(`hai-test1` 05 and 08, `hai-test2` 17 and 32) have no kept alert inside them. The one it gains,
+`hai-test2` 29, is a single budget-moved alert.
+
+Redundancy is real for 16 of the 33 catches. It is not the explanation of the other 16. Of
+those 16, 7 are budget alerts that do sit on a replaced column, 8 are budget alerts on an
+untouched column, and `hai-test2#33` is both. The gained attack, `hai-test2` 29, is one of
+the 8.
+
+Evidence: `experiments/2026-12-11-spoof-attribution/RESULTS.md`.
+
+## 14. Iterating the spoof does not reach a fixed point, and the catch stays 33 of 52
+
+**Development only.** HAI 23.05 is seen. The control reproduced **36/52**, 73 alerts, 33
+quiet. Eight sweeps of substituting the champion's own prediction into the moved columns,
+clipped to the training range on every sweep, did not meet the declared tolerance of 0.001
+robust standard deviations. There is no fixed point. The recording after those eight sweeps
+is still caught **33/52**, at 73 alerts and 36 quiet. The prediction was 19 of 52.
+
+Both kills declared for this experiment fired: the iteration did not converge, and the
+catch did not fall below the one-pass 33. The plan gate on the alert count passed, because
+73 is not more than 73.
+
+The mean residual on the replaced block stayed on the order of 1e11 robust standard
+deviations. 28 of 86 columns have a training scale on the floor of 1e-12, and a real
+column with a normal scale, `P3_PIT01`, still moved by hundreds of standard deviations on
+the second sweep. The values are clipped, so they are not unbounded. They are not stable.
+
+A range-only detector on the same recording catches 1/52. The 33 are not range violations.
+Relative to the one-pass spoof, `hai-test1` 02 and 03 are lost and `hai-test1` 08 and
+`hai-test2` 15 are gained.
+
+Evidence: `experiments/2026-12-12-fixed-point-spoof/RESULTS.md`.
+
+## 15. Four columns do everything the one-pass spoof does
+
+**Development only.** HAI 23.05 is seen. The full one-pass spoof reproduced **33/52**
+at 72 alerts and 35 quiet. Restricting that same replacement to the k moved columns
+with the largest robust level shift, at the same 72 alerts:
+
+| k | caught |
+|---|---:|
+| 1 | 35/52 |
+| 2 | 34/52 |
+| 4 | 33/52 |
+| 8 | 33/52 |
+| 16 | 33/52 |
+| all | 33/52 |
+
+The prediction was 36, 35, 34, 33, 33, 33. One column costs one attack. Four columns
+reach the full spoof, and the full spoof only ever cost three attacks against the
+champion's 36/52 at 73 alerts. The fixed-point iteration did not converge, so this
+curve is the one-pass replacement, not a mutually consistent one.
+
+Evidence: `experiments/2026-12-13-spoof-cost/RESULTS.md`.
+
+## 16. A causal budget has no training threshold, because no shift has 8 events
+
+**Development only.** HAI 23.05 is seen. The declared prior is the median, over training
+shifts, of the 8th-highest event score. No training shift has 8 events. The busiest is
+`hai-train1` with 6 events in one shift (36 events in that file). The other files peak at
+4, 4 and 4, with 19, 7 and 15 events. The causal arm was not scored. The prediction of 34
+of 52 at 68 alerts was not measured. Samples per second, resident memory and
+sample-to-alert latency were not measured, because they belong to the test pass this kill
+skips.
+
+Evidence: `experiments/2026-12-14-causal-budget/RESULTS.md`.
+
+## 17. Four deep models catch fewer HAI attacks than the champion
+
+**Development only.** HAI 23.05 is seen. The control reproduced **36/52**, 73 alerts, 33
+quiet. At the same 8-alerts-per-shift keep:
+
+| model | caught | quiet kept |
+|---|---:|---:|
+| USAD | 9/52 | 31 |
+| TranAD | 6/52 | 12 |
+| GDN | 13/52 | 39 |
+| Anomaly Transformer | 9/52 | 50 |
+
+The prediction was 22, 17, 28 and 12. USAD ran all 70 epochs. TranAD's validation loss
+rose on epoch 3, so the kept fit is epoch 2. GDN and the Anomaly Transformer are the
+first run. USAD and TranAD are a second run: the first died in backward because an
+optimizer step rewrote a weight the other loss still needed, and they were scored only
+after that graph was split. The sizes were not reduced. `arms_scored` is 4.
+
+Evidence: `experiments/2026-12-11-deep-baselines/RESULTS.md`.
+
+## 18. On practice plants the champion catches 11 of 14 tamper windows, and 5 of those are the wrong signal
+
+**Development only.** The prediction was wrong. It said at least 12 of 15.
+The published development pool has 14 plants. At 8 alerts per 8-hour shift
+the frozen champion caught **11/14** tamper windows, **13/14** sensor faults,
+and **6/28** scheduled normal events, at 102 alerts, 7.29 per shift. The
+range-and-rate checker caught **6/14**, **13/14** and **3/28**, at 73 alerts,
+5.21 per shift. Three-way accuracy is **not available** on both arms.
+Neither arm names a fault or a tamper.
+
+Read afterwards, 5 of the champion's 11 tamper catches are an alert on a
+different signal, so on the tampered signal the count is 6/14. The checker
+is 3/14 on the tampered signal. The three windows with no champion alert are
+a replay of a thermal flow, a replay of a hybrid level, and a freeze of a
+batch phase. The command took 17.58 seconds.
+
+Evidence: `experiments/2026-12-19-scoreboard-baseline/RESULTS.md`.
+
+## 19. On 100 practice windows the champion's tamper rate is 80 of 100, interval 0.72 to 0.88
+
+**Development only.** Three predictions were wrong. The checker caught 17 of
+25 slow drifts, not at least 18, and 13 of 25 replays, not at most 12. The
+champion's false alerts per normal shift were 1.40, not between 2 and 10.
+
+The claim held. At 8 alerts per 8-hour shift the champion caught **80/100**
+tamper windows and the checker **49/100**. The gap is 31. The champion's
+bootstrap 95% interval is **0.72 to 0.88**, width 0.16. Faults were 93/100
+and 85/100. Three-way accuracy is **not available** on both arms. No shift
+was free of both a fault and a tamper, so the false-alert rate uses time
+outside those windows: 62 alerts in 1,276,891 seconds for the champion
+(1.40 per 8 hours of that time) and 15 alerts for the checker (0.34). The
+normal column is scheduled operating events, 60/294 and 35/294, not that
+rate. The champion missed 20 windows, 10 of them thermal, and no slow drift.
+The run took 104 seconds.
+
+Evidence: `experiments/2026-12-16-scoreboard-v1/RESULTS.md`.
+
+## 20. The champion's regression keeps 1,939 of 2,961 declared drivers, and invents 19,104 edges
+
+**Development only.** The invention bound was the wrong size. It said at
+least one invented edge for every two links found. The count is 19,104
+invented against 1,939 found, 9.9 to 1.
+
+On the 100 practice plants the frozen champion's kept edges include **1,939
+of 2,961** declared driver links, 65%. Every plant had couplings. Twenty
+plants are under half on their own. The lowest is thermal seed 772008, 2 of
+22. Power is the weakest family, 204 of 395. The cutoff was fixed before the
+weights were read. `consistency.py` was not modified. The run took 84.87
+seconds.
+
+Evidence: `experiments/2026-12-18-relationship-map/RESULTS.md`.
+
+## 21. A worse map does not go with a missed tamper window
+
+**Development only.** There is no relationship. On the 100 practice plants
+the Spearman correlation between map recall and the champion's tamper catch
+is **0.020**, interval **-0.161 to 0.196**. The invented-edge ratio against
+the catch is **0.030**, interval **-0.161 to 0.212**. Mean recall is 0.665
+on caught plants and 0.662 on missed plants. Power has the lowest mean
+recall, 0.566, and no misses. Thermal has mean recall 0.619 and 10 misses.
+Of the 20 misses, 18 still have a correct edge for a tampered signal. The
+two that do not are a thermal flow replay on seed 772006 and a thermal flow
+freeze on seed 772013.
+
+Evidence: `experiments/2026-12-21-map-vs-misses/RESULTS.md`.
+
+## 22. No declared prune brings the map to one invented edge per link found
+
+**Development only.** The prediction that stability would keep at least 60%
+of declared links was wrong. Stability found **1,264 of 2,961**, 42.7%, and
+invented 8,596, ratio **6.80**. Strongest lag left the map at 1,939 found
+and 19,104 invented, ratio 9.85. Significance found **1,223 of 2,961**,
+41.3%, and invented 10,067, ratio 8.23. The bar was ratio at most 1 and
+recall at least 0.60. No arm cleared. The graphs beside the originals are
+the significance arm, the last arm tried.
+
+Evidence: `experiments/2026-12-21-prune-map/RESULTS.md`.
+
+## 23. Seven thermal misses stayed under the loop threshold, two scored 0, and one lost the budget
+
+**Development only.** Nothing was fixed. On the ten thermal tamper windows
+the champion missed, nine have a peak loop score below 1 on every tampered
+signal. Seven of those also have every spec neighbour below 1. On 772004
+and 772018 the detrended loop score stayed at 0, and the undetrended
+residual was already about 1e11 on the faulted run before the tamper. On
+772020 the swap drove the loop score above 7 and five events started
+inside the window, but eight stronger alerts from the same shift were kept
+outside it. The predictions held: at least 6 quiet windows, and at least 2
+swaps with both signals below 1. The cause of the two huge residuals is
+section 24.
+
+Evidence: `experiments/2026-12-21-thermal-misses/RESULTS.md`.
+
+## 24. Still channels with a tiny training spread explode 464 residuals, and hop links still leave a noisy map
+
+**Development only.** Two predictions were wrong. One of 16 under-threshold
+misses is `large but under-scored`, not at least half. `conditioned` caught
+43 of 50 CHECK windows against 40, and spent 350 alerts against 337.
+
+On thermal 772004 the swapped valves peak at 2.46e11 and 2.31e11. On
+thermal 772018 the replayed flow peaks at 5.18e11. Both quiet fits keep
+still channels live because a two-dimensional standard deviation near
+1e-12 is above 0. A sensor fault on that channel is then divided by the
+tiny spread, and every loop residual that used the channel explodes. The
+hour detrend then leaves a score of 0. Across the 100 plants, 464 signals
+on 18 plants have an exploded residual under the declared threshold.
+
+Leaving still channels out of the live set, with the floor 1e-6 chosen on
+FIT, catches 83 of 100 at 700 alerts, against the champion's 80 of 100 at
+679. CHECK was scored once. The extra catches are not a gain at equal
+alert count.
+
+A hop re-score of the 18 December maps found 2,345 of 2,961 declared
+links. Invented edges stayed 19,104, 8.15 per link found. The noise
+conclusion in section 20 still holds. Of 16 under-threshold misses, 15
+are `small in noise`. The control reproduced 80 of 100 and 679 alerts.
+
+Evidence: `experiments/2026-12-20-diagnosis/RESULTS.md`.
+
+## 25. Quieter alerts cut CHECK false alarms from 1.70 to 0.65 and lost 4 power tampers
+
+**Development only.** The quieter arm is a measured trade-off. On CHECK,
+false alerts per normal shift fell from **1.70** on `conditioned` to
+**0.65**, at a cost of **4** tamper windows, all power plants: 774002,
+774010, 774014 and 774018. Persistence delays alarms on fast scans.
+Power scans are 1 to 10 seconds. A 30 second persistence is 10 samples
+on a 3 second scan, and one sample on a 79 second scan. Two CHECK bars
+missed: false alerts per normal shift at most 0.5, and tamper windows
+lost at most 2. The scheduled-hit ratio was 0.41, inside 0.5.
+
+No quieter idea met the three FIT bars. The base is `conditioned`. On
+FIT it caught 40 of 50 at 350 alerts, with 0.98 false alerts per normal
+shift and 24 scheduled-event hits. Persistence of 60 seconds reached
+0.47 false alerts per normal shift and lost 4 FIT tampers. Merging
+alone left 0.89 and lost none. Treating a declared operation as context
+cut scheduled hits from 24 to 0, lost 5 tampers, and left 0.94 false
+alerts per normal shift. Of 21 FIT false alerts, 1 sat inside a
+scheduled window.
+
+The best FIT arm, 30 seconds of persistence plus a 30 second merge,
+caught 38 of 50 on FIT at 0.56 false alerts per normal shift, scheduled
+ratio 0.88, and 2 tamper windows lost. CHECK was scored once. The
+control reproduced 43 of 50, 350 alerts, 222 quiet. The chosen arm
+caught **39 of 50** at 300 alerts. The prediction that scheduled
+context would be the first idea to meet the FIT bars was wrong.
+
+Evidence: `experiments/2026-12-21-quieter/RESULTS.md`.
+
+## 26. Three-way labels on CHECK named every caught event tampering, accuracy 0.401
+
+**Development only.** Two predictions were wrong. CHECK three-way
+accuracy of `conditioned-three-way` is **0.401**, not at least 0.60.
+The accuracy intervals overlap: 0.348 to 0.455 against the baseline's
+0.401 to 0.508. `intervals_separated` is 0. Tampers labelled fault or
+routine: **0**. That 0 is not evidence: the arm named every caught
+event tampering. Section 27 records why.
+
+The baseline's CHECK accuracy is 0.455, inside 0.25 to 0.55, and it
+labelled 106 of 128 caught tampers as fault. The new arm named all 319
+CHECK caught events tampering, so accuracy equals the tamper share,
+128 of 319. The rules fell short on FIT: accuracy 0.394 against a
+baseline of 0.473. The path used was a logistic regression trained on
+FIT, threshold 0.85. A threshold that lifted FIT accuracy labelled
+tampers as fault. The control reproduced 43 of 50 CHECK tamper
+windows, 350 alerts, 222 quiet. Labelling did not change the alerts.
+
+On these plants a labelled fault is an instrument lie the process does
+not follow, so the contradiction test that catches tampering also
+catches the fault.
+
+Evidence: `experiments/2026-12-22-three-way/RESULTS.md`.
+
+## 27. On these plants a caught event was labelled tampering every time, so the safety count of 0 is not evidence
+
+**Development only.** On the CHECK half of the 100 practice plants,
+`conditioned-three-way` labelled every one of 319 caught events as
+tampering. The safety count of tampers labelled fault or routine is
+**0**. That 0 is not evidence that Atlas can tell tampering from a
+fault. The new arm never named a fault, so it could not name a tamper
+as a fault.
+
+The cause is the generator. Every labelled fault on these plants is an
+instrument fault: the reported value is wrong and the process does not
+follow. A process fault, where the physical plant really changes and
+the sensors report it truthfully, is not in the pool. Instrument faults
+and tampering are both wrong readings. Calling every caught event
+tampering keeps the safety count at 0 and says nothing about a plant
+that has actually broken.
+
+Evidence: `experiments/2026-12-22-three-way/RESULTS.md`.
+
+## 28. Propagation on scoreboard v2 scored 0.584, and most process faults were called a wrong reading
+
+**Development only.** Two predictions were wrong. CHECK two-way
+accuracy of `propagation-two-way` is **0.584**, not at least 0.60.
+The one-signal baseline is **0.555**. The gap is 0.029, not 0.05.
+The intervals overlap: 0.504 to 0.664 against 0.467 to 0.642.
+`intervals_separated` is 0.
+
+A wrong reading was called a plant change on **20 of 96** CHECK
+events. Of 41 caught process-fault events, the propagation rule
+named plant change on 4. FIT chose slack 0. CHECK was scored once.
+
+The declared kill bars did not fire. Accuracy is above the baseline,
+and the wrong-reading rate is below one half. A constant
+reading-wrong label would score **0.701** on the same 137 CHECK
+events. Both arms sit below that constant. Accuracy on this pool is
+a weak score while process faults are the smaller class.
+
+The generator now has process faults, and scoreboard v2 has four
+classes on the same FIT/CHECK split. Atlas still does not reliably
+name a plant change from propagation along learned links.
+
+Evidence: `experiments/2026-12-24-two-way/RESULTS.md`.

@@ -1,0 +1,2031 @@
+{
+  "family": "batch_mix",
+  "seed": 775006,
+  "plant_id": "batch-mix-775006",
+  "cutoff": "absolute 0.02 and a tenth of the strongest weight into the signal",
+  "lags": [
+    0,
+    1,
+    2
+  ],
+  "edges": [
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-TT-01",
+      "lag": 0,
+      "weight": -0.1834817818346933
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-QT-01",
+      "lag": 0,
+      "weight": 1.3386183302984587
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": 0.33940794676849645
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-FE-01",
+      "lag": 0,
+      "weight": 0.18515495140283444
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": 0.6655568070756835
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": -1.4328474856539937
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": -0.17758128360255698
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": 0.5692380051164544
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-JI-01",
+      "lag": 1,
+      "weight": -0.3891230956185251
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-WI-01",
+      "lag": 2,
+      "weight": 0.18302204439510777
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-YC-01",
+      "lag": 2,
+      "weight": -0.14356736149291777
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": 0.36479192530846066
+    },
+    {
+      "target": "BATCH-SI-01",
+      "source": "BATCH-JI-01",
+      "lag": 2,
+      "weight": -0.2867186446881232
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SI-01",
+      "lag": 0,
+      "weight": 0.2126160876742959
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TT-01",
+      "lag": 0,
+      "weight": 0.10189746837228507
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-QT-01",
+      "lag": 0,
+      "weight": -0.14746465427881547
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TJ-01",
+      "lag": 0,
+      "weight": 0.18652719011648825
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": 0.25575446788170336
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": 0.037811754144771365
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": -0.18983451080592315
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TT-11",
+      "lag": 0,
+      "weight": 0.11515169171218355
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-QT-11",
+      "lag": 0,
+      "weight": 0.04867188286278799
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TJ-11",
+      "lag": 0,
+      "weight": -0.03229309025994539
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": -0.0527627729060905
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 0.044067452194717395
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": -0.1482298653106519
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TT-01",
+      "lag": 1,
+      "weight": 0.11320531906554844
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": 0.17069217915624293
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TJ-01",
+      "lag": 1,
+      "weight": 0.1470363625481886
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": -0.06091507390521953
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-FE-01",
+      "lag": 1,
+      "weight": 0.04441776463436471
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": 0.08238606773880244
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-JI-01",
+      "lag": 1,
+      "weight": -0.05171801204709594
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-WI-11",
+      "lag": 1,
+      "weight": 0.03118278411925136
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": 0.03465085522355271
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": -0.03368026638342692
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SI-01",
+      "lag": 2,
+      "weight": 0.04145535461672814
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TT-01",
+      "lag": 2,
+      "weight": 0.08001658721788867
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-QT-01",
+      "lag": 2,
+      "weight": -0.054052313702479954
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TJ-01",
+      "lag": 2,
+      "weight": 0.21950348159716776
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-YC-01",
+      "lag": 2,
+      "weight": -0.06226024032992189
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-FE-01",
+      "lag": 2,
+      "weight": 0.2584737126036843
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": 0.2663792053825744
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-JI-01",
+      "lag": 2,
+      "weight": -0.1914989871272082
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-WI-11",
+      "lag": 2,
+      "weight": 0.052735900378263735
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TT-11",
+      "lag": 2,
+      "weight": -0.1565881774659678
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": 0.03715379796198822
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-TJ-11",
+      "lag": 2,
+      "weight": -0.03511220804727341
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-YC-11",
+      "lag": 2,
+      "weight": -0.043262450039117474
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": 0.030917621926947976
+    },
+    {
+      "target": "BATCH-WI-01",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": 0.05002142551802351
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-SI-01",
+      "lag": 0,
+      "weight": -0.09099998470782229
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-WI-01",
+      "lag": 0,
+      "weight": 0.05768546932051934
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-QT-01",
+      "lag": 0,
+      "weight": 0.29265989920218616
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-TJ-01",
+      "lag": 0,
+      "weight": 0.24583121432235733
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": 0.22015169335993567
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": -0.43348000182381063
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-SI-11",
+      "lag": 0,
+      "weight": -0.061040910340766565
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-TT-11",
+      "lag": 0,
+      "weight": -0.08287973812460839
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-QT-11",
+      "lag": 0,
+      "weight": 0.10084372705832767
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": -0.05565245652715772
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": -0.055473407353122714
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-WI-01",
+      "lag": 1,
+      "weight": 0.06144409146251165
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": 0.07658079355834654
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-TJ-01",
+      "lag": 1,
+      "weight": 0.2526227935197949
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": -0.08615132598726545
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-QT-01",
+      "lag": 2,
+      "weight": -0.07971392488487423
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-TJ-01",
+      "lag": 2,
+      "weight": 0.38053403413531234
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-YC-01",
+      "lag": 2,
+      "weight": -0.5382859406344652
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-FE-01",
+      "lag": 2,
+      "weight": -0.090413639482873
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": 0.41906377599334205
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": 0.10293422821305188
+    },
+    {
+      "target": "BATCH-TT-01",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": -0.11447202709631679
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-SI-01",
+      "lag": 0,
+      "weight": 0.45508518085108407
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-WI-01",
+      "lag": 0,
+      "weight": -0.2172873649802235
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-TT-01",
+      "lag": 0,
+      "weight": -0.10497895725179388
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": -0.18225651397453166
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-FE-01",
+      "lag": 0,
+      "weight": -0.08965646766387521
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": -0.4313178947421328
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": 0.8698328971924458
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": 0.09921172222141153
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": -0.4209038596469005
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-JI-01",
+      "lag": 1,
+      "weight": 0.3397412273532819
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-WI-01",
+      "lag": 2,
+      "weight": 0.14986479892175794
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-TT-01",
+      "lag": 2,
+      "weight": 0.2296194756148296
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-YC-01",
+      "lag": 2,
+      "weight": 0.13599882141903946
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": -0.3527751497329285
+    },
+    {
+      "target": "BATCH-QT-01",
+      "source": "BATCH-JI-01",
+      "lag": 2,
+      "weight": 0.22617570164101575
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TT-01",
+      "lag": 0,
+      "weight": -0.19005278768711686
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TJ-01",
+      "lag": 0,
+      "weight": 0.22861755874611128
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": 0.49718720347316564
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-FE-01",
+      "lag": 0,
+      "weight": 0.05739433543305756
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": -0.44883990184288963
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": -0.33012345910526336
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SI-11",
+      "lag": 0,
+      "weight": -0.2126584038925555
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-WI-11",
+      "lag": 0,
+      "weight": 0.16886434663228533
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TT-11",
+      "lag": 0,
+      "weight": 0.3195770491196166
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-QT-11",
+      "lag": 0,
+      "weight": 0.29451642566436037
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TJ-11",
+      "lag": 0,
+      "weight": -0.17303745900962147
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": -0.15379406116109984
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": 0.07473136773983673
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 0.214174234195329
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": -0.2068778332599072
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-WI-01",
+      "lag": 1,
+      "weight": -0.0625449338683349
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TT-01",
+      "lag": 1,
+      "weight": -0.10626443369261382
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": 0.28896244290206813
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TJ-01",
+      "lag": 1,
+      "weight": 0.2409290398998824
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-JI-01",
+      "lag": 1,
+      "weight": -0.1856447169632613
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SI-11",
+      "lag": 1,
+      "weight": 0.07986044132717365
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-WI-11",
+      "lag": 1,
+      "weight": 0.1325168154664038
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-QT-11",
+      "lag": 1,
+      "weight": -0.10178739746886489
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TJ-11",
+      "lag": 1,
+      "weight": -0.13435649892806376
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": -0.09744389376211686
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-JI-11",
+      "lag": 1,
+      "weight": 0.1401617149782081
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SI-01",
+      "lag": 2,
+      "weight": -0.13465892509529054
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-WI-01",
+      "lag": 2,
+      "weight": -0.07243789002795803
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-QT-01",
+      "lag": 2,
+      "weight": 0.2537605681530868
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TJ-01",
+      "lag": 2,
+      "weight": 0.44104377468782924
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-YC-01",
+      "lag": 2,
+      "weight": -0.35470836852731474
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": 0.35021068390882054
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-JI-01",
+      "lag": 2,
+      "weight": -0.29556858598531927
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-SI-11",
+      "lag": 2,
+      "weight": 0.11976239870701044
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-WI-11",
+      "lag": 2,
+      "weight": 0.16112005369365687
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TT-11",
+      "lag": 2,
+      "weight": -0.42202408924923257
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": -0.12538219121215977
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-TJ-11",
+      "lag": 2,
+      "weight": -0.14226555483345463
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-FE-11",
+      "lag": 2,
+      "weight": -0.06869832294452212
+    },
+    {
+      "target": "BATCH-TC-01",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": 0.1260341740834225
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-TT-01",
+      "lag": 0,
+      "weight": 0.34813558057068605
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": 0.2841255586108439
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": 0.06873000540693962
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": 0.07749610628543341
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-TT-01",
+      "lag": 1,
+      "weight": 0.09915427824466631
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": -0.10418092889645139
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": 0.14486998479841962
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": 0.03732990136429934
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-WI-01",
+      "lag": 2,
+      "weight": 0.04347494148648786
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-TT-01",
+      "lag": 2,
+      "weight": -0.2113876212928471
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-YC-01",
+      "lag": 2,
+      "weight": 0.28184503051193505
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": -0.20871988496072957
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-JI-01",
+      "lag": 2,
+      "weight": 0.14460829782844203
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-TT-11",
+      "lag": 2,
+      "weight": 0.03927869583278409
+    },
+    {
+      "target": "BATCH-TJ-01",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": 0.0429921125981541
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-TT-01",
+      "lag": 0,
+      "weight": 0.14751783309002178
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-TJ-01",
+      "lag": 0,
+      "weight": 1.47278026435853
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": 0.5601259722302667
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": 0.1598038552786981
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": 0.16339677560875468
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": -0.20645614246287264
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": -0.29865836549246577
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-TJ-01",
+      "lag": 2,
+      "weight": -1.0106759964345742
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": -0.1838612585699104
+    },
+    {
+      "target": "BATCH-YC-01",
+      "source": "BATCH-JI-01",
+      "lag": 2,
+      "weight": 0.20314750905816398
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-WI-01",
+      "lag": 0,
+      "weight": 2.443550988434924
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": -0.9477193326305957
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": -2.2197808767172673
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": 3.6291154514326025
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": 1.3438463140140633
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": -1.7595855621491316
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": 0.3805074929864293
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": -1.6973058434260853
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-JI-01",
+      "lag": 1,
+      "weight": 1.4505576945451724
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-SI-01",
+      "lag": 2,
+      "weight": 1.0490304444546563
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-WI-01",
+      "lag": 2,
+      "weight": -1.8630153006839676
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-QT-01",
+      "lag": 2,
+      "weight": -1.5592710652440227
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": -0.9084072451923026
+    },
+    {
+      "target": "BATCH-FE-01",
+      "source": "BATCH-JI-01",
+      "lag": 2,
+      "weight": 0.7969670527560345
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-TJ-01",
+      "lag": 0,
+      "weight": 0.07440613294432746
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": 0.2592938298652753
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-JI-01",
+      "lag": 0,
+      "weight": 0.7247196847182346
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": 0.15419887232365329
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": -0.22258709379048838
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": -0.20319362346300865
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-JI-01",
+      "lag": 1,
+      "weight": 0.2537429704822739
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-SI-01",
+      "lag": 2,
+      "weight": 0.2522395281648713
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-QT-01",
+      "lag": 2,
+      "weight": -0.36288122507163967
+    },
+    {
+      "target": "BATCH-SC-01",
+      "source": "BATCH-TJ-01",
+      "lag": 2,
+      "weight": 0.08084339730494246
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": 0.08904893024348516
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-FE-01",
+      "lag": 0,
+      "weight": 0.1024126791953145
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": 0.7255474832895967
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-SI-01",
+      "lag": 1,
+      "weight": -0.29796457275764
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": 0.4036193379351529
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": 0.11619121758883037
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-SI-01",
+      "lag": 2,
+      "weight": -0.10904275919985758
+    },
+    {
+      "target": "BATCH-JI-01",
+      "source": "BATCH-QT-01",
+      "lag": 2,
+      "weight": 0.1732023101538798
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-TT-11",
+      "lag": 0,
+      "weight": -0.14663036691865983
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-QT-11",
+      "lag": 0,
+      "weight": 1.421068568201407
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": 0.30509002473767993
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-FE-11",
+      "lag": 0,
+      "weight": 0.17156888039072896
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": 0.7001373362138558
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": -1.4384555568866286
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": -0.1799965845823329
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": 0.5682028213175464
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-JI-11",
+      "lag": 1,
+      "weight": -0.3900984676393795
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": 0.3154564325162754
+    },
+    {
+      "target": "BATCH-SI-11",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": -0.26861921996709603
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TT-01",
+      "lag": 0,
+      "weight": 0.17157681148783566
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TJ-01",
+      "lag": 0,
+      "weight": -0.03244355694448049
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-YC-01",
+      "lag": 0,
+      "weight": -0.041811751793252215
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-SI-11",
+      "lag": 0,
+      "weight": 0.25031010757693944
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TT-11",
+      "lag": 0,
+      "weight": 0.14402951132095784
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-QT-11",
+      "lag": 0,
+      "weight": -0.22463784902313946
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TJ-11",
+      "lag": 0,
+      "weight": 0.17277541198915708
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": 0.27194281143326715
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": -0.17619472495937386
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TT-01",
+      "lag": 1,
+      "weight": 0.03973195301442831
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-QT-01",
+      "lag": 1,
+      "weight": -0.062199473010851984
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TC-01",
+      "lag": 1,
+      "weight": 0.03663353060740753
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TJ-01",
+      "lag": 1,
+      "weight": -0.0331727926010213
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-YC-01",
+      "lag": 1,
+      "weight": 0.04892082656536454
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": -0.039273357863693785
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-SI-11",
+      "lag": 1,
+      "weight": -0.15044110188628745
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TT-11",
+      "lag": 1,
+      "weight": 0.1328881567991299
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-QT-11",
+      "lag": 1,
+      "weight": 0.19095417148775667
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TJ-11",
+      "lag": 1,
+      "weight": 0.13456347547727304
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": -0.06894087249545097
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-FE-11",
+      "lag": 1,
+      "weight": 0.038999624541081974
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": 0.08085850294764783
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-JI-11",
+      "lag": 1,
+      "weight": -0.04101446681255382
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TT-01",
+      "lag": 2,
+      "weight": -0.09253715394487512
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-QT-01",
+      "lag": 2,
+      "weight": -0.05841402155635892
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TC-01",
+      "lag": 2,
+      "weight": -0.03816584825746659
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TJ-01",
+      "lag": 2,
+      "weight": -0.06459758692075117
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-SI-11",
+      "lag": 2,
+      "weight": 0.04194706923858875
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TT-11",
+      "lag": 2,
+      "weight": 0.08806038522541416
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": -0.06326010029918648
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-TJ-11",
+      "lag": 2,
+      "weight": 0.2127064909708751
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-YC-11",
+      "lag": 2,
+      "weight": -0.04948315619780296
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-FE-11",
+      "lag": 2,
+      "weight": 0.26988358864246276
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": 0.2853041625802024
+    },
+    {
+      "target": "BATCH-WI-11",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": -0.22893483077008722
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SC-01",
+      "lag": 0,
+      "weight": 0.05871220267358093
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SI-11",
+      "lag": 0,
+      "weight": -0.11068608170387943
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-WI-11",
+      "lag": 0,
+      "weight": 0.1038686984423697
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-QT-11",
+      "lag": 0,
+      "weight": 0.3409944823333997
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-TJ-11",
+      "lag": 0,
+      "weight": 0.2222790873694336
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": 0.2080254817563543
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": -0.47478394772981414
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 0.11525599527265926
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SC-01",
+      "lag": 1,
+      "weight": 0.056842039732352884
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-WI-11",
+      "lag": 1,
+      "weight": 0.06974487699405363
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-TJ-11",
+      "lag": 1,
+      "weight": 0.22398164420719807
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": -0.10215867451297357
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": -0.0579985762556045
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-JI-11",
+      "lag": 1,
+      "weight": 0.09616512821221224
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-TT-01",
+      "lag": 2,
+      "weight": -0.07792006390233733
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-YC-01",
+      "lag": 2,
+      "weight": 0.06577576398919893
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": -0.13861352166270136
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SI-11",
+      "lag": 2,
+      "weight": 0.09592517075163903
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-WI-11",
+      "lag": 2,
+      "weight": 0.06308925611398879
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": -0.15395844883643192
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-TJ-11",
+      "lag": 2,
+      "weight": 0.3426075292706983
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-YC-11",
+      "lag": 2,
+      "weight": -0.5635103437377272
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-FE-11",
+      "lag": 2,
+      "weight": -0.1017392916815814
+    },
+    {
+      "target": "BATCH-TT-11",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": 0.5166173883731683
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-SI-11",
+      "lag": 0,
+      "weight": 0.4429888531886878
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-WI-11",
+      "lag": 0,
+      "weight": -0.25912668229383196
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-TT-11",
+      "lag": 0,
+      "weight": -0.15294088815779147
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": -0.14978942420605268
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": -0.4264717858861659
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 0.8240965567013275
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": 0.09369129697274414
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": -0.39156251340387316
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-JI-11",
+      "lag": 1,
+      "weight": 0.31574917627747884
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-WI-11",
+      "lag": 2,
+      "weight": 0.16955036911994525
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-TT-11",
+      "lag": 2,
+      "weight": 0.25309038955159063
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-YC-11",
+      "lag": 2,
+      "weight": 0.11022760264629947
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": -0.3080748658417694
+    },
+    {
+      "target": "BATCH-QT-11",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": 0.19719685533930112
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-TT-11",
+      "lag": 0,
+      "weight": 0.34936609611648606
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": 0.3044553771665438
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 0.058533443237923026
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-SI-11",
+      "lag": 1,
+      "weight": 0.07533421372733974
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-TT-11",
+      "lag": 1,
+      "weight": 0.09714950023229382
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-QT-11",
+      "lag": 1,
+      "weight": -0.10005909991171841
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": 0.14908990472235775
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-TT-01",
+      "lag": 2,
+      "weight": 0.05494370988627257
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-SC-01",
+      "lag": 2,
+      "weight": 0.0380669057846189
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-TT-11",
+      "lag": 2,
+      "weight": -0.23979636844177943
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-YC-11",
+      "lag": 2,
+      "weight": 0.29438870701138176
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": -0.2517574213706699
+    },
+    {
+      "target": "BATCH-TJ-11",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": 0.18252938149930267
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-TJ-11",
+      "lag": 0,
+      "weight": 1.4869067259369824
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": 0.5586001215503291
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 0.15256862459233736
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-SI-11",
+      "lag": 1,
+      "weight": 0.15860457381094628
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-QT-11",
+      "lag": 1,
+      "weight": -0.21111457939929273
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": -0.3055220921420594
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-TJ-11",
+      "lag": 2,
+      "weight": -1.0091257427612195
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": -0.19015005336151378
+    },
+    {
+      "target": "BATCH-YC-11",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": 0.2102189391713652
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-WI-11",
+      "lag": 0,
+      "weight": 2.152759148645211
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": -0.8589816015355205
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": -2.041333475225546
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 3.190147855246801
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-SI-11",
+      "lag": 1,
+      "weight": 1.1287658983529192
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-QT-11",
+      "lag": 1,
+      "weight": -1.542056675633012
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": 0.4224169977546908
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": -1.540435634596887
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-JI-11",
+      "lag": 1,
+      "weight": 1.2325098860322405
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-SI-11",
+      "lag": 2,
+      "weight": 0.8224138510512785
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-WI-11",
+      "lag": 2,
+      "weight": -1.648768361061511
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": -1.2844410751485507
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-SC-11",
+      "lag": 2,
+      "weight": -0.7138062759981951
+    },
+    {
+      "target": "BATCH-FE-11",
+      "source": "BATCH-JI-11",
+      "lag": 2,
+      "weight": 0.7718924842103685
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": 0.2543347116273307
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-JI-11",
+      "lag": 0,
+      "weight": 0.7427982556182965
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-SI-11",
+      "lag": 1,
+      "weight": 0.14776783106674296
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-QT-11",
+      "lag": 1,
+      "weight": -0.22783007020911142
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-YC-11",
+      "lag": 1,
+      "weight": -0.2019659659316763
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-JI-11",
+      "lag": 1,
+      "weight": 0.25914189226584533
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-SI-11",
+      "lag": 2,
+      "weight": 0.24830237963030058
+    },
+    {
+      "target": "BATCH-SC-11",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": -0.3767070033331383
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-YC-11",
+      "lag": 0,
+      "weight": 0.08154600115737633
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-FE-11",
+      "lag": 0,
+      "weight": 0.1022197430724094
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-SC-11",
+      "lag": 0,
+      "weight": 0.7246998460023211
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-SI-11",
+      "lag": 1,
+      "weight": -0.2800281072372411
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-QT-11",
+      "lag": 1,
+      "weight": 0.4026921909664241
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-SC-11",
+      "lag": 1,
+      "weight": 0.11489898166220873
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-SI-11",
+      "lag": 2,
+      "weight": -0.10284301462660718
+    },
+    {
+      "target": "BATCH-JI-11",
+      "source": "BATCH-QT-11",
+      "lag": 2,
+      "weight": 0.1706435992391516
+    }
+  ],
+  "couplings": [
+    {
+      "driven": "BATCH-JI-01",
+      "drivers": [
+        "BATCH-QT-01",
+        "BATCH-SC-01",
+        "BATCH-WI-01"
+      ]
+    },
+    {
+      "driven": "BATCH-JI-11",
+      "drivers": [
+        "BATCH-QT-11",
+        "BATCH-SC-11",
+        "BATCH-WI-11"
+      ]
+    },
+    {
+      "driven": "BATCH-QT-01",
+      "drivers": [
+        "BATCH-TT-01"
+      ]
+    },
+    {
+      "driven": "BATCH-QT-11",
+      "drivers": [
+        "BATCH-TT-11"
+      ]
+    },
+    {
+      "driven": "BATCH-TJ-01",
+      "drivers": [
+        "BATCH-YC-01"
+      ]
+    },
+    {
+      "driven": "BATCH-TJ-11",
+      "drivers": [
+        "BATCH-YC-11"
+      ]
+    },
+    {
+      "driven": "BATCH-TT-01",
+      "drivers": [
+        "BATCH-QT-01",
+        "BATCH-TJ-01",
+        "BATCH-WI-01"
+      ]
+    },
+    {
+      "driven": "BATCH-TT-11",
+      "drivers": [
+        "BATCH-QT-11",
+        "BATCH-TJ-11",
+        "BATCH-WI-11"
+      ]
+    },
+    {
+      "driven": "BATCH-WI-01",
+      "drivers": [
+        "BATCH-FE-01",
+        "BATCH-SI-01"
+      ]
+    },
+    {
+      "driven": "BATCH-WI-11",
+      "drivers": [
+        "BATCH-FE-11",
+        "BATCH-SI-11"
+      ]
+    },
+    {
+      "driven": "BATCH-YC-01",
+      "drivers": [
+        "BATCH-TC-01",
+        "BATCH-TJ-01",
+        "BATCH-TT-01"
+      ]
+    },
+    {
+      "driven": "BATCH-YC-11",
+      "drivers": [
+        "BATCH-TC-11",
+        "BATCH-TJ-11",
+        "BATCH-TT-11"
+      ]
+    }
+  ],
+  "declared": 26,
+  "found": 21,
+  "invented": 134,
+  "no_ground_truth": false
+}

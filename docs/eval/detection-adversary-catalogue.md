@@ -1,8 +1,8 @@
 # Detection-adversary catalogue (specification)
 
 This is a **specification**, not a detection scoreboard. Hostile configs 04–07 remain
-software-survival ([ADR 0017](../adr/0017-the-breaking-harness-fingerprint-classification-and-judging-from-true-state.md),
-[ADR 0041](../adr/0041-input-hostile-report-must-not-overwrite-detection.md)). Nothing here
+software-survival (ADR 0017,
+ADR 0041). Nothing here
 overwrites a breaking detection report.
 
 Code: `phos.eval.adversary.DETECTION_ADVERSARY_SCENARIOS`.

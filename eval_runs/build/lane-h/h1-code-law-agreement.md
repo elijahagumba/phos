@@ -1,6 +1,6 @@
 # code-law:valve-agreement
 
-Declared by [ADR 0370](../../../docs/adr/0370-code-laws-are-derived-from-the-controller-program.md),
+Declared by ADR 0370,
 build brief H rung H1. This file reports **met or not met** against the bars as that record
 words them. Every line in it is a standing, or a count of the cases that were checked. Nothing
 in it measures how well anything did, and nothing in it may be restated as if it did.
