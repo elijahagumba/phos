@@ -50,13 +50,37 @@ Because you would find them anyway, and because a system that people's water and
 
 ## Try it
 
-It takes about twenty seconds. A simulated water plant, one incident, and Atlas tells you what it saw. Then it tells you what really happened. You need [uv](https://docs.astral.sh/uv/).
+**You are the attacker. Try to fool it.** Three lines open a simulated power station in your browser, with the real Atlas watching it. You need [uv](https://docs.astral.sh/uv/). Everything runs on your own machine, and nothing is sent anywhere.
 
 ```bash
 git clone https://github.com/elijahagumba/phos
 cd phos
 uv run phos demo
 ```
+
+<img src=".github/assets/demo.gif" width="100%" alt="The demo running. Someone presses the exhaust heat gauge. The number people see climbs away from the truth. Atlas notices after 40 seconds and blames the right gauge.">
+
+**What is going on**
+
+1. **Sixteen gauges tell the people running the power station what is happening.** Heat, speed, voltage and so on. If a gauge lies, they make the wrong decision.
+2. **You press any gauge, in any order.** The number people see starts to drift. The station itself carries on as before.
+3. **Atlas isn't told.** It sees the same false number they do.
+4. **Atlas has to say which gauge is lying.** It checks each one against the other fifteen. A power station can't make the same power with the exhaust 160 degrees hotter, so the story stops adding up.
+
+**How to read the screen**
+
+| You see | It means |
+|---|---|
+| White dots | What people see |
+| Red line | What is really happening. Atlas never sees this |
+| Grey line | What Atlas expects, worked out from the other gauges |
+| Dashed box | The gauge you changed |
+| White box | The gauge Atlas blames |
+
+If the white box is your dashed box, it caught you. If it's somewhere else, it blamed the wrong gauge. If ten minutes pass in the station and there is no white box, you fooled it. One second on the screen is one minute in the station.
+
+**You will win sometimes.** I changed a gauge 512 times. Atlas caught 364, blamed the wrong gauge 61 times, and missed 87. Then press "Break the generator". Nobody is lying, something is really broken, and Atlas still blames an honest gauge. It got that wrong all 32 times I tried. That is the problem I am working on now.
+
 
 ## Talk to me
 

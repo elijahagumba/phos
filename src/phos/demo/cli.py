@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import random
 import sys
 from collections.abc import Sequence
 
@@ -23,19 +24,23 @@ def _parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", metavar="command")
     demo = commands.add_parser(
         "demo",
-        help="run one simulated incident through Atlas and read its brief",
+        help="open a live simulated power station and try to fool Atlas",
         description=(
-            "Simulate a water plant, stage an incident on its control network, and show the brief "
-            "Atlas writes, then what actually happened. A demonstration, not a measurement."
+            "Open a simulated power station in your browser, watched live by Atlas. Press a gauge "
+            "to change what it says, and see whether Atlas notices. Everything runs on this "
+            "machine. With --text or --scenario, print one simulated incident at a water works "
+            "in the terminal instead. A demonstration, not a measurement."
         ),
     )
     demo.add_argument(
         "--scenario",
         choices=[scenario.value for scenario in Scenario],
-        default=Scenario.UNAUTHORISED.value,
-        help="which incident to stage (default: unauthorised)",
+        help="print one incident instead of opening the live screen",
     )
-    demo.add_argument("--seed", type=int, default=11, help="seed for both runs (default: 11)")
+    demo.add_argument("--text", action="store_true", help="the same as --scenario unauthorised")
+    demo.add_argument("--seed", type=int, help="repeat a run (default: 11 in text, random live)")
+    demo.add_argument("--port", type=int, default=0, help="port for the live screen (default: any)")
+    demo.add_argument("--no-browser", action="store_true", help="print the address, open nothing")
     demo.add_argument("--no-colour", action="store_true", help="plain text, no ANSI styling")
     build_parser(
         commands.add_parser(
@@ -61,6 +66,14 @@ def main(argv: Sequence[str] | None = None) -> int:
         parser.print_help()
         return 0
 
+    if not args.text and args.scenario is None:
+        # Imported here so the rest of the command stays quick to start.
+        from phos.demo.server import serve
+
+        seed = random.SystemRandom().randrange(1000, 100_000) if args.seed is None else args.seed
+        return serve(seed, port=args.port, open_browser=not args.no_browser)
+
+    seed = 11 if args.seed is None else args.seed
     colour = not args.no_colour and "NO_COLOR" not in os.environ and sys.stdout.isatty()
     style = Style(colour=colour)
     label = "simulated " + PLANT.replace("-", " ") + " plant"
@@ -68,8 +81,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     def show(stage: Stage) -> None:
         print(render_stage(stage, style), flush=True)
 
-    print(render_header(label, args.seed, style), flush=True)
-    result = run_demo(Scenario(args.scenario), seed=args.seed, on_stage=show)
+    print(render_header(label, seed, style), flush=True)
+    result = run_demo(Scenario(args.scenario or Scenario.UNAUTHORISED), seed=seed, on_stage=show)
     print(render_result(result, style), flush=True)
     return 0
 

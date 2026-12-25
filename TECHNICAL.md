@@ -126,8 +126,9 @@ With no alert limit at all, an earlier model raised 646.58 false alerts for ever
 Python 3.12 and [uv](https://docs.astral.sh/uv/). Nothing leaves your machine.
 
 ```bash
-uv run phos demo                                   # one simulated incident, about 20 seconds
-uv run phos demo --scenario attacker               # or: operator
+uv run phos demo                                   # try to fool Atlas, live, in your browser
+uv run python scripts/measure_live_demo.py         # how often it wins: 364 of 512
+uv run phos demo --scenario attacker               # one incident in the terminal; or: operator
 uv run python -m phos.referee.side_by_side         # Atlas beside an ordinary detector
 uv run phos onboard --historian your-export.csv    # propose a role for each tag in your own data
 uv run pytest -q                                   # the full test suite, no downloads needed
